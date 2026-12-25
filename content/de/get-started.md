@@ -1,5 +1,5 @@
 ---
-source_sha: "85dde586a1f3"
+source_sha: "dbcb83934a08"
 title: "Erste Schritte"
 description: "Wählen Sie Ihr Spiel und Ihren Computer. Jede Anleitung hat vier Schritte und sagt, was Sie nach jedem sehen sollten."
 weight: 1
@@ -23,7 +23,7 @@ Das kostenlose Programm [redumper](https://github.com/superg/redumper) erstellt 
 
 ## Warum wird das Spiel auf meinem Computer gebaut?
 
-Weil das Spiel seinen Rechteinhabern gehört. Das Kit, das Sie herunterladen, enthält nur unsere eigene Arbeit: den Übersetzer, den Launcher und die Einstellungen. Beim ersten Start liest es Ihre Disc und baut das Programm nur für Sie. Dafür braucht es ein paar Werkzeuge und einige Minuten, und nur einmal.
+Weil das Spiel seinen Rechteinhabern gehört. Das Kit, das Sie herunterladen, enthält nichts aus dem Spiel, nur den Übersetzer, den Launcher und die Einstellungen. Beim ersten Start liest es Ihre Disc und baut das Programm nur für Sie. Dafür braucht es ein paar Werkzeuge und einige Minuten, und nur einmal.
 
 Behalten Sie das Ergebnis für sich: Es entsteht aus Ihrer Disc.
 

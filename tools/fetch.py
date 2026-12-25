@@ -4,7 +4,7 @@
 Reads games.toml, each game's site/game.toml (from its repository, else facts/<id>.toml here), the public
 GitHub release API and text/<lang>.toml. Writes data/ (for the templates), static/data/games.json (for
 everybody) and one page file per game and system in content/<lang>/games/. Standard library only."""
-import datetime, json, os, pathlib, re, sys, tomllib, urllib.error, urllib.request
+import datetime, json, os, pathlib, re, sys, time, tomllib, urllib.error, urllib.request
 
 ROOT = pathlib.Path(__file__).resolve().parent.parent
 SITE = tomllib.loads((ROOT / 'hugo.toml').read_text())['baseURL'].rstrip('/')
@@ -18,8 +18,14 @@ def get(url, raw=False):
     head = {'User-Agent': 'site-build', 'Accept': 'application/vnd.github+json'}
     if os.environ.get('GITHUB_TOKEN') and url.startswith('https://api.github.com/'):
         head['Authorization'] = 'Bearer ' + os.environ['GITHUB_TOKEN']
-    with urllib.request.urlopen(urllib.request.Request(url, headers=head), timeout=30) as r:
-        body = r.read()
+    for wait in (2, 5, 10, 0):                                     # a busy server answers 5xx for a moment: ask again
+        try:
+            with urllib.request.urlopen(urllib.request.Request(url, headers=head), timeout=30) as r:
+                body = r.read()
+            break
+        except (urllib.error.URLError, TimeoutError) as e:
+            if not wait or 400 <= getattr(e, 'code', 500) < 500: raise
+            time.sleep(wait)
     return body.decode() if raw else json.loads(body)
 
 

@@ -22,7 +22,7 @@ The free tool [redumper](https://github.com/superg/redumper) makes this copy fro
 
 ## Why does the game build itself on my computer?
 
-Because the game belongs to its owners. The kit you download holds only our own work: the translator, the launcher and the settings. On the first start, it reads your disc and builds the program for you alone. That is why it needs a few tools and a few minutes, once.
+Because the game belongs to its owners. The kit you download holds nothing of the game: only the translator, the launcher and the settings. On the first start, it reads your disc and builds the program for you alone. That is why it needs a few tools and a few minutes, once.
 
 Keep the result for yourself: it is made from your disc.
 

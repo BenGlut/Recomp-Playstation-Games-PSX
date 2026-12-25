@@ -1,5 +1,5 @@
 ---
-source_sha: "85dde586a1f3"
+source_sha: "dbcb83934a08"
 title: "Primeros pasos"
 description: "Elige tu juego y tu ordenador. Cada guía tiene cuatro pasos y te dice qué deberías ver después de cada uno."
 weight: 1
@@ -23,7 +23,7 @@ La herramienta gratuita [redumper](https://github.com/superg/redumper) hace esta
 
 ## ¿Por qué el juego se construye en mi ordenador?
 
-Porque el juego pertenece a sus propietarios. El kit que descargas solo contiene nuestro trabajo: el traductor, el lanzador y los ajustes. En el primer arranque, lee tu disco y crea el programa solo para ti. Por eso necesita algunas herramientas y unos minutos, una sola vez.
+Porque el juego pertenece a sus propietarios. El kit que descargas no contiene nada del juego: solo el traductor, el lanzador y los ajustes. En el primer arranque, lee tu disco y crea el programa solo para ti. Por eso necesita algunas herramientas y unos minutos, una sola vez.
 
 Quédate el resultado para ti: está hecho a partir de tu disco.
 

@@ -37,7 +37,12 @@ img,video{background:var(--card)}
 .langs{position:relative}
 .langs summary{cursor:pointer;min-block-size:44px;display:flex;align-items:center;padding-inline:.7rem;white-space:nowrap}
 .langs ul{position:absolute;inset-inline-end:0;flex-direction:column;background:var(--card);border:1px solid var(--line);padding:.3rem;min-inline-size:9rem}
-.langs li a{display:block;padding:.55rem .8rem}
+.langs li a{display:block;padding:.55rem .8rem;white-space:nowrap}
+@media (min-width:480px){.langs ul{display:none;grid-template-columns:1fr 1fr}.langs[open] ul{display:grid}}
+/* Chinese and Japanese: no tight letters, lines cut between phrases where the browser can */
+html:lang(ja) body{word-break:auto-phrase}
+:is(html:lang(zh),html:lang(ja)) :is(h1,h2,h3,.brand){letter-spacing:0;line-height:1.2}
+:is(html:lang(zh),html:lang(ja)) em{font-style:normal;font-weight:650}
 button{font:inherit;color:inherit;background:none;border:1px solid var(--line);cursor:pointer;padding:.4rem .8rem;min-block-size:36px}
 .icon{border:0;padding:.7rem;min-block-size:44px;line-height:0}
 .icon:hover{background:var(--card)}

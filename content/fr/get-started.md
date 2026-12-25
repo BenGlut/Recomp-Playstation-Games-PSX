@@ -1,5 +1,5 @@
 ---
-source_sha: "85dde586a1f3"
+source_sha: "dbcb83934a08"
 title: "Commencer"
 description: "Choisissez votre jeu et votre ordinateur. Chaque guide a quatre étapes, et dit ce que vous devez voir après chacune."
 weight: 1
@@ -23,7 +23,7 @@ L'outil gratuit [redumper](https://github.com/superg/redumper) fait cette copie 
 
 ## Pourquoi le jeu se construit-il sur mon ordinateur ?
 
-Parce que le jeu appartient à ses ayants droit. Le kit que vous téléchargez ne contient que notre travail : le traducteur, le lanceur et les réglages. Au premier démarrage, il lit votre disque et fabrique le programme pour vous seul. C'est pour cela qu'il demande quelques outils et quelques minutes, une seule fois.
+Parce que le jeu appartient à ses ayants droit. Le kit que vous téléchargez ne contient rien du jeu : seulement le traducteur, le lanceur et les réglages. Au premier démarrage, il lit votre disque et fabrique le programme pour vous seul. C'est pour cela qu'il demande quelques outils et quelques minutes, une seule fois.
 
 Gardez le résultat pour vous : il est fait à partir de votre disque.
 
