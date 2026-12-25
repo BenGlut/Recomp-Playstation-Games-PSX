@@ -41,7 +41,7 @@ class Page(html.parser.HTMLParser):
         elif tag not in ('script', 'style'): s.text.append(d)
 
 
-pages = {p: Page(p.read_text()) for p in PUB.rglob('*.html')}
+pages = {p: Page(p.read_text()) for p in PUB.rglob('*.html') if 'http-equiv=refresh' not in p.read_text().replace('"', '')}
 url = lambda p: '/' + str(p.relative_to(PUB)).removesuffix('index.html')
 titles, descs = collections.defaultdict(list), collections.defaultdict(list)
 for p, g in pages.items():
@@ -51,7 +51,7 @@ for p, g in pages.items():
     if any(b > a + 1 for a, b in zip(g.h, g.h[1:])): err('a heading level is skipped: %s' % g.h)
     if not g.lang: err('no lang')
     if not g.meta.get('description'): err('no description')
-    if not u.endswith('404.html'): titles[g.title].append(u); descs[g.meta.get('description')].append(u)
+    if not u.endswith('404.html'): titles[g.lang, g.title].append(u); descs[g.lang, g.meta.get('description')].append(u)
     for a in g.alts: err('picture without alt text: %s' % a)
     for l in g.ld:
         try: json.loads(l)

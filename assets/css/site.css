@@ -93,7 +93,7 @@ figcaption{color:var(--mut);font-size:.9rem;margin-block-start:.4rem}
 .cmd button{border-width:0;border-inline-start:1px solid var(--line);border-radius:0}
 .chooser{display:grid;gap:0;margin-block:1.5rem}
 .chooser section{border-block-start:1px solid var(--line);padding-block:1.2rem .4rem}
-.chooser h3{margin-block-start:0}
+.chooser h2{margin-block-start:0;font-size:1.3rem}
 footer{border-block-start:1px solid var(--line);padding:1.5rem 1.25rem 2.5rem;color:var(--mut);font-size:.92rem;inline-size:100%;max-inline-size:72rem;margin-inline:auto}
 .foot{gap:0 1.4rem;margin-block-end:.8rem}
 .foot a{display:inline-flex;min-block-size:36px;align-items:center}

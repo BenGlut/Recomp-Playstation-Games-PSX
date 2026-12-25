@@ -1,6 +1,7 @@
 {{- /* title and description of any page, also the ones made from the games' facts */ -}}
 {{- $t := .Title -}}{{- $d := .Description -}}
 {{- if .IsHome -}}{{- $t = T "home_title" -}}{{- $d = T "home_desc" -}}{{- end -}}
+{{- if eq .Kind "404" -}}{{- $t = T "nf_title" -}}{{- $d = T "home_desc" -}}{{- end -}}
 {{- with .Params.game -}}
   {{- $g := index hugo.Data.games . -}}
   {{- with $.Params.os -}}
