@@ -115,8 +115,8 @@
     }
     function put() { box.style.setProperty('--x', r.value + '%'); if (zoom > 1) draw(); }
     function go() {
-      var src = innerWidth < 768 ? box.dataset.compare.replace('.mp4', '-s.mp4') : box.dataset.compare;
-      if (on && v.dataset.now !== src) { v.dataset.now = src; v.src = src; }
+      var small = 'small' in box.dataset, src = small && innerWidth < 768 ? box.dataset.compare.replace('.mp4', '-s.mp4') : box.dataset.compare;
+      if (on && v.dataset.now !== src) { v.dataset.now = src; v.src = src; v.defaultPlaybackRate = v.playbackRate = small ? 1 : .5; }   // clips without a small version run at full speed: halve it
       if (on && play) { var p = v.play(); if (p) p.catch(function () {}); } else v.pause();
       pp.classList.toggle('off', !play);
       pp.lastElementChild.textContent = play ? pp.dataset.pause : pp.dataset.play;

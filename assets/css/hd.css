@@ -7,7 +7,7 @@
 .hdhero .go{margin:0}
 .hdhero .lead{margin:0;color:var(--fg);font-weight:600;line-height:1.35;max-inline-size:32rem}
 /* the comparison takes the whole width of the window: the difference has to be seen */
-.hh-cmp .screen{margin-inline:calc(var(--in)*-1);max-block-size:calc(100svh - 5rem);inline-size:auto}
+.hh-cmp .screen{margin-inline:calc(var(--in)*-1);aspect-ratio:auto;block-size:min(56.25vw,100svh - 5rem);min-block-size:min(56.25vw,20rem)}
 .tabs{list-style:none;margin:0;padding:0;display:grid;grid-template-columns:repeat(3,1fr)}
 .tabs button{inline-size:100%;block-size:100%;min-block-size:48px;border:0;border-block-start:4px solid var(--line);text-align:start;padding:.6rem .6rem .5rem 0;font-weight:650;color:var(--mut);line-height:1.25}
 .tabs button:hover,.tabs [aria-pressed=true]{color:var(--fg)}
