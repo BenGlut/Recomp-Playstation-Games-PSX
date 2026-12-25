@@ -5,7 +5,7 @@
   <div><dt>{{ T "plate_tracks" }}</dt><dd>{{ partial "image.html" $g }}</dd></div>
   <div><dt>{{ T "plate_version" }}</dt><dd>{{ with $g.live.version }}<bdi>{{ . }}</bdi>{{ else }}{{ T "plate_soon" }}{{ end }}</dd></div>
   {{ with $g.live.date }}<div><dt>{{ T "plate_date" }}</dt><dd><time datetime="{{ . }}">{{ time.Format ":date_medium" (time.AsTime .) }}</time></dd></div>{{ end }}
-  {{ with $g.live.size }}<div><dt>{{ T "plate_size" }}</dt><dd><bdi>{{ . }} MB</bdi></dd></div>{{ end }}
+  {{ with $g.live.size }}<div><dt>{{ T "plate_size" }}</dt><dd><bdi>{{ T "unit_mb" (dict "n" .) }}</bdi></dd></div>{{ end }}
   {{ with $g.live.downloads }}<div><dt>{{ T "plate_downloads" }}</dt><dd>{{ lang.FormatNumber 0 . }}</dd></div>{{ end }}
-  <div><dt>{{ T "plate_systems" }}</dt><dd><ul>{{ range slice "macos" "windows" "linux" }}{{ $s := index $g.systems . }}<li class="s-{{ $s }}">{{ partial "osname.html" . }}: {{ T (printf "sys_%s" $s) }}</li>{{ end }}</ul></dd></div>
+  <div><dt>{{ T "plate_systems" }}</dt><dd><ul>{{ range slice "macos" "windows" "linux" }}{{ $s := index $g.systems . }}<li class="s-{{ $s }}">{{ partial "osname.html" . }} · {{ T (printf "sys_%s" $s) }}</li>{{ end }}</ul></dd></div>
 </dl>

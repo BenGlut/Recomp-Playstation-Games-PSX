@@ -9,7 +9,7 @@
 <p class="other">{{ T "i_other" }}</p>{{ partial "osbuttons.html" $g }}
 <ol class="steps">
 <li id="download"><h2>{{ T "i_s1" }}</h2>
-  {{ with $asset }}<p><a class="btn main" href="{{ .url }}">{{ T "i_s1_button" (dict "os" $osn) }}</a></p><p class="tag"><bdi>{{ .name }}</bdi> · <bdi>{{ .size }} MB</bdi></p>{{ else }}<p>{{ T "i_s1_none" (dict "repo" (printf "https://github.com/%s" $g.repo)) | markdownify }}</p>{{ end }}
+  {{ with $asset }}<p><a class="btn main" href="{{ .url }}">{{ T "i_s1_button" (dict "os" $osn) }}</a></p><p class="tag"><bdi>{{ .name }}</bdi> · <bdi>{{ T "unit_mb" (dict "n" .size) }}</bdi></p>{{ else }}<p>{{ T "i_s1_none" (dict "repo" (printf "https://github.com/%s" $g.repo)) | markdownify }}</p>{{ end }}
   <p>{{ T "i_s1_text" (dict "folder" $g.original) | markdownify }}</p>
   <p class="see"><strong>{{ T "i_see" }}</strong> {{ T "i_s1_see" (dict "exe" $exe) | markdownify }}</p></li>
 <li id="disc"><h2>{{ T "i_s2" }}</h2>
@@ -24,6 +24,7 @@
   <ol><li>{{ T "i_s4_open" (dict "exe" $exe) | markdownify }}</li><li>{{ T "i_s4_bios" | markdownify }}</li><li>{{ T "i_s4_disc" | markdownify }}</li>
   <li>{{ T "i_s4_go" (dict "time" (partial "gt.html" $g.build.time | plainify)) | markdownify }}{{ with $g.build.memory }} {{ T "i_s4_mem" (dict "memory" (partial "gt.html" . | plainify)) }}{{ end }}</li>
   <li>{{ T "i_s4_after" (dict "button" (delimit $g.after_build "**, **")) | markdownify }}</li></ol>
+  <figure class="win">{{ partial "pic.html" (dict "id" "site" "name" "setup" "w" 960 "h" 1214 "alt" (T "i_shot") "sizes" "(min-width: 40rem) 30rem, 100vw") }}<figcaption aria-hidden="true">{{ T "i_shot" }}</figcaption></figure>
   <p class="see"><strong>{{ T "i_see" }}</strong> {{ T "i_s4_see" }}</p>
   {{ if eq $os "macos" }}<p class="warn">{{ T "i_mac_quarantine" | markdownify }}</p>{{ partial "cmd.html" "xattr -dr com.apple.quarantine" }}{{ end }}</li>
 </ol>

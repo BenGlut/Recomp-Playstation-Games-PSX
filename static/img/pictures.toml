@@ -1,6 +1,7 @@
 # Every picture and clip of the site: all are captures of the running ports, taken by the projects themselves.
-# w and h are the size of the -960 file. "main" is the picture of the home page and of shared links.
+# w and h are the size of the -960 file. "main" is the picture of the home page and of shared links; "wall" names the one at the top of the home page.
 [final-bout]
+wall = "goku-cell"
 credit = "Captured from Dragon Ball - Final Bout Recompiled 0.1.0, 1280x960, HD textures on"
 pic = { name = "main", w = 960, h = 720, alt = "Trunks fires an energy beam at Gohan in a rocky desert" }
 video = { w = 640, h = 480 }
@@ -12,6 +13,7 @@ pics = [
 ]
 
 [gta]
+wall = "explosion"
 credit = "Captured from Grand Theft Auto Recompiled 0.4.0"
 pic = { name = "main", w = 960, h = 538, alt = "A wide avenue of Vice City seen from above, with palm trees and cars" }
 video = { w = 640, h = 480 }
@@ -23,6 +25,7 @@ pics = [
 ]
 
 [micro-machines-v3]
+wall = "billiards"
 credit = "Captured from Micro Machines V3 Recompiled 0.10.0, 1080p, widescreen on"
 pic = { name = "main", w = 960, h = 540, alt = "Tiny cars race between peas, carrots and a spoon on a dinner table" }
 video = { w = 560, h = 336 }
@@ -34,6 +37,7 @@ pics = [
 ]
 
 [micro-maniacs]
+wall = "race2"
 credit = "Captured from Micro Maniacs Recompiled 0.2.0"
 pic = { name = "main", w = 960, h = 720, alt = "Two tiny runners race across a tiled floor among crumbs" }
 video = { w = 560, h = 316 }
@@ -42,3 +46,8 @@ pics = [
   { name = "win", w = 960, h = 720, alt = "A point won, with the runner in a circle" },
   { name = "select", w = 960, h = 720, alt = "The character select screen" },
 ]
+
+# the site's own pictures; their alternative text is the caption in i18n (i_shot)
+[site]
+credit = "The setup window of Dragon Ball - Final Bout Recompiled 0.1.0, after the disc was chosen"
+pics = [ { name = "setup", w = 960, h = 1214 } ]
