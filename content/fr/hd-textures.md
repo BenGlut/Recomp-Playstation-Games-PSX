@@ -1,5 +1,5 @@
 ---
-source_sha: "86d75cd1f6d7"
+source_sha: "5f89e17b265d"
 title: "Textures HD"
 description: "Textures HD pour jeux PlayStation (PS1) : chaque image 4 fois plus grande, en deux passes, Scale2x puis Real-ESRGAN. Faites sur votre ordinateur, avec votre disque."
 layout: hd
@@ -7,37 +7,37 @@ card: "img/site/card-hd.jpg"
 date: 2026-12-25
 weight: 2
 ---
-## Ce qu'est DualPass HD
+## Ce qu'est DualPass HD {#dualpass}
 
 DualPass HD est notre méthode pour fabriquer des textures HD pour les jeux PlayStation (PS1). Elle rend chaque image du jeu 4 fois plus large et 4 fois plus haute, soit 16 fois plus de points, en deux passes. La passe 1 est Scale2x, une règle simple qui arrondit les contours en escalier et n'invente rien. La passe 2 est [Real-ESRGAN](https://github.com/xinntao/Real-ESRGAN), un modèle d'IA qui lisse cette image propre. C'est votre ordinateur qui fabrique le pack, à partir de votre propre disque.
 
 {{< hd-pipeline >}}
 
-## Pourquoi deux passes et pas une seule
+## Pourquoi deux passes et pas une seule {#why}
 
 Les textures de la PlayStation sont minuscules : une lettre peut faire 6 points de large. Un modèle d'IA qui agrandit une telle image 4 fois d'un coup doit deviner : il casse les lettres fines et efface les motifs pâles. Avec DualPass HD, le modèle part d'une image déjà propre, et n'a plus qu'à la doubler.
 
 {{< hd-versus >}}
 
-## Regardez de plus près
+## Regardez de plus près {#look}
 
 Choisissez une texture. À gauche, l'image telle qu'elle est sur le disque. À droite, choisissez à quoi la comparer : la passe 1 seule, l'IA seule, ou les deux passes.
 
 {{< hd-lab >}}
 
-## Ce que l'outil fait autour des deux passes
+## Ce que l'outil fait autour des deux passes {#tool}
 
 Agrandir ne suffit pas : le jeu doit encore accepter les nouvelles images, et les dalles doivent encore se raccorder. L'outil fait donc aussi ceci :
 
 {{< hd-care >}}
 
-## Quels jeux ont des textures HD
+## Quels jeux ont des textures HD {#games}
 
 {{< hd-games >}}
 
 Micro Machines V3 et Dragon Ball - Final Bout utilisent DualPass HD. Grand Theft Auto n'utilise qu'une passe, faite pour ses propres dessins. Micro Maniacs n'a pas encore de pack HD.
 
-## Activez-les
+## Activez-les {#on}
 
 1. Construisez d'abord le jeu, avec son [guide d'installation]({{< ref "/get-started" >}}).
 2. Suivez la partie HD de la page de votre jeu : elle donne la commande ou le bouton exact.
@@ -46,14 +46,14 @@ Micro Machines V3 et Dragon Ball - Final Bout utilisent DualPass HD. Grand Theft
 
 La passe 2 demande une carte graphique avec Vulkan ou Metal. Real-ESRGAN se télécharge une seule fois, environ 50 Mo.
 
-## Deux sortes de pack
+## Deux sortes de pack {#packs}
 
 - **Fait par votre ordinateur**, à partir de votre disque. C'est celui décrit ici.
 - **Dessiné par un artiste.** Vous le placez à la main dans le dossier `mods/texture-packs` du jeu. L'outil automatique ne touche pas à un pack qu'il n'a pas fait.
 
 Le jeu utilise un seul pack à la fois. Nous n'en partageons aucun : un pack fait à partir de votre disque contient les dessins du jeu, gardez-le donc pour vous.
 
-## Limites
+## Limites {#limits}
 
 - Un pack HD rend les dessins d'origine plus grands et plus nets. Il ne les redessine pas et n'ajoute aucun détail.
 - Une surface peinte d'une seule couleur unie n'a pas de texture : un pack ne la change pas.
@@ -61,7 +61,7 @@ Le jeu utilise un seul pack à la fois. Nous n'en partageons aucun : un pack fai
 - Un jeu de couleurs que le jeu ne fabrique qu'en cours de partie, comme un fondu ou une surbrillance, utilise l'image de la passe 1.
 - Sans carte graphique capable de faire la passe 2, la passe 1 est utilisée seule.
 
-## Les images d'origine s'affichent encore
+## Les images d'origine s'affichent encore {#still}
 
 - Le bouton HD est désactivé dans la page **Mods**, ou le moteur d'affichage n'est pas OpenGL.
 - Vous avez chargé une sauvegarde instantanée faite sans le pack. Les images HD reviennent à l'écran suivant.

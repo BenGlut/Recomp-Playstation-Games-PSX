@@ -1,5 +1,5 @@
 ---
-source_sha: "86d75cd1f6d7"
+source_sha: "5f89e17b265d"
 title: "高清纹理"
 description: "PlayStation（PS1）游戏的高清纹理：每张图片放大 4 倍，分两遍处理，先 Scale2x，再 Real-ESRGAN。在你的电脑上用你自己的光盘制作。"
 layout: hd
@@ -7,37 +7,37 @@ card: "img/site/card-hd.jpg"
 date: 2026-12-25
 weight: 2
 ---
-## 什么是 DualPass HD
+## 什么是 DualPass HD {#dualpass}
 
 DualPass HD 是我们为 PlayStation（PS1）游戏制作高清纹理的方法。它把游戏里的每张图片加宽 4 倍、加高 4 倍，也就是像素变成 16 倍，分两遍完成。第 1 遍是 Scale2x，一条简单的规则，把锯齿状的边缘变圆滑，不会凭空添加任何东西。第 2 遍是 [Real-ESRGAN](https://github.com/xinntao/Real-ESRGAN)，一个 AI 模型，把这张干净的图片变平滑。纹理包由你自己的电脑用你自己的光盘制作。
 
 {{< hd-pipeline >}}
 
-## 为什么是两遍，而不是一遍
+## 为什么是两遍，而不是一遍 {#why}
 
 PlayStation 的纹理非常小：一个字母可能只有 6 个像素宽。让 AI 模型把这样的图片一次放大 4 倍，它只能靠猜：细小的字母会被弄坏，浅淡的花纹会被抹掉。用 DualPass HD，模型从一张已经干净的图片开始，只需要再放大一倍。
 
 {{< hd-versus >}}
 
-## 凑近看看
+## 凑近看看 {#look}
 
 选一张纹理。左边是光盘上原本的图片。右边可以选择和什么比较：只做第 1 遍、只用 AI，或者两遍都做。
 
 {{< hd-lab >}}
 
-## 两遍之外，工具还做了什么
+## 两遍之外，工具还做了什么 {#tool}
 
 只放大是不够的：游戏还得接受这些新图片，相邻的贴图块还得拼得上。所以工具还会做这些事：
 
 {{< hd-care >}}
 
-## 哪些游戏有高清纹理
+## 哪些游戏有高清纹理 {#games}
 
 {{< hd-games >}}
 
 Micro Machines V3 和 Dragon Ball - Final Bout 使用 DualPass HD。Grand Theft Auto 只处理一遍，这一遍是专门为它的美术素材做的。Micro Maniacs 还没有高清纹理包。
 
-## 如何启用
+## 如何启用 {#on}
 
 1. 先按照[安装教程]({{< ref "/get-started" >}})把游戏构建好。
 2. 按照游戏页面上“高清纹理”部分的说明操作：那里写明了具体的命令或开关。
@@ -46,14 +46,14 @@ Micro Machines V3 和 Dragon Ball - Final Bout 使用 DualPass HD。Grand Theft 
 
 第 2 遍需要支持 Vulkan 或 Metal 的显卡。Real-ESRGAN 只需下载一次，约 50 MB。
 
-## 两种纹理包
+## 两种纹理包 {#packs}
 
 - **由你的电脑制作**，来自你的光盘。本页介绍的就是这一种。
 - **由画师手绘**：你需要自己把它放进游戏的 `mods/texture-packs` 文件夹。自动工具不会改动其他来源的纹理包。
 
 游戏一次只能使用一个纹理包。我们不分享任何纹理包：用你的光盘做出来的纹理包里有游戏的美术素材，所以请留着自己用。
 
-## 局限
+## 局限 {#limits}
 
 - 高清纹理包让原来的图案更大、更干净。它不会重画图案，也不会增加新的细节。
 - 只涂了一种纯色的表面没有纹理：纹理包不会改变它。
@@ -61,7 +61,7 @@ Micro Machines V3 和 Dragon Ball - Final Bout 使用 DualPass HD。Grand Theft 
 - 游戏运行时才生成的一组颜色（比如淡入淡出或高亮）使用第 1 遍的图片。
 - 如果显卡无法运行第 2 遍，就只使用第 1 遍。
 
-## 看到的还是原来的画面
+## 看到的还是原来的画面 {#still}
 
 - **Mods** 页面里的高清开关没有打开，或者渲染器不是 OpenGL。
 - 你读取了一个即时存档，而它是在没有纹理包时保存的。到下一个画面，高清纹理就会恢复。

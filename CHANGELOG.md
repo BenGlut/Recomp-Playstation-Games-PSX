@@ -2,6 +2,12 @@
 
 ## 2026-12-25
 
+- The HD textures page is new: the same moment of play with the original and the HD textures (three games, a line to drag), one real
+  texture through the two passes of DualPass HD, one pass against two side by side, a close look to drag and magnify, what each game
+  has, and the limits. It works without scripts and with a keyboard.
+- Long pages list their sections beside the text on wide screens. Get started shows a picture of each game.
+- For search engines: titles say PS1 and "recompiled", descriptions answer the question, the sitemap gives the date of the last change
+  and the same language codes as the pages, the page for a missing address is no longer indexed, and each clip gives its real length.
 - Logos and icons take the place of many words: GitHub, Discord, Windows, macOS and Linux as buttons, and one icon for each fact and each addition of a game. The words stay for screen readers and show on hover.
 - The HD method in two passes is now called DualPass HD (before: TwinPass HD). The method is the same, and packs already made keep working.
 - Speed is now said in two numbers: the speed of the game, and the new pictures it draws each second. Micro Maniacs: Smooth motion

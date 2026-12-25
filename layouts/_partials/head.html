@@ -16,7 +16,7 @@
 <link rel="icon" href="{{ "favicon.svg" | relURL }}" type="image/svg+xml">
 <meta name="color-scheme" content="dark light">
 <meta name="theme-color" content="#0b0a0f">
-<meta property="og:type" content="website">
+<meta property="og:type" content="{{ if eq .Layout "hd" }}article{{ else }}website{{ end }}">
 <meta property="og:site_name" content="{{ T "site_name" }}">
 <meta property="og:title" content="{{ cond .IsHome (T "site_name") $m.title }}">
 <meta property="og:description" content="{{ $m.desc }}">
