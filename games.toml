@@ -24,6 +24,6 @@ accent_dark = "#5fce93"
 [[game]]
 id = "micro-maniacs"
 repo = "BenGlut/MicroManRecomp"
-branch = "macos"
+branch = "official-psxrecomp"
 accent = "#3650b8"
 accent_dark = "#93a8ff"
