@@ -7,7 +7,7 @@ everybody) and one page file per game and system in content/<lang>/games/. Stand
 import datetime, json, os, pathlib, re, sys, tomllib, urllib.error, urllib.request
 
 ROOT = pathlib.Path(__file__).resolve().parent.parent
-SITE = 'https://benglut.github.io'
+SITE = tomllib.loads((ROOT / 'hugo.toml').read_text())['baseURL'].rstrip('/')
 SYSTEMS = ('macos', 'windows', 'linux')
 KEYS = {'schema', 'id', 'name', 'original', 'year', 'serial', 'region', 'languages', 'summary', 'saves', 'after_build', 'image',
         'exe', 'tools', 'build', 'systems', 'hd', 'adds', 'mods', 'controls', 'status', 'known_issues'}

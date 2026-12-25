@@ -3,7 +3,7 @@
 <article class="gamepage g-{{ $g.id }}">
 <header><h1>{{ $g.original }} <small>{{ $g.year }}</small></h1><p class="lead">{{ partial "gt.html" $g.summary }}</p></header>
 <div class="cols"><div class="body">
-  {{ if $g.video }}<figure><video controls muted loop playsinline preload="none" width="{{ $g.video.w }}" height="{{ $g.video.h }}" poster="/img/{{ $g.id }}/poster.jpg"><source src="/video/{{ $g.id }}.mp4" type="video/mp4"></video><figcaption>{{ T "video_caption" }}</figcaption></figure>
+  {{ if $g.video }}<figure><video controls muted loop playsinline preload="none" width="{{ $g.video.w }}" height="{{ $g.video.h }}" poster="{{ printf "img/%s/poster.jpg" $g.id | relURL }}"><source src="{{ printf "video/%s.mp4" $g.id | relURL }}" type="video/mp4"></video><figcaption>{{ T "video_caption" }}</figcaption></figure>
   {{ else }}<figure>{{ partial "pic.html" (dict "id" $g.id "name" "main" "w" $g.pic.w "h" $g.pic.h "alt" (partial "gt.html" $g.pic.alt | plainify) "eager" true) }}</figure>{{ end }}
   <h2 id="install">{{ T "g_install" }}</h2>{{ partial "osbuttons.html" $g }}
   <h2 id="adds">{{ T "g_adds" }}</h2><ul>{{ range $g.adds }}<li>{{ partial "gt.html" .text }}</li>{{ end }}</ul>

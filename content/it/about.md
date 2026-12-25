@@ -1,5 +1,5 @@
 ---
-source_sha: "5b717d5f35c4"
+source_sha: "ecb14c7b6a0e"
 title: "Informazioni"
 description: "Chi fa questi progetti, perché, e grazie al lavoro di chi."
 weight: 7
@@ -19,4 +19,4 @@ Sono gratuiti, il loro codice sorgente è pubblico e nessuno ci guadagna.
 
 ## Aiuta i progetti
 
-La cosa più utile che puoi fare è giocare su **Windows o Linux** e raccontarci cosa succede: nessuno del team lo ha ancora fatto. Sono benvenute anche le correzioni alle traduzioni di questo sito, sulla [sua pagina GitHub](https://github.com/BenGlut/BenGlut.github.io/issues).
+La cosa più utile che puoi fare è giocare su **Windows o Linux** e raccontarci cosa succede: nessuno del team lo ha ancora fatto. Sono benvenute anche le correzioni alle traduzioni di questo sito, sulla [sua pagina GitHub](https://github.com/BenGlut/rebuilt-from-your-disc/issues).

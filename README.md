@@ -5,8 +5,8 @@
   This repository is the directory of the projects and the source of their website.
 </p>
 
-<p align="center"><b><a href="https://benglut.github.io/">Open the website: benglut.github.io</a></b><br>
-<a href="https://benglut.github.io/">English</a> · <a href="https://benglut.github.io/fr/">Français</a> · <a href="https://benglut.github.io/de/">Deutsch</a> · <a href="https://benglut.github.io/es/">Español</a> · <a href="https://benglut.github.io/it/">Italiano</a></p>
+<p align="center"><b><a href="https://benglut.github.io/rebuilt-from-your-disc/">Open the website: benglut.github.io/rebuilt-from-your-disc</a></b><br>
+<a href="https://benglut.github.io/rebuilt-from-your-disc/">English</a> · <a href="https://benglut.github.io/rebuilt-from-your-disc/fr/">Français</a> · <a href="https://benglut.github.io/rebuilt-from-your-disc/de/">Deutsch</a> · <a href="https://benglut.github.io/rebuilt-from-your-disc/es/">Español</a> · <a href="https://benglut.github.io/rebuilt-from-your-disc/it/">Italiano</a></p>
 
 <p align="center"><img src="static/img/site/card.jpg" alt="The four games: a fight, a city from above, tiny cars on a table, tiny runners" width="720"></p>
 
@@ -17,13 +17,13 @@
 
 | Game | Guide | Project | Version | Downloads |
 |---|---|---|---|---|
-| **Dragon Ball - Final Bout** (1997) | [Install and play](https://benglut.github.io/games/final-bout/) | [DragonBallFinalBoutRecomp](https://github.com/BenGlut/DragonBallFinalBoutRecomp) | <img src="https://img.shields.io/github/v/release/BenGlut/DragonBallFinalBoutRecomp?label=" alt="latest version"> | <img src="https://img.shields.io/github/downloads/BenGlut/DragonBallFinalBoutRecomp/total?label=" alt="downloads"> |
-| **Grand Theft Auto** (1997) | [Install and play](https://benglut.github.io/games/gta/) | [GrandTheftAutoRecomp](https://github.com/BenGlut/GrandTheftAutoRecomp) | <img src="https://img.shields.io/github/v/release/BenGlut/GrandTheftAutoRecomp?label=" alt="latest version"> | <img src="https://img.shields.io/github/downloads/BenGlut/GrandTheftAutoRecomp/total?label=" alt="downloads"> |
-| **Micro Machines V3** (1997) | [Install and play](https://benglut.github.io/games/micro-machines-v3/) | [MicroMachinesV3Recomp](https://github.com/BenGlut/MicroMachinesV3Recomp) | <img src="https://img.shields.io/github/v/release/BenGlut/MicroMachinesV3Recomp?label=" alt="latest version"> | <img src="https://img.shields.io/github/downloads/BenGlut/MicroMachinesV3Recomp/total?label=" alt="downloads"> |
-| **Micro Maniacs** (2000) | [Install and play](https://benglut.github.io/games/micro-maniacs/) | [MicroManRecomp](https://github.com/BenGlut/MicroManRecomp) | <img src="https://img.shields.io/github/v/release/BenGlut/MicroManRecomp?label=" alt="latest version"> | <img src="https://img.shields.io/github/downloads/BenGlut/MicroManRecomp/total?label=" alt="downloads"> |
+| **Dragon Ball - Final Bout** (1997) | [Install and play](https://benglut.github.io/rebuilt-from-your-disc/games/final-bout/) | [DragonBallFinalBoutRecomp](https://github.com/BenGlut/DragonBallFinalBoutRecomp) | <img src="https://img.shields.io/github/v/release/BenGlut/DragonBallFinalBoutRecomp?label=" alt="latest version"> | <img src="https://img.shields.io/github/downloads/BenGlut/DragonBallFinalBoutRecomp/total?label=" alt="downloads"> |
+| **Grand Theft Auto** (1997) | [Install and play](https://benglut.github.io/rebuilt-from-your-disc/games/gta/) | [GrandTheftAutoRecomp](https://github.com/BenGlut/GrandTheftAutoRecomp) | <img src="https://img.shields.io/github/v/release/BenGlut/GrandTheftAutoRecomp?label=" alt="latest version"> | <img src="https://img.shields.io/github/downloads/BenGlut/GrandTheftAutoRecomp/total?label=" alt="downloads"> |
+| **Micro Machines V3** (1997) | [Install and play](https://benglut.github.io/rebuilt-from-your-disc/games/micro-machines-v3/) | [MicroMachinesV3Recomp](https://github.com/BenGlut/MicroMachinesV3Recomp) | <img src="https://img.shields.io/github/v/release/BenGlut/MicroMachinesV3Recomp?label=" alt="latest version"> | <img src="https://img.shields.io/github/downloads/BenGlut/MicroMachinesV3Recomp/total?label=" alt="downloads"> |
+| **Micro Maniacs** (2000) | [Install and play](https://benglut.github.io/rebuilt-from-your-disc/games/micro-maniacs/) | [MicroManRecomp](https://github.com/BenGlut/MicroManRecomp) | <img src="https://img.shields.io/github/v/release/BenGlut/MicroManRecomp?label=" alt="latest version"> | <img src="https://img.shields.io/github/downloads/BenGlut/MicroManRecomp/total?label=" alt="downloads"> |
 
-New to this? [Get started](https://benglut.github.io/get-started/) takes you from the disc to the game in four steps.
-Programmers: [make your own port](https://benglut.github.io/make-your-own-port/).
+New to this? [Get started](https://benglut.github.io/rebuilt-from-your-disc/get-started/) takes you from the disc to the game in four steps.
+Programmers: [make your own port](https://benglut.github.io/rebuilt-from-your-disc/make-your-own-port/).
 
 ## How the site stays up to date
 
@@ -45,7 +45,7 @@ python3 tools/fetch.py && hugo server
 python3 tools/check_i18n.py && hugo --minify && python3 tools/check_site.py
 ```
 
-**Correct a translation or a mistake:** [open an issue](https://github.com/BenGlut/BenGlut.github.io/issues) or a pull request.
+**Correct a translation or a mistake:** [open an issue](https://github.com/BenGlut/rebuilt-from-your-disc/issues) or a pull request.
 
 ## License and legal
 

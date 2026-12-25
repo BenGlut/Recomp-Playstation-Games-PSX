@@ -4,7 +4,7 @@
   <h1>{{ T "home_title" }}</h1>
   <p class="lead">{{ T "home_lead" (dict "count" (len $games)) }}</p>
   <p>{{ with site.GetPage "/get-started" }}<a class="btn main" href="{{ .RelPermalink }}">{{ T "cta_start" }}</a>{{ end }}</p></div>
-  <ul class="wall">{{ range $games }}{{ $g := . }}{{ with site.GetPage (printf "/games/%s" .id) }}<li class="g-{{ $g.id }}"><a href="{{ .RelPermalink }}"><img src="/img/{{ $g.id }}/{{ $g.wall }}-480.jpg" width="480" height="360" alt="{{ $g.original }}"></a></li>{{ end }}{{ end }}</ul>
+  <ul class="wall">{{ range $games }}{{ $g := . }}{{ with site.GetPage (printf "/games/%s" .id) }}<li class="g-{{ $g.id }}"><a href="{{ .RelPermalink }}"><img src="{{ printf "img/%s/%s-480.jpg" $g.id $g.wall | relURL }}" width="480" height="360" alt="{{ $g.original }}"></a></li>{{ end }}{{ end }}</ul>
 </section>
 <aside class="rule"><strong>{{ T "rule_title" }}.</strong> {{ T "rule_text" }}</aside>
 <section aria-labelledby="games"><h2 id="games">{{ T "games_title" }}</h2>

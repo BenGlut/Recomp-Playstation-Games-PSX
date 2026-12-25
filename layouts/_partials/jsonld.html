@@ -9,7 +9,7 @@
 {{- end -}}
 {{- if and $p.Params.game (not $p.Params.os) -}}
   {{- $g := index hugo.Data.games $p.Params.game -}}
-  {{- $app := dict "@type" (slice "VideoGame" "SoftwareApplication") "name" $g.name "url" $p.Permalink "description" $m.desc "applicationCategory" "GameApplication" "operatingSystem" "macOS, Windows, Linux" "gamePlatform" "PC" "isAccessibleForFree" true "offers" (dict "@type" "Offer" "price" "0" "priceCurrency" "EUR") "softwareRequirements" (printf "Your own %s disc (%s)" $g.original $g.serial) "isBasedOn" (dict "@type" "VideoGame" "name" $g.original "datePublished" (string $g.year) "gamePlatform" "PlayStation") "image" (printf "/img/%s/card.jpg" $g.id | absURL) -}}
+  {{- $app := dict "@type" (slice "VideoGame" "SoftwareApplication") "name" $g.name "url" $p.Permalink "description" $m.desc "applicationCategory" "GameApplication" "operatingSystem" "macOS, Windows, Linux" "gamePlatform" "PC" "isAccessibleForFree" true "offers" (dict "@type" "Offer" "price" "0" "priceCurrency" "EUR") "softwareRequirements" (printf "Your own %s disc (%s)" $g.original $g.serial) "isBasedOn" (dict "@type" "VideoGame" "name" $g.original "datePublished" (string $g.year) "gamePlatform" "PlayStation") "image" (printf "img/%s/card.jpg" $g.id | absURL) -}}
   {{- with $g.live.version -}}{{- $app = merge $app (dict "softwareVersion" . "datePublished" $g.live.date "downloadUrl" $g.live.url) -}}{{- end -}}
   {{- $items = $items | append $app (dict "@type" "SoftwareSourceCode" "name" $g.name "codeRepository" (printf "https://github.com/%s" $g.repo)) -}}
 {{- end -}}

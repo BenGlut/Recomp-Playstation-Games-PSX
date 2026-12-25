@@ -18,5 +18,5 @@
 
 ## Optional
 
-- [games.json]({{ "/data/games.json" | absURL }}): the same facts as data
+- [games.json]({{ "data/games.json" | absURL }}): the same facts as data
 - [llms-full.txt]({{ (.OutputFormats.Get "llmsfull").Permalink }}): every page in one file

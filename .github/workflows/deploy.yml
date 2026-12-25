@@ -1,6 +1,6 @@
 name: Site
 # Builds, checks and publishes the site: on every push, every six hours (new versions and downloads of the games), and by hand:
-#   gh workflow run deploy.yml -R BenGlut/BenGlut.github.io
+#   gh workflow run deploy.yml -R BenGlut/rebuilt-from-your-disc
 on:
   push:
     branches: [main]

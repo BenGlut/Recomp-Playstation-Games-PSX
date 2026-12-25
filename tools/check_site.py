@@ -3,7 +3,8 @@
 import collections, hashlib, html.parser, json, pathlib, re, subprocess, sys, tomllib, urllib.parse
 ROOT = pathlib.Path(__file__).resolve().parent.parent
 PUB = pathlib.Path(sys.argv[1] if len(sys.argv) > 1 else ROOT / 'public').resolve()
-SITE = 'https://benglut.github.io'
+SITE = tomllib.loads((ROOT / 'hugo.toml').read_text())['baseURL'].rstrip('/')      # the only place that holds the address
+BASE = urllib.parse.urlparse(SITE).path        # '' at the root of a host, '/name' in a project's site
 HOSTS = set((ROOT / 'tools/allowed_hosts.txt').read_text().split())
 BUD = tomllib.loads((ROOT / 'tools/budgets.toml').read_text())
 FORBID = {l.split()[0] for l in (ROOT / 'tools/forbidden.sha256').read_text().splitlines() if l and l[0] != '#'}
@@ -59,7 +60,7 @@ for p, g in pages.items():
     for m in re.findall(r'@[A-Z_]+@|\bTODO\b|\bTBD\b|\bXXX\b|lorem ipsum|undefined|<no value>|\[i18n\]|ZgotmplZ|\{\{|&lt;nil|map\[', raw + text): err('left-over text: %s' % m)
     for lang, h in g.alt.items():
         if lang == 'x-default': continue
-        t = PUB / urllib.parse.urlparse(h).path.strip('/') / 'index.html' if h.endswith('/') else None
+        t = PUB / urllib.parse.urlparse(h).path.removeprefix(BASE).strip('/') / 'index.html' if h.endswith('/') else None
         if t and (t not in pages or SITE + u not in pages[t].alt.values()): err('hreflang %s is not reciprocal' % lang)
     for tag, l in set(g.links):
         q = urllib.parse.urlparse(l)
@@ -68,7 +69,10 @@ for p, g in pages.items():
             if tag in ('img', 'script', 'source', 'video', 'link'): err('loads something from outside: %s' % l)
             continue
         if q.scheme not in ('', 'https'): err('odd link: %s' % l); continue
-        path = urllib.parse.unquote(q.path) or u
+        path = urllib.parse.unquote(q.path) or BASE + u
+        if path.startswith('/'):
+            if not path.startswith(BASE + '/'): err('link outside the site: %s' % l); continue
+            path = path.removeprefix(BASE)
         t = (PUB / path.strip('/')) if path.startswith('/') else (p.parent / path)
         t = t / 'index.html' if path.endswith('/') else t
         if not t.is_file(): err('dead link: %s' % l)
