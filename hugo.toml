@@ -1,0 +1,82 @@
+baseURL = "https://benglut.github.io/"
+defaultContentLanguage = "en"
+defaultContentLanguageInSubdir = false
+enableRobotsTXT = true
+disableKinds = ["taxonomy", "term", "RSS"]
+enableMissingTranslationPlaceholders = true
+printI18nWarnings = true
+timeZone = "UTC"
+
+[languages.en]
+locale = "en"
+label = "English"
+direction = "ltr"
+weight = 1
+contentDir = "content/en"
+title = "PlayStation games, rebuilt for your computer"
+
+[languages.fr]
+locale = "fr"
+label = "Français"
+direction = "ltr"
+weight = 2
+contentDir = "content/fr"
+title = "Des jeux PlayStation reconstruits pour votre ordinateur"
+
+[languages.de]
+locale = "de"
+label = "Deutsch"
+direction = "ltr"
+weight = 3
+contentDir = "content/de"
+title = "PlayStation-Spiele, neu gebaut für Ihren Computer"
+
+[languages.es]
+locale = "es"
+label = "Español"
+direction = "ltr"
+weight = 4
+contentDir = "content/es"
+title = "Juegos de PlayStation reconstruidos para tu ordenador"
+
+[languages.it]
+locale = "it"
+label = "Italiano"
+direction = "ltr"
+weight = 5
+contentDir = "content/it"
+title = "Giochi PlayStation ricostruiti per il tuo computer"
+
+[mediaTypes."text/plain"]
+suffixes = ["txt"]
+
+[outputFormats.llms]
+mediaType = "text/plain"
+baseName = "llms"
+isPlainText = true
+rel = "alternate"
+
+[outputFormats.llmsfull]
+mediaType = "text/plain"
+baseName = "llms-full"
+isPlainText = true
+rel = "alternate"
+
+[outputFormats.feed]
+mediaType = "application/rss+xml"
+baseName = "releases"
+rel = "alternate"
+
+[outputs]
+home = ["html", "llms", "llmsfull", "feed"]
+section = ["html", "markdown"]
+page = ["html", "markdown"]
+
+[markup.goldmark.renderer]
+unsafe = true
+
+[markup.highlight]
+codeFences = false
+
+[sitemap]
+changefreq = "weekly"

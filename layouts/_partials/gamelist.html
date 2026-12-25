@@ -1,0 +1,1 @@
+{{- $l := slice -}}{{- range hugo.Data.site.order -}}{{- $l = $l | append (index hugo.Data.games .) -}}{{- end -}}{{- return $l -}}

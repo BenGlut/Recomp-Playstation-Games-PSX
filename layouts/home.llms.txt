@@ -1,0 +1,22 @@
+# {{ T "site_name" }}
+
+> {{ T "home_desc" }}
+
+{{ T "rule_title" }}. {{ T "rule_text" }}
+
+## {{ T "games_title" }}
+{{ range partial "gamelist.html" . }}{{ $g := . }}{{ with site.GetPage (printf "/games/%s" .id) }}
+- [{{ $g.original }}]({{ (.OutputFormats.Get "markdown").Permalink }}): {{ partial "gt.html" $g.summary | plainify }} {{ $g.serial }}, {{ or $g.live.version (T "plate_soon") }}.{{ end }}{{ end }}
+
+## {{ T "nav_start" }}
+{{ range site.RegularPages }}{{ if not .Params.game }}
+- [{{ .Title }}]({{ (.OutputFormats.Get "markdown").Permalink }}): {{ .Description }}{{ end }}{{ end }}
+
+## {{ T "cta_install" }}
+{{ range site.RegularPages }}{{ if .Params.os }}{{ $m := partial "meta.html" . }}
+- [{{ $m.title }}]({{ (.OutputFormats.Get "markdown").Permalink }}){{ end }}{{ end }}
+
+## Optional
+
+- [games.json]({{ "/data/games.json" | absURL }}): the same facts as data
+- [llms-full.txt]({{ (.OutputFormats.Get "llmsfull").Permalink }}): every page in one file

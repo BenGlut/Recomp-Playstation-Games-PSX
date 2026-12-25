@@ -1,0 +1,12 @@
+# {{ T "site_name" }}
+
+> {{ T "home_desc" }}
+{{ range partial "gamelist.html" . }}{{ with site.GetPage (printf "/games/%s" .id) }}
+---
+
+{{ partial "mdpage.md" . }}
+{{ end }}{{ end }}{{ range site.RegularPages }}
+---
+
+{{ partial "mdpage.md" . }}
+{{ end }}

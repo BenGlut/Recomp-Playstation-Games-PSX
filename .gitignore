@@ -1,0 +1,9 @@
+/public/
+/resources/
+/data/
+/static/data/
+/content/*/games/
+.hugo_build.lock
+__pycache__/
+.DS_Store
+/assets/css/accents.css

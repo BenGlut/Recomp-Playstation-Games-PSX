@@ -1,0 +1,95 @@
+schema = 1
+id = "micro-maniacs"
+name = "Micro Maniacs Recompiled"
+original = "Micro Maniacs"
+year = 2000
+serial = "SLES-01921"
+region = "Europe (PAL)"
+languages = ["en", "fr", "de", "es", "it"]
+summary = "The party racer on foot, with online play and widescreen."
+saves = "saves"
+after_build = ["PLAY"]
+
+[image]
+cue = 1
+bin = 1
+chd = false
+note = "The image holds two tracks."
+
+[exe]
+macos = "Micro_Maniacs__Recompiled"
+windows = "Micro_Maniacs__Recompiled.exe"
+linux = "Micro_Maniacs__Recompiled"
+
+[tools]
+macos = ["xcode-select --install"]
+windows = []
+linux = ["cmake", "ninja", "python3 (3.11 or newer)", "gcc/g++ or clang"]
+
+[build]
+time = "under 2 minutes"
+memory = ""
+measured_on = "Apple Silicon Mac"
+
+[systems]
+macos = "played"
+windows = "built"
+linux = "built"
+
+[hd]
+method = "none"
+command = ""
+ai_pass = false
+time = ""
+size = ""
+needs = []
+
+[[adds]]
+id = "netplay"
+text = "Online play, and up to 5 players on one computer"
+
+[[adds]]
+id = "widescreen"
+text = "Widescreen 16:9"
+
+[[adds]]
+id = "smooth"
+text = "Smooth motion: pictures drawn in between, up to your screen's rate"
+
+[[adds]]
+id = "cheats"
+text = "Optional cheats"
+
+[[mods]]
+id = "mmr.widescreen"
+name = "Widescreen"
+text = "16:9 picture; online, the host's choice applies to everyone"
+since = ""
+tested = "macOS"
+experimental = false
+offline_only = false
+
+[[mods]]
+id = "mmr.cheats"
+name = "Cheats"
+text = "Optional cheats; online, the host's choice applies to everyone"
+since = ""
+tested = ""
+experimental = false
+offline_only = false
+
+[[status]]
+area = "Boot, menus, races, Vs, movies, sound"
+state = "Works"
+
+[[status]]
+area = "Memory card: save and load"
+state = "Works"
+
+[[status]]
+area = "Netplay"
+state = "Two copies on one Mac"
+
+[[status]]
+area = "Eight players"
+state = "Experimental, build from source only"

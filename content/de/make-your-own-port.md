@@ -1,0 +1,53 @@
+---
+source_sha: "fca8281cc2e6"
+title: "Eigene Portierung"
+description: "Für alle, die schon programmieren: wie diese Projekte entstehen und wie man eines für ein anderes Spiel beginnt."
+weight: 6
+---
+Diese Seite richtet sich an Fortgeschrittene. Wenn Sie spielen möchten, gehen Sie zu [Erste Schritte]({{< ref "/get-started" >}}).
+
+## Die Idee
+
+[psxrecomp](https://github.com/RetroPortingToolKit/psxrecomp) liest den Maschinencode eines PlayStation-Spiels und schreibt ihn in C neu. Ein normaler Compiler macht aus diesem C-Code dann ein Programm für Ihren Computer. Eine Laufzeitumgebung übernimmt die Rolle der Konsole: Grafik, Ton, Disc, Controller.
+
+## Was Sie brauchen
+
+- Ihre eigene Disc und Geduld: Der erste Start gelingt schnell, die letzten Details dauern lange.
+- Einen Mac oder PC mit 16 GB Arbeitsspeicher, CMake, Ninja, einen C/C++-Compiler und Python 3.11 oder neuer.
+- Die [Anleitung von psxrecomp](https://github.com/RetroPortingToolKit/psxrecomp/blob/master/docs/GETTING_STARTED.md).
+
+## Die Reihenfolge, die funktioniert
+
+1. Prüfen Sie Ihr Disc-Abbild und notieren Sie die Seriennummer.
+2. Legen Sie das Projekt mit dem Titelwerkzeug des Frameworks an und bringen Sie das erste Bild auf den Schirm.
+3. Finden Sie die Teile des Spiels, die erst später geladen werden (Menüs, Level), und lassen Sie auch diese vorab übersetzen.
+4. Spielen Sie. Schreiben Sie auf, was funktioniert, was fehlschlägt und was Sie nicht getestet haben.
+5. Erst dann: Mods, HD-Texturen, ein Release.
+
+## Wohin eine Korrektur gehört
+
+Bearbeiten Sie nie den erzeugten C-Code. Gehen Sie in dieser Reihenfolge vor:
+
+1. die Konfiguration des Spiels;
+2. eine Mod, wenn das Verhalten wählbar sein soll;
+3. das Framework, per Pull Request, wenn andere Spiele dasselbe Problem hätten. Schauen Sie zuerst, ob es schon einen offenen Pull Request dafür gibt.
+
+## Testen wie eine Maschine
+
+Die Laufzeitumgebung hat einen Debug-Server: Ein Skript kann Tasten drücken, den Speicher lesen und Bilder speichern. Warten Sie auf einen Wert im Speicher, nicht auf eine Anzahl von Sekunden. Testen Sie das Spiel immer auch mit allen Mods ausgeschaltet.
+
+## Ehrlich veröffentlichen
+
+- Kein Spielcode, keine Bilder oder Töne von der Disc, kein BIOS.
+- Ein Kit, das das Spiel auf dem Computer der Spielenden baut.
+- Sagen Sie, was gespielt wurde, auf welchem System, und was noch niemand ausprobiert hat.
+- Öffnen Sie das Kit selbst so, wie es ein neuer Spieler tun würde, bevor Sie es veröffentlichen.
+
+## Beispiele zum Nachlesen
+
+Die vier Projekte sind öffentlich. Jedes hat eine Datei `NOTES.md`, die erklärt, wie sein Spiel funktioniert.
+
+- [Dragon Ball - Final Bout](https://github.com/BenGlut/DragonBallFinalBoutRecomp)
+- [Grand Theft Auto](https://github.com/BenGlut/GrandTheftAutoRecomp)
+- [Micro Machines V3](https://github.com/BenGlut/MicroMachinesV3Recomp)
+- [Micro Maniacs](https://github.com/BenGlut/MicroManRecomp)

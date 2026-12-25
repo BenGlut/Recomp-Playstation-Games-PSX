@@ -1,0 +1,115 @@
+#!/usr/bin/env python3
+"""fetch.py [--offline]: collect the facts of every game and write what the site is built from.
+
+Reads games.toml, each game's site/game.toml (from its repository, else facts/<id>.toml here), the public
+GitHub release API and text/<lang>.toml. Writes data/ (for the templates), static/data/games.json (for
+everybody) and one page file per game and system in content/<lang>/games/. Standard library only."""
+import datetime, json, os, pathlib, re, sys, tomllib, urllib.error, urllib.request
+
+ROOT = pathlib.Path(__file__).resolve().parent.parent
+SITE = 'https://benglut.github.io'
+SYSTEMS = ('macos', 'windows', 'linux')
+KEYS = {'schema', 'id', 'name', 'original', 'year', 'serial', 'region', 'languages', 'summary', 'saves', 'after_build', 'image',
+        'exe', 'tools', 'build', 'systems', 'hd', 'adds', 'mods', 'controls', 'status', 'known_issues'}
+OPTIONAL = {'mods', 'controls', 'known_issues'}
+
+
+def get(url, raw=False):
+    head = {'User-Agent': 'site-build', 'Accept': 'application/vnd.github+json'}
+    if os.environ.get('GITHUB_TOKEN') and url.startswith('https://api.github.com/'):
+        head['Authorization'] = 'Bearer ' + os.environ['GITHUB_TOKEN']
+    with urllib.request.urlopen(urllib.request.Request(url, headers=head), timeout=30) as r:
+        body = r.read()
+    return body.decode() if raw else json.loads(body)
+
+
+def facts(game):
+    """the game's own file when its repository has one, else the copy kept here"""
+    try:
+        text = get('https://raw.githubusercontent.com/%s/%s/site/game.toml' % (game['repo'], game['branch']), raw=True)
+        where = game['repo']
+    except (urllib.error.URLError, TimeoutError):
+        text, where = (ROOT / 'facts' / (game['id'] + '.toml')).read_text(), 'facts/'
+    f = tomllib.loads(text)
+    bad = (set(f) - KEYS) | (KEYS - OPTIONAL - set(f))
+    if bad:
+        sys.exit('%s: site/game.toml: missing or unknown keys: %s' % (game['id'], ', '.join(sorted(bad))))
+    if f['id'] != game['id'] or f['schema'] != 1:
+        sys.exit('%s: site/game.toml has another id or schema' % game['id'])
+    print('%-20s facts from %s' % (game['id'], where))
+    return f
+
+
+def live(game):
+    """versions, files and downloads, from the release API"""
+    rels = [r for r in get('https://api.github.com/repos/%s/releases?per_page=100' % game['repo']) if not r['draft'] and not r['prerelease']]
+    out = {'version': '', 'date': '', 'url': '', 'assets': {}, 'downloads': sum(a['download_count'] for r in rels for a in r['assets']),
+           'issues': get('https://api.github.com/repos/' + game['repo'])['has_issues'], 'releases': []}
+    for r in rels:
+        out['releases'].append({'version': r['tag_name'].lstrip('v'), 'date': r['published_at'], 'url': r['html_url']})
+    if rels:
+        r = rels[0]
+        out.update(version=r['tag_name'].lstrip('v'), date=r['published_at'], url=r['html_url'])
+        for a in r['assets']:
+            for s in SYSTEMS:
+                if a['name'].endswith('.zip') and '-%s-' % s in a['name']:
+                    out['assets'][s] = {'name': a['name'], 'url': a['browser_download_url'], 'size': round(a['size'] / 1e6)}
+        sizes = [a['size'] for a in out['assets'].values()]
+        out['size'] = '%d' % max(sizes) if sizes else ''
+    return out
+
+
+def write(path, obj):
+    path.parent.mkdir(parents=True, exist_ok=True)
+    path.write_text(json.dumps(obj, ensure_ascii=False, indent=1, sort_keys=True) + '\n')
+
+
+def main():
+    conf = tomllib.loads((ROOT / 'games.toml').read_text())['game']
+    pics = tomllib.loads((ROOT / 'static/img/pictures.toml').read_text())
+    previous = {}
+    games = {}
+    for c in conf:
+        g = facts(c)
+        try:
+            g['live'] = live(c)
+        except (urllib.error.URLError, TimeoutError) as e:
+            print('::warning::%s: release API failed (%s), using the facts of the live site' % (c['id'], e))
+            previous = previous or get(SITE + '/data/games.json')
+            g['live'] = previous['games'][c['id']]['live']
+        g.update(repo=c['repo'], **pics[c['id']])
+        for k in OPTIONAL:
+            g.setdefault(k, [])
+        games[c['id']] = g
+    now = datetime.datetime.now(datetime.timezone.utc).strftime('%Y-%m-%dT%H:%M:%SZ')
+    rel = sorted(({'game': g['original'], **r} for g in games.values() for r in g['live']['releases']), key=lambda r: r['date'], reverse=True)
+    write(ROOT / 'data/games.json', games)
+    write(ROOT / 'data/site.json', {'order': [c['id'] for c in conf], 'checked': now, 'releases': rel})
+    write(ROOT / 'static/data/games.json', {'schema': 1, 'checked': now, 'site': SITE + '/', 'games': games})
+    langs = list(tomllib.loads((ROOT / 'hugo.toml').read_text())['languages'])
+    offers, text = {}, {}
+    for l in langs:
+        t = tomllib.loads((ROOT / 'i18n' / (l + '.toml')).read_text())
+        offers[l] = {'text': t['lang_offer'], 'go': t['lang_go'], 'stay': t['lang_dismiss']}
+        if l != 'en':
+            text[l] = tomllib.loads((ROOT / 'text' / (l + '.toml')).read_text())
+        for i, c in enumerate(conf):
+            base = ROOT / 'content' / l / 'games' / c['id']
+            (base / 'install').mkdir(parents=True, exist_ok=True)
+            g = games[c['id']]
+            (base / 'index.md').unlink(missing_ok=True)
+            (base / '_index.md').write_text('---\ntitle: "%s"\ngame: %s\nlayout: game\nweight: %d\n---\n' % (g['original'], c['id'], i + 1))
+            (base / 'install' / '_index.md').write_text('---\ntitle: "%s"\nbuild:\n  render: never\n  list: never\n---\n' % g['original'])
+            for n, s in enumerate(SYSTEMS):
+                (base / 'install' / (s + '.md')).write_text('---\ntitle: "%s, %s"\ngame: %s\nos: %s\nlayout: install\nweight: %d\n---\n' % (g['original'], s, c['id'], s, i * 10 + n + 20))
+        (ROOT / 'content' / l / 'games' / '_index.md').write_text('---\ntitle: "%s"\nbuild:\n  render: never\n  list: never\n---\n' % t['nav_games'])
+    write(ROOT / 'data/offers.json', offers)
+    write(ROOT / 'data/text.json', text)
+    css = ''.join('.g-%s{--acc:%s;--on:#fffdf8}' % (c['id'], c['accent']) for c in conf)
+    dark = ''.join('%%s.g-%s{--acc:%s;--on:#0e0f12}' % (c['id'], c['accent_dark']) for c in conf)
+    (ROOT / 'assets/css').mkdir(parents=True, exist_ok=True)
+    (ROOT / 'assets/css/accents.css').write_text(css + '\n@media (prefers-color-scheme:dark){' + dark.replace('%s', ':root:not([data-theme=light]) ') + '}\n' + dark.replace('%s', ':root[data-theme=dark] ') + '\n')
+
+
+if __name__ == '__main__':
+    main()

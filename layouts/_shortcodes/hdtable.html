@@ -1,0 +1,3 @@
+<div class="scroll"><table><thead><tr><th scope="col">{{ T "col_game" }}</th><th scope="col">{{ T "col_how" }}</th><th scope="col">{{ T "col_time" }}</th><th scope="col">{{ T "col_size" }}</th></tr></thead><tbody>
+{{ range partial "gamelist.html" . }}{{ $g := . }}<tr><th scope="row">{{ with site.GetPage (printf "/games/%s" .id) }}<a href="{{ .RelPermalink }}#hd">{{ $g.original }}</a>{{ end }}</th>{{ if eq .hd.method "none" }}<td colspan="3">{{ T "hd_none" }}</td>{{ else }}<td>{{ T (printf "hd_%s" .hd.method) }} · {{ T (cond .hd.ai_pass "hd_two_passes" "hd_one_pass") }}</td><td>{{ partial "gt.html" .hd.time }}</td><td>{{ with .hd.size }}{{ partial "gt.html" . }}{{ else }}–{{ end }}</td>{{ end }}</tr>
+{{ end }}</tbody></table></div>

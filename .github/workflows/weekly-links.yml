@@ -1,0 +1,25 @@
+name: Links
+# Once a week: do the outside links still answer? A dead one fails this run only; the site is not blocked.
+on:
+  schedule:
+    - cron: "40 6 * * 1"
+  workflow_dispatch:
+
+permissions:
+  contents: read
+
+jobs:
+  links:
+    runs-on: ubuntu-latest
+    timeout-minutes: 10
+    steps:
+      - uses: actions/checkout@v4
+      - name: Fetch every outside link of the English pages and of the game facts
+        run: |
+          grep -rhoE 'https://[^] )>"`]+' content/en README.md i18n/en.toml | grep -v 'img.shields.io' | sort -u > links.txt
+          bad=0
+          while read -r u; do
+            code=$(curl -s -o /dev/null -L -m 30 --retry 2 -A 'Mozilla/5.0 (link check)' -w '%{http_code}' "$u" || true)
+            case "$code" in 2*|3*|429) ;; *) echo "::error::$code $u"; bad=1 ;; esac
+          done < links.txt
+          exit $bad

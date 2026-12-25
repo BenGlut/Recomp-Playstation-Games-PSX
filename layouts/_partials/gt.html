@@ -1,0 +1,4 @@
+{{- /* a short text of a game's facts in the page's language; English (marked) when there is no translation yet */ -}}
+{{- $lang := site.Language.Name -}}
+{{- if or (eq $lang "en") (not .) -}}{{ . }}
+{{- else -}}{{- with index (index hugo.Data.text $lang) . -}}{{ . }}{{- else -}}<span lang="en">{{ . }}</span>{{- end -}}{{- end -}}

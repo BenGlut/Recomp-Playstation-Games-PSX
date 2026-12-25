@@ -1,0 +1,1 @@
+{{- if gt .image.bin 1.0 -}}{{ T "image_many" (dict "bin" .image.bin) }}{{- else if .image.chd -}}{{ T "image_chd" }}{{- else -}}{{ T "image_one" }}{{- end -}}

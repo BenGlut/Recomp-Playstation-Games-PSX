@@ -1,0 +1,29 @@
+# The games of the site, in the order they are shown. To add a game: one block here, facts/<id>.toml (or
+# site/game.toml in the game's repository), pictures in static/img/<id>/, translations in text/<lang>.toml.
+[[game]]
+id = "final-bout"
+repo = "BenGlut/DragonBallFinalBoutRecomp"
+branch = "main"
+accent = "#b4540a"
+accent_dark = "#f59a45"
+
+[[game]]
+id = "gta"
+repo = "BenGlut/GrandTheftAutoRecomp"
+branch = "main"
+accent = "#7a6200"
+accent_dark = "#e6c229"
+
+[[game]]
+id = "micro-machines-v3"
+repo = "BenGlut/MicroMachinesV3Recomp"
+branch = "main"
+accent = "#12703f"
+accent_dark = "#5fce93"
+
+[[game]]
+id = "micro-maniacs"
+repo = "BenGlut/MicroManRecomp"
+branch = "macos"
+accent = "#3650b8"
+accent_dark = "#93a8ff"

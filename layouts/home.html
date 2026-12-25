@@ -1,0 +1,26 @@
+{{ define "main" }}
+{{ $games := partial "gamelist.html" . }}
+<section class="hero">
+  <h1>{{ T "home_title" }}</h1>
+  <p class="lead">{{ T "home_lead" (dict "count" (len $games)) }}</p>
+  <p>{{ with site.GetPage "/get-started" }}<a class="btn main" href="{{ .RelPermalink }}">{{ T "cta_start" }}</a>{{ end }}</p>
+</section>
+<aside class="rule"><strong>{{ T "rule_title" }}</strong> {{ T "rule_text" }}</aside>
+<section aria-labelledby="games"><h2 id="games">{{ T "games_title" }}</h2>
+{{ range $i, $g := $games }}
+<article class="game g-{{ $g.id }}">
+  {{ $page := site.GetPage (printf "/games/%s" $g.id) }}
+  <div class="shot">{{ partial "pic.html" (dict "id" $g.id "name" "main" "w" $g.pic.w "h" $g.pic.h "alt" (partial "gt.html" $g.pic.alt | plainify) "eager" (eq $i 0) "sizes" "(min-width: 60rem) 32rem, 100vw") }}</div>
+  <div class="txt">
+    <h3><a href="{{ $page.RelPermalink }}">{{ $g.original }}</a> <small>{{ $g.year }}</small></h3>
+    <p>{{ partial "gt.html" $g.summary }}</p>
+    <p class="tag"><bdi>{{ $g.serial }}</bdi>{{ with $g.live.version }} · {{ T "col_version" }} <bdi>{{ . }}</bdi>{{ else }} · {{ T "plate_soon" }}{{ end }}</p>
+    <p class="lbl">{{ T "cta_install" }}</p>{{ partial "osbuttons.html" $g }}
+  </div>
+</article>
+{{ end }}</section>
+<section aria-labelledby="how"><h2 id="how">{{ T "how_title" }}</h2>
+<ol class="how">{{ range slice "1" "2" "3" }}<li><h3>{{ T (printf "how_%s_t" .) }}</h3><p>{{ T (printf "how_%s" .) }}</p></li>{{ end }}</ol></section>
+<section class="new"><h2>{{ T "new_title" }}</h2><p>{{ T "new_text" }}</p><p>{{ with site.GetPage "/get-started" }}<a class="btn main" href="{{ .RelPermalink }}">{{ T "nav_start" }}</a>{{ end }}</p></section>
+<section aria-labelledby="rel"><h2 id="rel">{{ T "releases_title" }}</h2>{{ partial "releases.html" (dict "n" 3) }}</section>
+{{ end }}

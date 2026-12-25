@@ -1,0 +1,1 @@
+{{- $id := .id -}}<ul class="os">{{ range slice "macos" "windows" "linux" }}{{ $os := . }}{{ with site.GetPage (printf "/games/%s/install/%s" $id .) }}<li><a class="btn" data-os="{{ $os }}" href="{{ .RelPermalink }}">{{ partial "osname.html" $os }}</a></li>{{ end }}{{ end }}</ul>

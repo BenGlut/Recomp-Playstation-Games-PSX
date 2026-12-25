@@ -1,0 +1,1 @@
+{{ define "main" }}<article class="prose"><h1>{{ T "nf_title" }}</h1><p>{{ T "nf_text" }}</p><ul>{{ range partial "gamelist.html" . }}{{ $g := . }}{{ with site.GetPage (printf "/games/%s" .id) }}<li><a href="{{ .RelPermalink }}">{{ $g.original }}</a></li>{{ end }}{{ end }}</ul></article>{{ end }}

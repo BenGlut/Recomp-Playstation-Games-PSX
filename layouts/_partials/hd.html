@@ -1,0 +1,5 @@
+{{ $g := . }}{{ if eq $g.hd.method "none" }}<p>{{ T "hd_none" }}</p>{{ else }}
+<p>{{ T (cond $g.hd.ai_pass "hd_two_passes" "hd_one_pass") }} · {{ partial "gt.html" $g.hd.time }}{{ with $g.hd.size }} · {{ partial "gt.html" . }}{{ end }}</p>
+<p>{{ T "hd_needs" }}</p><ul>{{ range $g.hd.needs }}<li>{{ partial "gt.html" . }}</li>{{ end }}</ul>
+{{ if eq $g.hd.method "command" }}<p>{{ T "hd_run" }}</p>{{ partial "cmd.html" $g.hd.command }}<p>{{ T "hd_run_win" | markdownify }}</p><p>{{ T "hd_then" | markdownify }}</p>{{ else }}<p>{{ T "hd_switch" }}</p>{{ end }}
+{{ end }}{{ with site.GetPage "/hd-textures" }}<p><a href="{{ .RelPermalink }}">{{ T "hd_more" }}</a></p>{{ end }}

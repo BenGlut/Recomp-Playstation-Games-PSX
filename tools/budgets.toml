@@ -1,0 +1,6 @@
+# limits of the built site, in kB
+html_kb = 60
+picture_kb = 145
+clip_kb = 1200
+script_kb = 10
+style_kb = 20

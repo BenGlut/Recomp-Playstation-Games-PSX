@@ -1,0 +1,34 @@
+{{ define "main" }}
+{{ $g := index hugo.Data.games .Params.game }}{{ $os := .Params.os }}{{ $osn := partial "osname.html" $os }}
+{{ $exe := index $g.exe $os }}{{ $issues := partial "issues.html" $g }}{{ $asset := index $g.live.assets $os }}
+<article class="prose install g-{{ $g.id }}">
+<p class="up"><a href="{{ (site.GetPage (printf "/games/%s" $g.id)).RelPermalink }}">{{ $g.original }}</a></p>
+<h1>{{ T "i_title" (dict "original" $g.original "os" $osn) }}</h1>
+<p class="lead">{{ T "i_time" }}</p>
+{{ if eq (index $g.systems $os) "built" }}<p class="warn">{{ T "i_warn" (dict "os" $osn "issues" $issues) | markdownify }}</p>{{ end }}
+<p class="other">{{ T "i_other" }}</p>{{ partial "osbuttons.html" $g }}
+<ol class="steps">
+<li id="download"><h2>{{ T "i_s1" }}</h2>
+  {{ with $asset }}<p><a class="btn main" href="{{ .url }}">{{ T "i_s1_button" (dict "os" $osn) }}</a></p><p class="tag"><bdi>{{ .name }}</bdi> · <bdi>{{ .size }} MB</bdi></p>{{ else }}<p>{{ T "i_s1_none" (dict "repo" (printf "https://github.com/%s" $g.repo)) | markdownify }}</p>{{ end }}
+  <p>{{ T "i_s1_text" (dict "folder" $g.original) | markdownify }}</p>
+  <p class="see"><strong>{{ T "i_see" }}</strong> {{ T "i_s1_see" (dict "exe" $exe) | markdownify }}</p></li>
+<li id="disc"><h2>{{ T "i_s2" }}</h2>
+  <p>{{ T "i_s2_text" (dict "serial" $g.serial "image" (partial "image.html" $g)) | markdownify }}{{ with $g.image.note }} {{ partial "gt.html" . }}{{ end }}</p>
+  <p>{{ T "i_s2_how" | markdownify }}</p>
+  <p class="see"><strong>{{ T "i_see" }}</strong> {{ T "i_s2_see" | markdownify }}</p></li>
+<li id="tools"><h2>{{ T "i_s3" }}</h2>
+  {{ if eq $os "macos" }}<p>{{ T "i_s3_mac" | markdownify }}</p>{{ range $g.tools.macos }}{{ partial "cmd.html" . }}{{ end }}{{ if gt (len $g.tools.macos) 1 }}<p>{{ T "i_s3_brew" | markdownify }}</p>{{ end }}<p class="see"><strong>{{ T "i_see" }}</strong> {{ T "i_s3_see_mac" }}</p>
+  {{ else if eq $os "windows" }}<p>{{ T "i_s3_win" }}</p>
+  {{ else }}<p>{{ T "i_s3_linux" }}</p><ul>{{ range $g.tools.linux }}<li>{{ partial "gt.html" . }}</li>{{ end }}</ul>{{ end }}</li>
+<li id="build"><h2>{{ T "i_s4" }}</h2>
+  <ol><li>{{ T "i_s4_open" (dict "exe" $exe) | markdownify }}</li><li>{{ T "i_s4_bios" | markdownify }}</li><li>{{ T "i_s4_disc" | markdownify }}</li>
+  <li>{{ T "i_s4_go" (dict "time" (partial "gt.html" $g.build.time | plainify)) | markdownify }}{{ with $g.build.memory }} {{ T "i_s4_mem" (dict "memory" (partial "gt.html" . | plainify)) }}{{ end }}</li>
+  <li>{{ T "i_s4_after" (dict "button" (delimit $g.after_build "**, **")) | markdownify }}</li></ol>
+  <p class="see"><strong>{{ T "i_see" }}</strong> {{ T "i_s4_see" }}</p>
+  {{ if eq $os "macos" }}<p class="warn">{{ T "i_mac_quarantine" | markdownify }}</p>{{ partial "cmd.html" "xattr -dr com.apple.quarantine" }}{{ end }}</li>
+</ol>
+<h2>{{ T "i_after" }}</h2>
+<ul><li>{{ T "i_saves" (dict "saves" $g.saves) | markdownify }}</li><li>{{ T "i_update" | markdownify }}</li><li>{{ T "i_mods" | markdownify }}</li></ul>
+<h2>{{ T "i_stuck" }}</h2><p>{{ T "i_stuck_text" (dict "help" (site.GetPage "/troubleshooting").RelPermalink "issues" $issues) | markdownify }}</p>
+</article>
+{{ end }}

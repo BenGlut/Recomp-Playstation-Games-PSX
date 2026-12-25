@@ -1,0 +1,3 @@
+<div class="scroll"><table class="mods"><thead><tr><th scope="col">{{ T "col_mod" }}</th><th scope="col">{{ T "col_effect" }}</th><th scope="col">{{ T "col_since" }}</th></tr></thead><tbody>
+{{ range .mods }}<tr><th scope="row"><span lang="en">{{ .name }}</span>{{ if .experimental }} <small>{{ T "experimental" }}</small>{{ end }}{{ if .offline_only }} <small>{{ T "offline_only" }}</small>{{ end }}</th><td>{{ partial "gt.html" .text }}</td><td><bdi>{{ or .since "–" }}</bdi></td></tr>
+{{ end }}</tbody></table></div>

@@ -1,0 +1,13 @@
+{{- /* title and description of any page, also the ones made from the games' facts */ -}}
+{{- $t := .Title -}}{{- $d := .Description -}}
+{{- if .IsHome -}}{{- $t = T "home_title" -}}{{- $d = T "home_desc" -}}{{- end -}}
+{{- with .Params.game -}}
+  {{- $g := index hugo.Data.games . -}}
+  {{- with $.Params.os -}}
+    {{- $o := dict "original" $g.original "serial" $g.serial "os" (partial "osname.html" .) -}}
+    {{- $t = T "i_title" $o -}}{{- $d = T "i_desc" $o -}}
+  {{- else -}}
+    {{- $t = $g.name -}}{{- $d = T "g_desc" (dict "original" $g.original "serial" $g.serial "year" (string $g.year)) -}}
+  {{- end -}}
+{{- end -}}
+{{- return (dict "title" $t "desc" $d) -}}

@@ -1,0 +1,44 @@
+# Every picture and clip of the site: all are captures of the running ports, taken by the projects themselves.
+# w and h are the size of the -960 file. "main" is the picture of the home page and of shared links.
+[final-bout]
+credit = "Captured from Dragon Ball - Final Bout Recompiled 0.1.0, 1280x960, HD textures on"
+pic = { name = "main", w = 960, h = 720, alt = "Trunks fires an energy beam at Gohan in a rocky desert" }
+video = { w = 640, h = 480 }
+pics = [
+  { name = "pan-boo", w = 960, h = 720, alt = "Pan gathers her energy in front of Boo" },
+  { name = "goku-cell", w = 960, h = 720, alt = "Young Goku and Cell exchange energy attacks" },
+  { name = "select", w = 960, h = 720, alt = "The character select screen with ten fighters" },
+  { name = "menu", w = 960, h = 720, alt = "The main menu" },
+]
+
+[gta]
+credit = "Captured from Grand Theft Auto Recompiled 0.4.0"
+pic = { name = "main", w = 960, h = 538, alt = "A wide avenue of Vice City seen from above, with palm trees and cars" }
+video = { w = 640, h = 480 }
+pics = [
+  { name = "hd", w = 960, h = 418, alt = "The same street with the original textures on the left and the HD textures on the right" },
+  { name = "liberty", w = 960, h = 720, alt = "Driving through Liberty City" },
+  { name = "explosion", w = 960, h = 720, alt = "A car explodes at a road junction" },
+  { name = "map", w = 960, h = 720, alt = "The map of the cities, with Liberty City chosen" },
+]
+
+[micro-machines-v3]
+credit = "Captured from Micro Machines V3 Recompiled 0.10.0, 1080p, widescreen on"
+pic = { name = "main", w = 960, h = 540, alt = "Tiny cars race between peas, carrots and a spoon on a dinner table" }
+video = { w = 560, h = 336 }
+pics = [
+  { name = "desk", w = 960, h = 540, alt = "A race across an office desk" },
+  { name = "pond", w = 960, h = 540, alt = "Boats race on a garden pond" },
+  { name = "billiards", w = 960, h = 540, alt = "Cars along the edge of a billiard table" },
+  { name = "felt", w = 960, h = 540, alt = "A race on green felt" },
+]
+
+[micro-maniacs]
+credit = "Captured from Micro Maniacs Recompiled 0.2.0"
+pic = { name = "main", w = 960, h = 720, alt = "Two tiny runners race across a tiled floor among crumbs" }
+video = { w = 560, h = 316 }
+pics = [
+  { name = "race2", w = 960, h = 720, alt = "A race past a glass wall" },
+  { name = "win", w = 960, h = 720, alt = "A point won, with the runner in a circle" },
+  { name = "select", w = 960, h = 720, alt = "The character select screen" },
+]

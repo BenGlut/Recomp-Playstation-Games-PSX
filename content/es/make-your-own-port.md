@@ -1,0 +1,53 @@
+---
+source_sha: "fca8281cc2e6"
+title: "Crea tu propio port"
+description: "Para quienes ya saben programar: cómo se hacen estos proyectos y cómo empezar uno para otro juego."
+weight: 6
+---
+Esta página es para usuarios con experiencia. Si quieres jugar, ve a [Primeros pasos]({{< ref "/get-started" >}}).
+
+## La idea
+
+[psxrecomp](https://github.com/RetroPortingToolKit/psxrecomp) lee el código máquina de un juego de PlayStation y lo vuelve a escribir en C. Después, un compilador normal convierte ese C en un programa para tu ordenador. Un motor de ejecución hace el papel de la consola: gráficos, sonido, disco y mandos.
+
+## Qué necesitas
+
+- Tu propio disco y paciencia: el primer arranque llega pronto, pero los últimos detalles llevan tiempo.
+- Un Mac o un PC con 16 GB de memoria, CMake, Ninja, un compilador de C/C++ y Python 3.11 o posterior.
+- La [guía de psxrecomp](https://github.com/RetroPortingToolKit/psxrecomp/blob/master/docs/GETTING_STARTED.md).
+
+## El orden que funciona
+
+1. Comprueba la imagen de tu disco y apunta su número de serie.
+2. Crea el proyecto con la herramienta de títulos del framework y llega hasta la primera imagen.
+3. Localiza las partes del juego que se cargan más tarde (menús, niveles) y haz que también se traduzcan de antemano.
+4. Juega. Apunta qué funciona, qué falla y qué no has probado.
+5. Solo entonces: mods, texturas HD y una versión publicada.
+
+## Dónde va cada arreglo
+
+No edites nunca el C generado. Por este orden:
+
+1. la configuración del juego;
+2. un mod, cuando el comportamiento deba poder elegirse;
+3. el framework, con una pull request, cuando otros juegos puedan tener el mismo problema. Antes, busca si ya hay una pull request abierta que lo haga.
+
+## Prueba como una máquina
+
+El motor de ejecución tiene un servidor de depuración: un script puede pulsar botones, leer la memoria y guardar imágenes. Espera a un valor en la memoria, no un número de segundos. Prueba siempre el juego con todos los mods desactivados.
+
+## Publica con honestidad
+
+- Sin código del juego, sin imágenes ni sonidos del disco, sin BIOS.
+- Un kit que construya el juego en el ordenador de quien juega.
+- Di qué se ha jugado, en qué sistema y qué no ha probado nadie.
+- Antes de publicar el kit, ábrelo como lo haría alguien nuevo.
+
+## Ejemplos para leer
+
+Los cuatro proyectos son públicos. Cada uno tiene un archivo `NOTES.md` que explica cómo funciona su juego.
+
+- [Dragon Ball - Final Bout](https://github.com/BenGlut/DragonBallFinalBoutRecomp)
+- [Grand Theft Auto](https://github.com/BenGlut/GrandTheftAutoRecomp)
+- [Micro Machines V3](https://github.com/BenGlut/MicroMachinesV3Recomp)
+- [Micro Maniacs](https://github.com/BenGlut/MicroManRecomp)

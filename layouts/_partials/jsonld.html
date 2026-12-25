@@ -1,0 +1,16 @@
+{{- $p := .page -}}{{- $m := .meta -}}{{- $items := slice -}}
+{{- if $p.IsHome -}}
+{{- $items = $items | append (dict "@type" "WebSite" "name" (T "site_name") "url" $p.Permalink "inLanguage" site.Language.Locale "description" $m.desc) -}}
+{{- else -}}
+  {{- $list := slice (dict "@type" "ListItem" "position" 1 "name" (T "site_name") "item" site.Home.Permalink) -}}
+  {{- if $p.Params.os -}}{{- with site.GetPage (printf "/games/%s" $p.Params.game) -}}{{- $list = $list | append (dict "@type" "ListItem" "position" 2 "name" (index hugo.Data.games $p.Params.game).name "item" .Permalink) -}}{{- end -}}{{- end -}}
+  {{- $list = $list | append (dict "@type" "ListItem" "position" (add 1 (len $list)) "name" $m.title "item" $p.Permalink) -}}
+  {{- $items = $items | append (dict "@type" "BreadcrumbList" "itemListElement" $list) -}}
+{{- end -}}
+{{- if and $p.Params.game (not $p.Params.os) -}}
+  {{- $g := index hugo.Data.games $p.Params.game -}}
+  {{- $app := dict "@type" (slice "VideoGame" "SoftwareApplication") "name" $g.name "url" $p.Permalink "description" $m.desc "applicationCategory" "GameApplication" "operatingSystem" "macOS, Windows, Linux" "gamePlatform" "PC" "isAccessibleForFree" true "offers" (dict "@type" "Offer" "price" "0" "priceCurrency" "EUR") "softwareRequirements" (printf "Your own %s disc (%s)" $g.original $g.serial) "isBasedOn" (dict "@type" "VideoGame" "name" $g.original "datePublished" (string $g.year) "gamePlatform" "PlayStation") "image" (printf "/img/%s/card.jpg" $g.id | absURL) -}}
+  {{- with $g.live.version -}}{{- $app = merge $app (dict "softwareVersion" . "datePublished" $g.live.date "downloadUrl" $g.live.url) -}}{{- end -}}
+  {{- $items = $items | append $app (dict "@type" "SoftwareSourceCode" "name" $g.name "codeRepository" (printf "https://github.com/%s" $g.repo)) -}}
+{{- end -}}
+<script type="application/ld+json">{{ dict "@context" "https://schema.org" "@graph" $items | jsonify | safeJS }}</script>

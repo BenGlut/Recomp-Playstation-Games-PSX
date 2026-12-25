@@ -1,0 +1,11 @@
+name: Something is wrong or unclear on the site
+description: A mistake, a dead link, a step that did not work
+body:
+  - type: input
+    attributes: { label: Address of the page }
+    validations: { required: true }
+  - type: textarea
+    attributes: { label: What is wrong, or what happened }
+    validations: { required: true }
+  - type: input
+    attributes: { label: Your system, description: "For example: Windows 11, macOS 26 on M2" }

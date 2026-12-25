@@ -1,0 +1,9 @@
+name: Correct a translation
+description: Write in the language you like
+body:
+  - type: input
+    attributes: { label: Address of the page }
+    validations: { required: true }
+  - type: textarea
+    attributes: { label: The sentence as it is, and as it should be }
+    validations: { required: true }

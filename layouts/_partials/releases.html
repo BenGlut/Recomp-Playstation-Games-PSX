@@ -1,0 +1,4 @@
+{{- $r := hugo.Data.site.releases -}}{{- with .n -}}{{- $r = first . $r -}}{{- end -}}
+<div class="scroll"><table><thead><tr><th scope="col">{{ T "col_game" }}</th><th scope="col">{{ T "col_version" }}</th><th scope="col">{{ T "col_date" }}</th></tr></thead><tbody>
+{{ range $r }}<tr><td>{{ .game }}</td><td><a href="{{ .url }}"><bdi>{{ .version }}</bdi></a></td><td><time datetime="{{ .date }}">{{ time.Format ":date_medium" (time.AsTime .date) }}</time></td></tr>
+{{ end }}</tbody></table></div>
