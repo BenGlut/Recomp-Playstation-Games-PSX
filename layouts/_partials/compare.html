@@ -1,7 +1,8 @@
-{{- /* one video holds both pictures, one above the other, so that they can never drift apart */ -}}
-<div class="screen cmp" data-compare="{{ "video/hd.mp4" | relURL }}">
-  <img src="{{ "img/site/hd.jpg" | relURL }}" width="800" height="450" alt="{{ T "x_hd_alt" }}" loading="lazy">
-  <canvas width="800" height="450" aria-hidden="true"></canvas><canvas width="800" height="450" aria-hidden="true"></canvas>
+{{- /* a game: one video holds both pictures, original textures above and HD below, so that they can never drift apart */ -}}
+{{- $g := . -}}
+<div class="screen cmp" data-compare="{{ printf "video/hd-%s.mp4" $g.id | relURL }}">
+  <img src="{{ printf "img/site/hd-%s.jpg" $g.id | relURL }}" width="960" height="540" alt="{{ T "x_hd_alt" (dict "name" $g.original) }}"{{ if eq page.Layout "hd" }} fetchpriority="high"{{ else }} loading="lazy"{{ end }}>
+  <canvas width="960" height="540" aria-hidden="true"></canvas><canvas width="960" height="540" aria-hidden="true"></canvas>
   <input type="range" min="0" max="100" value="50" step="0.1" aria-label="{{ T "stage_slide" }}" hidden>
-  <span class="cap a" aria-hidden="true">{{ T "x_hd_left" }}</span><span class="cap b" aria-hidden="true">{{ T "x_hd_right" }}</span>
+  <span class="cap a" aria-hidden="true">{{ T "x_hd_left" }}</span><span class="cap b" aria-hidden="true">{{ partial "hdcap.html" $g }}</span>
 </div>

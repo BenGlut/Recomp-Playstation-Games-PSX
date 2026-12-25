@@ -96,10 +96,15 @@
 
   // original and HD textures: both halves come from one picture of one clip, so they are always at the same instant
   $('[data-compare]').forEach(function (box) {
-    var c = $('canvas', box).map(function (x) { return x.getContext('2d'); }), v = d.createElement('video');
+    var cv = $('canvas', box), c = cv.map(function (x) { return x.getContext('2d'); }), v = d.createElement('video');
     v.muted = v.loop = v.playsInline = true; v.preload = 'none';
-    function draw() { c[0].drawImage(v, 0, 450, 800, 450, 0, 0, 800, 450); c[1].drawImage(v, 0, 0, 800, 450, 0, 0, 800, 450); }
-    function load() { if (!v.src) v.src = box.dataset.compare; }
+    function draw() {
+      var w = v.videoWidth, h = v.videoHeight / 2;
+      if (!w) return;
+      cv.forEach(function (x) { if (x.width !== w) { x.width = w; x.height = h; } });
+      c[0].drawImage(v, 0, h, w, h, 0, 0, w, h); c[1].drawImage(v, 0, 0, w, h, 0, 0, w, h);
+    }
+    function load() { if (v.dataset.now !== box.dataset.compare) { v.dataset.now = box.dataset.compare; v.src = box.dataset.compare; } }
     var on = false;
     function go() { if (on) load(); if (on && moving) { var p = v.play(); if (p) p.catch(function () {}); } else v.pause(); }
     v.addEventListener('seeked', draw);
@@ -108,6 +113,7 @@
     frames(v, draw);
     seen(box, function (x) { on = x; if (x && !moving) v.preload = 'auto'; go(); }, '200px');
     onMove.push(go);
+    box.addEventListener('swap', function () { v.preload = 'auto'; go(); });
     line(box, 22, 78);
   });
 

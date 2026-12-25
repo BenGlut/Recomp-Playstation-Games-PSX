@@ -1,30 +1,50 @@
 ---
-source_sha: "46f11386a16b"
+source_sha: "86d75cd1f6d7"
 title: "Texturas HD"
-description: "Versiones más grandes y limpias de las imágenes originales, creadas en tu ordenador a partir de tu propio disco."
+description: "Texturas HD para juegos de PlayStation (PS1): cada imagen 4 veces más grande, en dos pasadas, Scale2x y luego Real-ESRGAN. Creadas en tu ordenador, con tu disco."
+layout: hd
+card: "img/site/card-hd.jpg"
+date: 2026-12-25
 weight: 2
 ---
-En la PlayStation, las imágenes que cubren los decorados y los personajes son diminutas: una letra puede medir seis puntos de ancho. Un pack HD las sustituye por versiones cuatro veces más grandes. Los dibujos son los mismos, pero sus bordes quedan suaves.
+## Qué es DualPass HD
 
-## Qué juegos las tienen
+DualPass HD es nuestro método para crear texturas HD para juegos de PlayStation (PS1). Hace cada imagen del juego 4 veces más ancha y 4 veces más alta, es decir, 16 veces más puntos, en dos pasadas. La pasada 1 es Scale2x, una regla sencilla que redondea los bordes escalonados y no se inventa nada. La pasada 2 es [Real-ESRGAN](https://github.com/xinntao/Real-ESRGAN), un modelo de IA que suaviza esa imagen limpia. El pack lo crea tu propio ordenador, a partir de tu propio disco.
 
-{{< hdtable >}}
+{{< hd-pipeline >}}
 
-## Crea tu pack
+## Por qué dos pasadas y no una
+
+Las texturas de PlayStation son diminutas: una letra puede medir 6 puntos de ancho. Un modelo de IA que amplía una imagen así 4 veces de golpe tiene que adivinar: rompe las letras finas y borra los motivos tenues. Con DualPass HD, el modelo parte de una imagen que ya está limpia y solo tiene que duplicarla.
+
+{{< hd-versus >}}
+
+## Mira más de cerca
+
+Elige una textura. A la izquierda está la imagen tal como viene en el disco. A la derecha, elige con qué compararla: solo la pasada 1, solo la IA o las dos pasadas.
+
+{{< hd-lab >}}
+
+## Lo que hace la herramienta alrededor de las dos pasadas
+
+Ampliar no basta: el juego tiene que seguir aceptando las imágenes nuevas, y las baldosas tienen que seguir encajando. Por eso la herramienta también hace esto:
+
+{{< hd-care >}}
+
+## Qué juegos tienen texturas HD
+
+{{< hd-games >}}
+
+Micro Machines V3 y Dragon Ball - Final Bout usan DualPass HD. Grand Theft Auto usa una sola pasada, hecha a medida para sus gráficos. Micro Maniacs todavía no tiene pack HD.
+
+## Actívalas
 
 1. Primero, construye el juego con su [guía de instalación]({{< ref "/get-started" >}}).
 2. Sigue el apartado HD de la página de tu juego: te da el comando o el interruptor exacto.
 3. En el lanzador, abre **Mods** y activa el interruptor HD que indica la página de tu juego: **HD Texture Packs** o **HD Textures (from your disc)**.
 4. En **Settings**, elige OpenGL y una **resolución interna** (*Internal resolution*) de 4x o más. Con la resolución original, casi no notarías la diferencia.
 
-## Cómo funciona: DualPass HD
-
-Un programa que amplía una imagen diminuta tiene que adivinar, y a menudo estropea las letras finas. DualPass HD hace el trabajo en dos pasadas:
-
-1. **Limpiar.** Una regla sencilla redondea los bordes escalonados. No se inventa nada.
-2. **Suavizar.** [Real-ESRGAN](https://github.com/xinntao/Real-ESRGAN), un programa entrenado con dibujos, parte de esa imagen limpia, así que las letras y las caras se siguen leyendo bien. Necesita una tarjeta gráfica con Vulkan o Metal y se descarga una sola vez (unos 50 MB).
-
-Grand Theft Auto usa una sola pasada, hecha a medida para sus gráficos.
+La pasada 2 necesita una tarjeta gráfica con Vulkan o Metal. Real-ESRGAN se descarga una sola vez, unos 50 MB.
 
 ## Dos tipos de pack
 
@@ -32,6 +52,14 @@ Grand Theft Auto usa una sola pasada, hecha a medida para sus gráficos.
 - **Dibujado por un artista.** Lo colocas a mano en la carpeta `mods/texture-packs` del juego. La herramienta automática no toca un pack que no haya creado ella.
 
 El juego usa un solo pack a la vez. No compartimos ninguno: un pack creado a partir de tu disco contiene los gráficos del juego, así que quédatelo para ti.
+
+## Límites
+
+- Un pack HD hace los dibujos originales más grandes y más limpios. No los vuelve a dibujar ni añade detalles nuevos.
+- Una superficie pintada de un solo color liso no tiene textura: un pack no la cambia.
+- Los vídeos de un juego no son texturas: se quedan como están.
+- Un juego de colores que el juego solo crea mientras funciona, como un fundido o un resaltado, usa la imagen de la pasada 1.
+- Sin una tarjeta gráfica capaz de hacer la pasada 2, se usa solo la pasada 1.
 
 ## Siguen saliendo las imágenes originales
 

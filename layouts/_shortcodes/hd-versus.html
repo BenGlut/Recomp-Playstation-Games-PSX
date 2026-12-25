@@ -1,0 +1,6 @@
+{{- /* the same textures enlarged 4 times at once by the model, and in two passes */ -}}
+<div class="vs">{{ range slice (slice "mmv3-masters" 212 184 "hdp_v1") (slice "mmv3-abc" 222 116 "hdp_v2") (slice "mmv3-nappe" 256 256 "hdp_v3") }}{{ $f := index . 0 }}{{ $w := index . 1 }}{{ $h := index . 2 }}{{ $t := T (printf "%s_t" (index . 3)) }}
+<div><div><h3>{{ $t }}</h3><p>{{ T (index . 3) }}</p></div>
+<figure class="bad">{{ partial "cell.html" (dict "f" $f "n" 4 "k" 2 "w" $w "h" $h "alt" (printf "%s: %s" $t (T "hdp_v_bad"))) }}<figcaption>{{ partial "icon.html" "no" }}{{ T "hdp_v_bad" }}</figcaption></figure>
+<figure class="good">{{ partial "cell.html" (dict "f" $f "n" 4 "k" 3 "w" $w "h" $h "alt" (printf "%s: %s" $t (T "hdp_v_good"))) }}<figcaption>{{ partial "icon.html" "played" }}{{ T "hdp_v_good" }}</figcaption></figure></div>{{ end }}
+</div>

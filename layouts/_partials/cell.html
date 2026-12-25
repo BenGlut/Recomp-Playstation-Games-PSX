@@ -1,0 +1,2 @@
+{{- /* dict f, n, w, h, alt and maybe k: cell k of a strip of n pictures side by side, static/img/hd/tex-<f>.webp; each cell is w by h */ -}}
+<div class="cell" style="{{ printf "--w:%d;--h:%d;--n:%d" .w .h .n | safeCSS }}{{ if isset . "k" }}{{ printf ";--k:%d" .k | safeCSS }}{{ end }}"><img src="{{ printf "img/hd/tex-%s.webp" .f | relURL }}" width="{{ mul .w .n }}" height="{{ .h }}" alt="{{ .alt }}" loading="lazy"></div>

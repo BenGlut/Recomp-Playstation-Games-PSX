@@ -20,12 +20,12 @@
 <meta property="og:url" content="{{ .Permalink }}">
 {{ $loc := dict "en" "en_US" "fr" "fr_FR" "de" "de_DE" "es" "es_ES" "it" "it_IT" "pt" "pt_BR" "ru" "ru_RU" "zh" "zh_CN" "ja" "ja_JP" "pl" "pl_PL" -}}
 <meta property="og:locale" content="{{ index $loc site.Language.Name }}">
-{{ $card := printf "img/%s/card-%s.jpg" (or .Params.game "site") site.Language.Name | absURL }}{{ $what := T "site_name" }}{{ with .Params.game }}{{ $what = (index hugo.Data.games .).original }}{{ end -}}
+{{ $card := printf "img/%s/card-%s.jpg" (or .Params.game "site") site.Language.Name | absURL }}{{ with .Params.card }}{{ $card = . | absURL }}{{ end }}{{ $what := T "site_name" }}{{ with .Params.game }}{{ $what = (index hugo.Data.games .).original }}{{ end -}}
 <meta property="og:image" content="{{ $card }}">
 <meta property="og:image:type" content="image/jpeg">
 <meta property="og:image:width" content="1200">
 <meta property="og:image:height" content="630">
-<meta property="og:image:alt" content="{{ T "card_alt" (dict "name" $what) }}">
+<meta property="og:image:alt" content="{{ if .Params.card }}{{ T "x_hd_alt" (dict "name" "Micro Machines V3") }}{{ else }}{{ T "card_alt" (dict "name" $what) }}{{ end }}">
 {{ range .Translations }}<meta property="og:locale:alternate" content="{{ index $loc .Language.Name }}">
 {{ end -}}
 <meta name="twitter:card" content="summary_large_image">
@@ -37,4 +37,6 @@
 <script>try{var t=localStorage.getItem("theme");if(t==="light")document.documentElement.dataset.theme=t}catch(e){}</script>
 {{ $css := slice (resources.Get "css/site.css") (resources.Get "css/accents.css") | resources.Concat "css/all.css" | minify | fingerprint }}<link rel="stylesheet" href="{{ $css.RelPermalink }}" integrity="{{ $css.Data.Integrity }}">
 {{ $js := resources.Get "js/site.js" | minify | fingerprint }}<script defer src="{{ $js.RelPermalink }}" integrity="{{ $js.Data.Integrity }}"></script>
-{{ partial "jsonld.html" (dict "page" . "meta" $m) }}
+{{ if eq .Layout "hd" }}{{ $css := resources.Get "css/hd.css" | minify | fingerprint }}<link rel="stylesheet" href="{{ $css.RelPermalink }}" integrity="{{ $css.Data.Integrity }}">
+{{ $js := resources.Get "js/hd.js" | minify | fingerprint }}<script defer src="{{ $js.RelPermalink }}" integrity="{{ $js.Data.Integrity }}"></script>
+{{ end }}{{ partial "jsonld.html" (dict "page" . "meta" $m) }}

@@ -41,8 +41,10 @@ Pages for each game and each system are made by `tools/fetch.py`; do not write t
 - The idea of the site is "the resolution goes up": titles and pictures start in large dots and become sharp. Nothing else moves without a reason.
 - Every moving thing obeys the pause button in the header, and starts paused for a visitor who asked for reduced motion or data saving.
 - Clips have no sound and no publisher's logo. For each game: `static/video/<id>.mp4` (1280x720, 25 per second), `<id>-s.mp4` (640x360, phones),
-  `static/img/<id>/poster.jpg` and `poster-s.jpg`. `video/hd.mp4` holds the same fight twice: original textures above, HD below.
-  `compare = true` in `pictures.toml` shows that comparison on a game's page.
+  `static/img/<id>/poster.jpg` and `poster-s.jpg`. `video/hd-<id>.mp4` holds the same moment of play twice: original textures above, HD below, with its still picture
+  `img/site/hd-<id>.jpg` (left half original, right half HD). `compare = true` in `pictures.toml` shows that comparison on a game's page.
+- The HD textures page has its own layout (`layouts/hd.html`), style and script (`assets/css/hd.css`, `assets/js/hd.js`), loaded only there.
+  Its pictures of textures are in `static/img/hd/`: a few strips kept without loss, never a whole set and never a pack.
 - Share pictures: `static/img/<id>/card-<lang>.jpg`, 1200x630, one per language (`site` for the other pages).
 - `tools/budgets.toml` holds the largest size of each kind of file. Make the file smaller before you raise a number.
 

@@ -15,6 +15,7 @@ pics = [
 
 [gta]
 wall = "explosion"
+compare = true
 credit = "Captured from Grand Theft Auto Recompiled 0.4.0"
 pic = { name = "main", w = 960, h = 538, alt = "A wide avenue of Vice City seen from above, with palm trees and cars" }
 video = { w = 1280, h = 720 }
@@ -27,6 +28,7 @@ pics = [
 
 [micro-machines-v3]
 wall = "billiards"
+compare = true
 credit = "Captured from Micro Machines V3 Recompiled 0.10.0, 1080p, widescreen on"
 pic = { name = "main", w = 960, h = 540, alt = "Tiny cars race between peas, carrots and a spoon on a dinner table" }
 video = { w = 1280, h = 720 }
@@ -49,6 +51,8 @@ pics = [
 ]
 
 # the site's own pictures; their alternative text is the caption in i18n (i_shot)
+# img/site/hd-<id>.jpg, video/hd-<id>.mp4 and card-hd.jpg: the same moment of play captured twice, with the original textures and with the HD pack.
+# img/hd/tex-*.webp: a few textures at each stage of the HD tool, as illustrations of the method (strips of 3 or 4 cells, thumbs = their small pictures).
 [site]
 credit = "The setup window of Dragon Ball - Final Bout Recompiled 0.1.0, after the disc was chosen"
 pics = [ { name = "setup", w = 960, h = 1214 } ]

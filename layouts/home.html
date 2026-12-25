@@ -13,7 +13,7 @@
 <aside class="own"><div class="wrap"><strong>{{ T "rule_title" }}.</strong> {{ T "rule_text" }}</div></aside>
 
 <section class="wrap show" aria-labelledby="adds"><h2 id="adds" data-px>{{ T "x_title" }}</h2>
-  <article class="x x-hd g-final-bout">{{ partial "compare.html" . }}
+  <article class="x x-hd g-final-bout">{{ partial "compare.html" (index hugo.Data.games "final-bout") }}
     <div class="txt"><h3>{{ T "x_hd_t" }}</h3><p>{{ T "x_hd" }}</p>{{ with site.GetPage "/hd-textures" }}<p><a href="{{ .RelPermalink }}">{{ T "hd_more" }}</a></p>{{ end }}</div></article>
   <div class="pair">
   <article class="x x-wide g-micro-machines-v3"><div class="wide">{{ partial "clip.html" (index hugo.Data.games "micro-machines-v3") }}<span class="cap a" aria-hidden="true"><bdi>4:3</bdi></span><span class="cap b" aria-hidden="true"><bdi>16:9</bdi></span></div>

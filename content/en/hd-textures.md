@@ -1,29 +1,49 @@
 ---
 title: "HD textures"
-description: "Larger, cleaner versions of the original pictures, made on your computer from your own disc."
+description: "HD textures for PlayStation (PS1) games: every picture 4 times larger in two passes, Scale2x then Real-ESRGAN. Made on your computer, from your own disc."
+layout: hd
+card: "img/site/card-hd.jpg"
+date: 2026-12-25
 weight: 2
 ---
-On the PlayStation, the pictures that cover the scenery and the characters are tiny: a letter can be six dots wide. An HD pack replaces them with versions four times larger. The drawings stay the same; their edges become smooth.
+## What DualPass HD is
 
-## Which games have them
+DualPass HD is our method to make HD textures for PlayStation (PS1) games. It makes every picture of the game 4 times wider and 4 times taller, so 16 times more dots, in two passes. Pass 1 is Scale2x, a simple rule that rounds the staircase edges and invents nothing. Pass 2 is [Real-ESRGAN](https://github.com/xinntao/Real-ESRGAN), an AI model that smooths that clean picture. Your own computer makes the pack, from your own disc.
 
-{{< hdtable >}}
+{{< hd-pipeline >}}
 
-## Make your pack
+## Why two passes and not one
+
+PlayStation textures are tiny: a letter can be 6 dots wide. An AI model that enlarges such a picture 4 times at once has to guess: it breaks thin letters and wipes out faint patterns. With DualPass HD, the model starts from a picture that is already clean, and only has to double it.
+
+{{< hd-versus >}}
+
+## Look closer
+
+Choose a texture. On the left is the picture as it is on the disc. On the right, choose what to compare it with: pass 1 alone, the AI alone, or both passes.
+
+{{< hd-lab >}}
+
+## What the tool does around the two passes
+
+Enlarging is not enough: the game must still accept the new pictures, and tiles must still join. So the tool also does this:
+
+{{< hd-care >}}
+
+## Which games have HD textures
+
+{{< hd-games >}}
+
+Micro Machines V3 and Dragon Ball - Final Bout use DualPass HD. Grand Theft Auto uses one pass only, made for its own artwork. Micro Maniacs has no HD pack yet.
+
+## Turn it on
 
 1. Build the game first, with its [install guide]({{< ref "/get-started" >}}).
 2. Follow the HD part of your game's page: it gives the exact command or switch.
 3. In the launcher, open **Mods** and turn on the HD switch that your game's page names: **HD Texture Packs**, or **HD Textures (from your disc)**.
 4. In **Settings**, choose OpenGL and an **internal resolution** of 4x or more. At the original resolution, you would hardly see the difference.
 
-## How it works: DualPass HD
-
-A program that enlarges a tiny picture has to guess, and it often breaks thin letters. DualPass HD does the work in two passes:
-
-1. **Clean up.** A simple rule rounds the staircase edges. It invents nothing.
-2. **Smooth.** [Real-ESRGAN](https://github.com/xinntao/Real-ESRGAN), a program trained on drawings, starts from that clean picture, so letters and faces stay readable. It needs a graphics card with Vulkan or Metal and is downloaded once, about 50 MB.
-
-Grand Theft Auto uses one pass only, made for its own artwork.
+Pass 2 needs a graphics card with Vulkan or Metal. Real-ESRGAN is downloaded once, about 50 MB.
 
 ## Two kinds of pack
 
@@ -31,6 +51,14 @@ Grand Theft Auto uses one pass only, made for its own artwork.
 - **Drawn by an artist.** You place it by hand in the game's `mods/texture-packs` folder. The automatic tool does not touch a pack it did not make.
 
 The game uses one pack at a time. We share no pack: a pack made from your disc holds the game's artwork, so keep it for yourself.
+
+## Limits
+
+- An HD pack makes the original drawings larger and cleaner. It does not redraw them and adds no new detail.
+- A surface painted in one flat colour has no texture: a pack does not change it.
+- The movies of a game are not textures: they stay as they are.
+- A set of colours that the game only makes while it runs, such as a fade or a highlight, uses the picture of pass 1.
+- Without a graphics card that can run pass 2, pass 1 is used alone.
 
 ## The original pictures still show
 

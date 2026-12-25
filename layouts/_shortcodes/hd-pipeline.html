@@ -1,0 +1,9 @@
+{{- /* one real texture of Micro Machines V3 through the two passes; the middle picture is the real one handed from pass 1 to pass 2 */ -}}
+{{- $name := T "hdp_tex_masters" -}}
+<div class="pipe">
+<figure>{{ partial "cell.html" (dict "f" "pipe-masters" "n" 3 "k" 0 "w" 212 "h" 184 "alt" (printf "%s: %s" $name (T "hdp_p0"))) }}<figcaption><b>{{ T "hdp_p0" }}</b><bdi class="dim">{{ T "hdp_dots" (dict "w" 53 "h" 46) }}</bdi> · {{ T "hdp_p0_t" }}</figcaption></figure>
+<div class="step">{{ partial "icon.html" "stairs" }}<span>{{ T "hdp_s1" }}<br>Scale2x</span><b><bdi>2×</bdi></b><svg class="i go" width="24" height="24" aria-hidden="true"><use href="{{ (resources.Get "icons.svg" | fingerprint).RelPermalink }}#start"/></svg></div>
+<figure>{{ partial "cell.html" (dict "f" "pipe-masters" "n" 3 "k" 1 "w" 212 "h" 184 "alt" (printf "%s: %s" $name (T "hdp_p1"))) }}<figcaption><b>{{ T "hdp_p1" }}</b><bdi class="dim">{{ T "hdp_dots" (dict "w" 106 "h" 92) }}</bdi> · {{ T "hdp_p1_t" }}</figcaption></figure>
+<div class="step">{{ partial "icon.html" "spark" }}<span>{{ T "hdp_s2" }}<br>Real-ESRGAN</span><b><bdi>2×</bdi></b><svg class="i go" width="24" height="24" aria-hidden="true"><use href="{{ (resources.Get "icons.svg" | fingerprint).RelPermalink }}#start"/></svg></div>
+<figure>{{ partial "cell.html" (dict "f" "pipe-masters" "n" 3 "k" 2 "w" 212 "h" 184 "alt" (printf "%s: %s" $name (T "hdp_p2"))) }}<figcaption><b>{{ T "hdp_p2" }}</b><bdi class="dim">{{ T "hdp_dots" (dict "w" 212 "h" 184) }}</bdi> · {{ T "hdp_p2_t" }}</figcaption></figure>
+</div>

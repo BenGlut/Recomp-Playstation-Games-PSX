@@ -1,0 +1,1 @@
+<ul class="adds">{{ range slice (slice "palette" "hdp_c1") (slice "tiles" "hdp_c2") (slice "colour" "hdp_c3") (slice "alpha" "hdp_c4") }}<li>{{ partial "icon.html" (index . 0) }}<span>{{ T (index . 1) }}</span></li>{{ end }}</ul>

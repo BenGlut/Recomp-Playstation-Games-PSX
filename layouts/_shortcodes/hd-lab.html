@@ -1,0 +1,15 @@
+{{- /* the close look. Without scripts: the two pictures side by side, and the choices still work (radio buttons and CSS). With scripts: one line to drag. */ -}}
+{{- $tex := partial "hdtex.html" . -}}
+<div class="lab" data-lab>
+<fieldset class="pick" style="{{ printf "--th:url(%s)" ("img/hd/tex-thumbs.webp" | relURL) | safeCSS }}"><legend>{{ T "hdp_l_pick" }}</legend>
+{{ range $i, $t := $tex }}{{ $g := index hugo.Data.games $t.game }}{{ $label := printf "%s (%s)" (T $t.name) $g.original }}{{ if and $t.test (not (index $tex (sub $i 1)).test) }}<span class="sep"></span>{{ end }}<input class="vh" type="radio" name="lab-t" id="lab-{{ $t.f }}"{{ if eq $i 0 }} checked{{ end }}><label for="lab-{{ $t.f }}" title="{{ $label }}"><span class="th" style="{{ printf "--i:%d" $i | safeCSS }}"></span><span class="vh">{{ $label }}</span></label>{{ end }}
+</fieldset>
+{{ range $tex }}{{ $t := . }}{{ $g := index hugo.Data.games $t.game }}{{ $name := T $t.name }}
+<div class="tex g-{{ $g.id }}" style="{{ printf "--w:%d;--h:%d;--n:%d" $t.w $t.h $t.n | safeCSS }}">
+<div class="glass"><div class="lay a">{{ partial "cell.html" (dict "f" $t.f "n" $t.n "k" 0 "w" $t.w "h" $t.h "alt" (printf "%s: %s" $name (T "hdp_l_orig"))) }}<span class="cap a" aria-hidden="true">{{ T "hdp_l_orig" }}</span></div><div class="lay b">{{ partial "cell.html" (dict "f" $t.f "n" $t.n "w" $t.w "h" $t.h "alt" (printf "%s: %s" $name (T "x_hd_right"))) }}<span class="cap b" aria-hidden="true"><span class="c-p1">{{ T "hdp_l_p1" }}</span><span class="c-ai">{{ T "hdp_l_ai" }}</span><span class="c-dp">DualPass HD</span></span></div><input type="range" min="0" max="100" value="50" step="0.1" aria-label="{{ T "stage_slide" }}" hidden></div>
+<div class="ctl"><fieldset class="seg"><legend>{{ T "hdp_l_with" }}</legend><input class="vh s-p1" type="radio" name="s-{{ $t.f }}" id="s1-{{ $t.f }}"><label for="s1-{{ $t.f }}">{{ T "hdp_l_p1" }}</label>{{ if eq $t.n 4 }}<input class="vh s-ai" type="radio" name="s-{{ $t.f }}" id="s2-{{ $t.f }}"><label for="s2-{{ $t.f }}">{{ T "hdp_l_ai" }}</label>{{ end }}<input class="vh s-dp" type="radio" name="s-{{ $t.f }}" id="s3-{{ $t.f }}" checked><label for="s3-{{ $t.f }}">DualPass HD</label></fieldset>
+<fieldset class="seg zoom"><legend>{{ partial "icon.html" "zoom" }}{{ T "hdp_l_zoom" }}</legend>{{ range slice 1 2 4 }}<input class="vh z{{ . }}" type="radio" name="z-{{ $t.f }}" id="z{{ . }}-{{ $t.f }}"{{ if eq . 1 }} checked{{ end }}><label for="z{{ . }}-{{ $t.f }}"><bdi>{{ . }}×</bdi></label>{{ end }}</fieldset></div>
+<p class="what"><b>{{ $name }}</b> · {{ $g.original }} · <bdi class="dim">{{ div $t.w 4 }} × {{ div $t.h 4 }} → {{ $t.w }} × {{ $t.h }}</bdi>{{ if $t.test }}<span class="warn">{{ T "hdp_l_test" }}</span>{{ end }}</p>
+</div>{{ end }}
+<p class="help">{{ T "hdp_l_help" }}</p>
+</div>

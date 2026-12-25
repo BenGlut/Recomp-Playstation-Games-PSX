@@ -11,6 +11,10 @@
   {{- $list = $list | append (dict "@type" "ListItem" "position" (add 1 (len $list)) "name" $m.title "item" $p.Permalink) -}}
   {{- $items = $items | append (dict "@type" "BreadcrumbList" "itemListElement" $list) -}}
 {{- end -}}
+{{- if eq $p.Layout "hd" -}}
+  {{- $term := dict "@type" "DefinedTerm" "name" "DualPass HD" "description" $m.desc "url" $p.Permalink -}}
+  {{- $items = $items | append (dict "@type" "TechArticle" "headline" $m.title "description" $m.desc "inLanguage" site.Language.Locale "url" $p.Permalink "mainEntityOfPage" $p.Permalink "image" ($p.Params.card | absURL) "datePublished" ($p.Date.Format "2006-01-02") "dateModified" ($p.Lastmod.Format "2006-01-02") "author" $who "publisher" $who "about" $term) -}}
+{{- end -}}
 {{- if and $p.Params.game (not $p.Params.os) -}}
   {{- $g := index hugo.Data.games $p.Params.game -}}
   {{- $app := dict "@type" (slice "VideoGame" "SoftwareApplication") "name" $g.name "url" $p.Permalink "description" $m.desc "applicationCategory" "GameApplication" "operatingSystem" "macOS, Windows, Linux" "gamePlatform" "PC" "isAccessibleForFree" true "inLanguage" $g.languages "author" $who "offers" (dict "@type" "Offer" "price" "0" "priceCurrency" "EUR") "softwareRequirements" (printf "Your own %s disc (%s)" $g.original $g.serial) "isBasedOn" (dict "@type" "VideoGame" "name" $g.original "datePublished" (string $g.year) "gamePlatform" "PlayStation") "image" (printf "img/%s/card-%s.jpg" $g.id site.Language.Name | absURL) -}}

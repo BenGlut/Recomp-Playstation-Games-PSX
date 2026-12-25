@@ -90,7 +90,7 @@ for f in PUB.rglob('*'):
     if not f.is_file(): continue
     n = f.stat().st_size / 1000; r = f.relative_to(PUB)
     if f.suffix in ('.bin', '.cue', '.iso', '.chd', '.mcd', '.mcr', '.sav', '.zip'): bad.append('%s: this kind of file must never be here' % r)
-    lim = {'.jpg': BUD['picture_kb'], '.mp4': BUD['clip_kb'], '.js': BUD['script_kb'], '.css': BUD['style_kb']}.get(f.suffix)
+    lim = {'.jpg': BUD['picture_kb'], '.webp': BUD['texture_kb'], '.mp4': BUD['clip_kb'], '.js': BUD['script_kb'], '.css': BUD['style_kb']}.get(f.suffix)
     if lim and n > lim: bad.append('%s: %d KB, the limit is %d' % (r, n, lim))
 credits = tomllib.loads((ROOT / 'static/img/pictures.toml').read_text())
 for f in (PUB / 'img').rglob('*-960.jpg'):
@@ -105,7 +105,7 @@ def scan(name, t):
 for f in PUB.rglob('*'):
     if f.suffix in ('.html', '.txt', '.md', '.json', '.xml', '.js', '.css'): scan(f.relative_to(PUB), f.read_text())
 for f in subprocess.run(['git', 'ls-files'], cwd=ROOT, capture_output=True, text=True).stdout.split('\n'):
-    if f and pathlib.Path(f).suffix not in ('.jpg', '.mp4', '.png'): scan(f, (ROOT / f).read_text())
+    if f and pathlib.Path(f).suffix not in ('.jpg', '.mp4', '.png', '.webp'): scan(f, (ROOT / f).read_text())
 scan('commit messages', subprocess.run(['git', 'log', '--format=%an %ae %B'], cwd=ROOT, capture_output=True, text=True).stdout)
 for n in ('robots.txt', 'sitemap.xml', 'llms.txt', 'llms-full.txt', 'data/games.json', '404.html'):
     if not (PUB / n).is_file(): bad.append('%s is missing' % n)
