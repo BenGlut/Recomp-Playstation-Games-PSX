@@ -3,10 +3,12 @@
 {{ $games := slice }}{{ range slice "micro-machines-v3" "final-bout" "gta" }}{{ $games = $games | append (index hugo.Data.games .) }}{{ end }}{{ $first := index $games 0 }}
 <article class="hdp">
 <section class="hdhero g-{{ $first.id }}">
-  <div class="hh-txt"><p class="kick">DualPass HD</p><h1 data-px>{{ .Title }}</h1><p class="lead">{{ T "hdp_lead" }}</p><p class="go"><a class="btn main" href="#games">{{ T "cta_games" }}</a>{{ with site.GetPage "/get-started" }}<a class="btn" href="{{ .RelPermalink }}">{{ T "nav_start" }}</a>{{ end }}</p></div>
-  <div class="hh-cmp">{{ partial "compare.html" $first }}
+  <div class="hh-txt"><div><p class="kick">DualPass HD</p><h1 data-px>{{ .Title }}</h1></div><p class="lead">{{ T "hdp_lead" }}</p></div>
+  <div class="hh-cmp">
     <ul class="tabs" hidden aria-label="{{ T "hdp_tabs" }}">{{ range $i, $g := $games }}<li class="g-{{ $g.id }}"><button type="button" aria-pressed="{{ eq $i 0 }}" data-id="{{ $g.id }}" data-src="{{ printf "video/hd-%s.mp4" $g.id | relURL }}" data-poster="{{ printf "img/site/hd-%s.jpg" $g.id | relURL }}" data-alt="{{ T "x_hd_alt" (dict "name" $g.original) }}" data-cap="{{ partial "hdcap.html" $g }}">{{ $g.original }}</button></li>{{ end }}</ul>
-    <p class="note">{{ T "hdp_move" }}</p></div>
+    {{ partial "compare.html" $first }}
+    <div class="note"><p>{{ T "hdp_move" }}</p><p>{{ T "hdp_two" }}</p></div></div>
+  <p class="go"><a class="btn main" href="#games">{{ T "cta_games" }}</a>{{ with site.GetPage "/get-started" }}<a class="btn" href="{{ .RelPermalink }}">{{ T "nav_start" }}</a>{{ end }}</p>
   <dl class="nums">{{ range slice (slice "4×" "hdp_n1") (slice "16×" "hdp_n2") (slice "2" "hdp_n3") (slice "0" "hdp_n4") }}<div><dt>{{ T (index . 1) }}</dt><dd><bdi>{{ index . 0 }}</bdi></dd></div>{{ end }}</dl>
 </section>
 <div class="hdbody cols">{{ partial "toc.html" (findRESubmatch `<h2 id="([^"]+)">(.*?)</h2>` .Content) }}<div class="body">{{ .Content }}</div></div>

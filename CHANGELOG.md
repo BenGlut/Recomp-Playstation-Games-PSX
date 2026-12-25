@@ -2,6 +2,9 @@
 
 ## 2026-12-25
 
+- The comparison of original and HD textures is large and slow: it takes the whole width on the HD page, plays in slow motion, has a Pause button,
+  magnifies up to 4 times, and stops when you take the line. The left side shows the resolution of the console or, for the textures alone, the
+  original textures at the same sharpness.
 - The HD textures page is new: the same moment of play with the original and the HD textures (three games, a line to drag), one real
   texture through the two passes of DualPass HD, one pass against two side by side, a close look to drag and magnify, what each game
   has, and the limits. It works without scripts and with a keyboard.

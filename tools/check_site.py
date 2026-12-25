@@ -91,6 +91,7 @@ for f in PUB.rglob('*'):
     n = f.stat().st_size / 1000; r = f.relative_to(PUB)
     if f.suffix in ('.bin', '.cue', '.iso', '.chd', '.mcd', '.mcr', '.sav', '.zip'): bad.append('%s: this kind of file must never be here' % r)
     lim = {'.jpg': BUD['picture_kb'], '.webp': BUD['texture_kb'], '.mp4': BUD['clip_kb'], '.js': BUD['script_kb'], '.css': BUD['style_kb']}.get(f.suffix)
+    if f.name.startswith('hd-') and f.suffix == '.mp4' and not f.stem.endswith('-s'): lim = BUD['compare_kb']
     if lim and n > lim: bad.append('%s: %d KB, the limit is %d' % (r, n, lim))
 credits = tomllib.loads((ROOT / 'static/img/pictures.toml').read_text())
 for f in (PUB / 'img').rglob('*-960.jpg'):

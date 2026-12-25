@@ -1,8 +1,15 @@
-{{- /* a game: one video holds both pictures, original textures above and HD below, so that they can never drift apart */ -}}
+{{- /* a game: one video holds both pictures, original textures above and HD below, so that they can never drift apart; it plays slowly, and the buttons need scripts */ -}}
 {{- $g := . -}}
+<div class="cmpbox">
+<div class="cbar" hidden>
+  <button type="button" class="pp" data-pause="{{ T "cmp_pause" }}" data-play="{{ T "cmp_play" }}">{{ partial "icon.html" "pause" }}{{ partial "icon.html" "play" }}<span>{{ T "cmp_pause" }}</span></button>
+  <div role="group" aria-label="{{ T "hdp_l_with" }}" class="with"><button type="button" aria-pressed="true" data-left="console">{{ T "stage_left" }}</button><button type="button" aria-pressed="false" data-left="same">{{ T "x_hd_left" }}</button></div>
+  <div role="group" aria-label="{{ T "hdp_l_zoom" }}" class="mag">{{ partial "icon.html" "zoom" }}{{ range slice 1 2 4 }}<button type="button" aria-pressed="{{ eq . 1 }}" data-zoom="{{ . }}"><bdi>{{ . }}×</bdi></button>{{ end }}</div>
+</div>
 <div class="screen cmp" data-compare="{{ printf "video/hd-%s.mp4" $g.id | relURL }}">
-  <img src="{{ printf "img/site/hd-%s.jpg" $g.id | relURL }}" width="960" height="540" alt="{{ T "x_hd_alt" (dict "name" $g.original) }}"{{ if eq page.Layout "hd" }} fetchpriority="high"{{ else }} loading="lazy"{{ end }}>
+  <img src="{{ printf "img/site/hd-%s.jpg" $g.id | relURL }}" width="1280" height="720" alt="{{ T "x_hd_alt" (dict "name" $g.original) }}"{{ if eq page.Layout "hd" }} fetchpriority="high"{{ else }} loading="lazy"{{ end }}>
   <canvas width="960" height="540" aria-hidden="true"></canvas><canvas width="960" height="540" aria-hidden="true"></canvas>
   <input type="range" min="0" max="100" value="50" step="0.1" aria-label="{{ T "stage_slide" }}" hidden>
-  <span class="cap a" aria-hidden="true">{{ T "x_hd_left" }}</span><span class="cap b" aria-hidden="true">{{ partial "hdcap.html" $g }}</span>
+  <span class="cap a" aria-hidden="true">{{ T "stage_left" }}</span><span class="cap b" aria-hidden="true">{{ partial "hdcap.html" $g }}</span>
+</div>
 </div>

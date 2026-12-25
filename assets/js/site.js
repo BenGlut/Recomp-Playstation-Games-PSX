@@ -94,27 +94,56 @@
     (function bar() { if (v.duration && !v.paused) reel[cur].style.setProperty('--p', v.currentTime / v.duration); requestAnimationFrame(bar); })();
   });
 
-  // original and HD textures: both halves come from one picture of one clip, so they are always at the same instant
+  // console or original textures on the left, HD on the right: both halves come from one picture of one slow clip, so they are always at the same
+  // instant. It stops when somebody takes the line; magnified, the picture grows around the point under the pointer
   $('[data-compare]').forEach(function (box) {
-    var cv = $('canvas', box), c = cv.map(function (x) { return x.getContext('2d'); }), v = d.createElement('video');
+    var cv = $('canvas', box), c = cv.map(function (x) { return x.getContext('2d'); }), v = d.createElement('video'), bar = box.parentNode.querySelector('.cbar');
+    var low = d.createElement('canvas'), lo = low.getContext('2d'), r = box.querySelector('input'), pp = bar.querySelector('.pp'), cap = box.querySelector('.cap.a');
+    var zoom = 1, y = 50, con = true, play = moving, on = false;
+    low.width = 320; low.height = 180;
     v.muted = v.loop = v.playsInline = true; v.preload = 'none';
     function draw() {
-      var w = v.videoWidth, h = v.videoHeight / 2;
-      if (!w) return;
-      cv.forEach(function (x) { if (x.width !== w) { x.width = w; x.height = h; } });
-      c[0].drawImage(v, 0, h, w, h, 0, 0, w, h); c[1].drawImage(v, 0, 0, w, h, 0, 0, w, h);
+      var w = v.videoWidth, h = v.videoHeight / 2, sw = w / zoom, sh = h / zoom, x = (w - sw) * r.value / 100, t = (h - sh) * y / 100;
+      if (!w || v.readyState < 2) return;
+      cv.forEach(function (e) { if (e.width !== w) { e.width = w; e.height = h; } });
+      c[0].drawImage(v, x, h + t, sw, sh, 0, 0, w, h);
+      if (con) {
+        lo.imageSmoothingEnabled = c[1].imageSmoothingEnabled = false;
+        lo.drawImage(v, 0, 0, w, h, 0, 0, 320, 180);
+        c[1].drawImage(low, x * 320 / w, t * 180 / h, 320 / zoom, 180 / zoom, 0, 0, w, h);
+      } else { c[1].imageSmoothingEnabled = true; c[1].drawImage(v, x, t, sw, sh, 0, 0, w, h); }
     }
-    function load() { if (v.dataset.now !== box.dataset.compare) { v.dataset.now = box.dataset.compare; v.src = box.dataset.compare; } }
-    var on = false;
-    function go() { if (on) load(); if (on && moving) { var p = v.play(); if (p) p.catch(function () {}); } else v.pause(); }
-    v.addEventListener('seeked', draw);
-    v.addEventListener('loadeddata', function () { draw(); if (!moving) v.currentTime = 2; });
+    function put() { box.style.setProperty('--x', r.value + '%'); if (zoom > 1) draw(); }
+    function go() {
+      var src = innerWidth < 768 ? box.dataset.compare.replace('.mp4', '-s.mp4') : box.dataset.compare;
+      if (on && v.dataset.now !== src) { v.dataset.now = src; v.src = src; }
+      if (on && play) { var p = v.play(); if (p) p.catch(function () {}); } else v.pause();
+      pp.classList.toggle('off', !play);
+      pp.lastElementChild.textContent = play ? pp.dataset.pause : pp.dataset.play;
+    }
+    function hold() { if (play) { play = false; go(); } }
+    function pick(all, b) { all.forEach(function (e) { e.setAttribute('aria-pressed', e === b); }); draw(); }
+    bar.hidden = r.hidden = false; box.classList.add('on');
+    pp.addEventListener('click', function () { play = !play; go(); });
+    $('[data-left]', bar).forEach(function (b, i, all) { b.addEventListener('click', function () { con = b.dataset.left === 'console'; cap.textContent = b.textContent; pick(all, b); }); });
+    $('[data-zoom]', bar).forEach(function (b, i, all) { b.addEventListener('click', function () { zoom = +b.dataset.zoom; box.classList.toggle('near', zoom > 1); if (zoom > 1) hold(); pick(all, b); }); });
+    function at(e) { var q = box.getBoundingClientRect(); y = Math.max(0, Math.min(100, (e.clientY - q.top) / q.height * 100)); put(); }
+    r.addEventListener('input', put);
+    r.addEventListener('pointerdown', function (e) { hold(); at(e); });
+    r.addEventListener('pointermove', function (e) { if (e.buttons) at(e); });
+    r.addEventListener('keydown', function (e) {
+      var s = { ArrowLeft: -4, ArrowRight: 4 }[e.key], t = { ArrowUp: -4, ArrowDown: 4 }[e.key];
+      if (!s && !t) return;
+      e.preventDefault(); hold();
+      if (s) r.value = +r.value + s; else y = Math.max(0, Math.min(100, y + t));
+      put();
+    });
+    ['seeked', 'loadeddata', 'pause'].forEach(function (n) { v.addEventListener(n, draw); });
     v.setAttribute('aria-hidden', 'true');
-    frames(v, draw);
-    seen(box, function (x) { on = x; if (x && !moving) v.preload = 'auto'; go(); }, '200px');
-    onMove.push(go);
+    frames(v, draw); put();
+    seen(box, function (x) { on = x; if (x && !play) v.preload = 'auto'; go(); }, '200px');
+    onMove.push(function () { play = moving; go(); });
     box.addEventListener('swap', function () { v.preload = 'auto'; go(); });
-    line(box, 22, 78);
   });
 
   // 4:3 opens to 16:9

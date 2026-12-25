@@ -1,16 +1,19 @@
 /* The HD textures page. Loaded only there. Pictures first: a moving comparison, the method as three pictures, a close look. */
-.hdhero{display:grid;gap:1.6rem 3.5rem;padding:clamp(1.4rem,3vw,2.6rem) var(--in) clamp(2.2rem,4vw,3.4rem);border-block-end:1px solid var(--line);grid-template-areas:"txt" "cmp" "nums"}
-.hh-txt{grid-area:txt}.hh-cmp{grid-area:cmp;min-inline-size:0}.nums{grid-area:nums}
+.hdhero{display:grid;gap:1.4rem;padding:clamp(1.4rem,2.4vw,2.2rem) var(--in) clamp(2.2rem,4vw,3.4rem);border-block-end:1px solid var(--line)}
+.hh-txt{display:grid;gap:.8rem 3.5rem}
+.hh-cmp{min-inline-size:0}
 .kick{font:700 .85rem/1 var(--mono);letter-spacing:.12em;text-transform:uppercase;color:var(--acc);margin-block-end:.9rem}
 .hdhero h1{font-size:clamp(2.4rem,1.3rem + 3.6vw,4rem)}
-.hdhero .go{margin-block-start:1.3rem}
-.hdhero .lead{margin-block:1rem 0;color:var(--fg);font-weight:600;line-height:1.35;max-inline-size:32rem}
-.hh-cmp .screen{aspect-ratio:16/9;--x:50%}
+.hdhero .go{margin:0}
+.hdhero .lead{margin:0;color:var(--fg);font-weight:600;line-height:1.35;max-inline-size:32rem}
+/* the comparison takes the whole width of the window: the difference has to be seen */
+.hh-cmp .screen{margin-inline:calc(var(--in)*-1);max-block-size:calc(100svh - 5rem);inline-size:auto}
 .tabs{list-style:none;margin:0;padding:0;display:grid;grid-template-columns:repeat(3,1fr)}
 .tabs button{inline-size:100%;block-size:100%;min-block-size:48px;border:0;border-block-start:4px solid var(--line);text-align:start;padding:.6rem .6rem .5rem 0;font-weight:650;color:var(--mut);line-height:1.25}
 .tabs button:hover,.tabs [aria-pressed=true]{color:var(--fg)}
 .tabs [aria-pressed=true]{border-color:var(--acc)}
-.hh-cmp .note{color:var(--mut);font-size:.95rem;margin:.5rem 0 0}
+.hh-cmp .note{color:var(--mut);margin-block-start:.9rem}
+.note p{margin:0;max-inline-size:60rem}.note p:first-child{color:var(--fg);font-weight:650}
 .nums{display:grid;grid-template-columns:1fr 1fr;gap:1px;background:var(--line);border:1px solid var(--line);margin:0;align-self:end}
 .nums div{background:var(--bg);padding:.9rem 1rem 1rem;display:flex;flex-direction:column-reverse;justify-content:flex-end}
 .nums dd{margin:0;font:800 clamp(2.1rem,1.5rem + 2vw,3.3rem)/1 var(--mono);letter-spacing:-.05em;color:var(--acc)}
@@ -120,7 +123,6 @@
  .pick .th{inline-size:64px;block-size:64px;background-size:auto 64px;background-position-x:calc(var(--i)*-64px)}
 }
 @media (min-width:68rem){
- .hdhero{grid-template-columns:minmax(0,5fr) minmax(0,7fr);grid-template-areas:"txt cmp" "nums cmp";align-items:start}
- .hh-txt{align-self:end}
- .nums{grid-template-columns:1fr 1fr;align-self:start}
+ .hh-txt{grid-template-columns:auto minmax(0,1fr);align-items:end}
+ .hdhero .lead{justify-self:end}
 }
