@@ -109,6 +109,7 @@
 .hdgame .more{margin-block-start:auto;padding-block-start:.3rem;color:var(--fg)}
 .badge{align-self:flex-start;font:700 .8rem/1.2 var(--mono);padding:.35rem .55rem;background:var(--acc);color:var(--on)}
 .badge.off{background:none;color:var(--mut);border:1px solid var(--line)}
+@media (max-width:35.99rem){.hh-cmp .screen{block-size:75vw}}
 @media (min-width:36rem){.nums{grid-template-columns:repeat(4,1fr)}}
 @media (max-width:67.99rem){.hdbody.cols{gap:0}}
 @media (min-width:48rem){

@@ -94,7 +94,7 @@ button{font:inherit;color:inherit;background:none;border:1px solid var(--line);c
 .screen input:focus-visible{outline-offset:-6px;outline-color:#fff}
 .cap{position:absolute;inset-block-start:1rem;background:#0b0a0f;color:#fff;padding:.25rem .7rem;font-size:.9rem;font-weight:600;pointer-events:none;z-index:3}
 .cap.a{inset-inline-start:1rem}.cap.b{inset-inline-end:1rem}
-@media (max-width:35.99rem){.cmp .cap.b{inset-block:auto 1rem}.cap{font-size:.85rem}}
+@media (max-width:35.99rem){.cmp .cap.b{inset-block:auto 1rem}.cap{font-size:.85rem}.cbar{gap:.5rem}.cbar button{padding:.3rem .65rem;font-size:.92rem}.cbar .pp{min-inline-size:7rem}.cbar .with{order:1}}
 /* home: hero */
 .hero{position:relative;background:#0b0a0f;color:#f1eff5;--fg:#f1eff5;--bg:#0b0a0f;--mut:#c4bfd0;--line:#3a3646;border-block-end:1px solid var(--line)}
 .hero .screen{block-size:min(46rem,calc(100svh - 9rem));min-block-size:34rem}
