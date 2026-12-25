@@ -27,8 +27,9 @@
       g.addEventListener('pointerdown', at);
       g.addEventListener('pointermove', function (e) { if (e.buttons) at(e); });
       r.addEventListener('keydown', function (e) {
-        var s = { ArrowUp: -4, ArrowDown: 4 }[e.key];
+        var s = { ArrowUp: -4, ArrowDown: 4 }[e.key], t = { ArrowLeft: -4, ArrowRight: 4 }[e.key];
         if (s) { e.preventDefault(); y = Math.max(0, Math.min(100, y + s)); put(); }
+        if (t) { e.preventDefault(); r.value = +r.value + t; put(); }
       });
       put();
     });

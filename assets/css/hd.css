@@ -55,7 +55,7 @@
 .lab{margin-block:1.6rem 1rem;border:1px solid var(--line);background:var(--card);padding:1rem}
 .lab fieldset{border:0;padding:0;margin:0;min-inline-size:0}
 .lab legend{padding:0;font-weight:650;margin-block-end:.5rem}
-.pick{display:flex;flex-wrap:wrap;gap:.5rem;margin-block-end:1rem}
+.lab .pick{display:flex;flex-wrap:wrap;gap:.5rem;margin-block-end:1rem}
 .pick legend{float:inline-start;inline-size:100%}
 .pick label{display:block;cursor:pointer;border:3px solid var(--line);line-height:0}
 .pick .th{display:block;inline-size:56px;block-size:56px;background:var(--th) calc(var(--i)*-56px) 0/auto 56px}

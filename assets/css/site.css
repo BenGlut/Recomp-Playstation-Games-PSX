@@ -228,6 +228,8 @@ th small{font-weight:400;color:var(--mut);display:block}
 .chooser img{inline-size:100%;aspect-ratio:16/9;object-fit:cover}
 .chooser div{padding:1.1rem 1.2rem 1.3rem}
 .chooser h2{font-size:1.4rem;margin-block-end:.4rem}
+.chooser .btn{padding-inline:.8rem}
+@media (max-width:47.99rem){.chooser img{aspect-ratio:21/9}}
 .prose .cols{padding-block:1rem 0;gap:0}
 footer{border-block-start:1px solid var(--line);padding:2.2rem var(--in) 3rem;color:var(--mut);font-size:.95rem}
 .foot{gap:0 1.6rem;margin-block-end:1rem}
