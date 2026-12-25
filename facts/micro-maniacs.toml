@@ -53,10 +53,6 @@ id = "widescreen"
 text = "Widescreen 16:9"
 
 [[adds]]
-id = "smooth"
-text = "Smooth motion: pictures drawn in between, up to your screen's rate"
-
-[[adds]]
 id = "cheats"
 text = "Optional cheats"
 
