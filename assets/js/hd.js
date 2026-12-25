@@ -10,7 +10,7 @@
         tabs.forEach(function (x) { x.setAttribute('aria-pressed', x === b); });
         hero.className = 'hdhero g-' + b.dataset.id;
         img.src = b.dataset.poster; img.alt = b.dataset.alt; cap.textContent = b.dataset.cap;
-        box.dataset.compare = b.dataset.src;
+        box.dataset.compare = b.dataset.src; box.dataset.lines = b.dataset.lines;
         box.dispatchEvent(new Event('swap'));
       });
     });

@@ -5,7 +5,7 @@ picture_kb = 145
 texture_kb = 180
 # 6 to 8 seconds at 1280x720, loaded only for the clip being shown; phones get the "-s" clip, always under 700 kB
 clip_kb = 1900
-# video/hd-*.mp4: two pictures of 1920x1080 in one clip, the pack's detail has to survive; loaded only when it is on the screen, phones get the "-s" clip
-compare_kb = 6000
+# video/hd-*.mp4: two pictures in one clip, up to 1440x810 each, the pack's detail has to survive; loaded only when it is on the screen, phones get the "-s" clip
+compare_kb = 4500
 script_kb = 16
 style_kb = 32
