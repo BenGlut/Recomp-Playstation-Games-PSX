@@ -6,7 +6,7 @@
 
 ## {{ T "games_title" }}
 {{ range partial "gamelist.html" . }}{{ $g := . }}{{ with site.GetPage (printf "/games/%s" .id) }}
-- [{{ $g.original }}]({{ (.OutputFormats.Get "markdown").Permalink }}): {{ partial "gt.html" $g.summary | plainify }} {{ $g.serial }}, {{ or $g.live.version (T "plate_soon") }}.{{ end }}{{ end }}
+- [{{ $g.original }}]({{ (.OutputFormats.Get "markdown").Permalink }}): {{ partial "gt.html" $g.summary | plainify | htmlUnescape | safeHTML }} {{ $g.serial }}, {{ or $g.live.version (T "plate_soon") }}.{{ end }}{{ end }}
 
 ## {{ T "nav_start" }}
 {{ range site.RegularPages }}{{ if not .Params.game }}
