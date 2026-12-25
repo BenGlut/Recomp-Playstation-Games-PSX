@@ -67,16 +67,16 @@ text = "13 tracks that the single-player Challenge never shows"
 [[mods]]
 id = "mmv3.widescreen"
 name = "Widescreen"
-text = "Races show more of the table at the sides; menus stay 4:3"
+text = "Races show more of the table at the sides, in multiplayer too; menus stay 4:3. Online, the host's choice applies to everyone"
 since = "0.1.0"
 tested = "macOS"
-experimental = false
+experimental = true
 offline_only = false
 
 [[mods]]
 id = "mmv3.high-frame-rate"
 name = "High Frame Rate"
-text = "Keeps every race at 50 steps per second and can draw pictures in between"
+text = "Keeps every race at 50 steps per second and can draw pictures in between (needs OpenGL). Made by Gregware-p"
 since = "0.9.0"
 tested = "macOS"
 experimental = true
@@ -85,10 +85,10 @@ offline_only = true
 [[mods]]
 id = "mmv3.challenge"
 name = "More cars in Challenge"
-text = "Races with 6, 7 or 8 cars instead of 5"
+text = "Single-player Challenge races with 6, 7 or 8 cars instead of 5"
 since = "0.2.0"
 tested = "macOS"
-experimental = false
+experimental = true
 offline_only = false
 
 [[mods]]
@@ -97,8 +97,8 @@ name = "Race zoom"
 text = "Three camera distances, changed with Select during a race"
 since = "0.3.0"
 tested = "macOS"
-experimental = false
-offline_only = false
+experimental = true
+offline_only = true
 
 [[mods]]
 id = "mmv3.stages"
@@ -106,8 +106,8 @@ name = "Hidden stages"
 text = "Three secret groups bring 13 more tracks, once ROCK HARD is won"
 since = "0.4.0"
 tested = "macOS"
-experimental = false
-offline_only = false
+experimental = true
+offline_only = true
 
 [[mods]]
 id = "mmv3.cup"
@@ -124,11 +124,17 @@ state = "Works"
 
 [[status]]
 area = "Eight players with eight real controllers"
-state = "Works"
+state = "Works, tested by a contributor"
 
 [[status]]
-area = "Netplay"
+area = "Netplay between two copies on one Mac"
 state = "Experimental"
 
 [[known_issues]]
 text = "Menus in English, French, Italian and Spanish are slower for about two minutes on the first start."
+
+[[known_issues]]
+text = "High Frame Rate can leave marks around fast edges and add a little delay to the controls."
+
+[[known_issues]]
+text = "For more than two players, turn on Multitap in Settings > General > Input."
