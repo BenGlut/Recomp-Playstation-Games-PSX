@@ -13,7 +13,7 @@ On the PlayStation, the pictures that cover the scenery and the characters are t
 
 1. Build the game first, with its [install guide]({{< ref "/get-started" >}}).
 2. Follow the HD part of your game's page: it gives the exact command or switch.
-3. In the launcher, open **Mods** and turn on **HD Texture Packs**.
+3. In the launcher, open **Mods** and turn on the HD switch that your game's page names: **HD Texture Packs**, or **HD Textures (from your disc)**.
 4. In **Settings**, choose OpenGL and an **internal resolution** of 4x or more. At the original resolution, you would hardly see the difference.
 
 ## How it works: TwinPass HD
@@ -34,6 +34,6 @@ The game uses one pack at a time. We share no pack: a pack made from your disc h
 
 ## The original pictures still show
 
-- **HD Texture Packs** is off in the **Mods** page, or the renderer is not OpenGL.
+- The HD switch is off in the **Mods** page, or the renderer is not OpenGL.
 - You loaded a save state made without the pack. The HD pictures come back at the next screen.
 - The scene has just started: some pictures are loaded the first time they appear.

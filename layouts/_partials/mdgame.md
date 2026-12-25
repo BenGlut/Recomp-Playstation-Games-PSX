@@ -16,7 +16,7 @@
 {{ end }}{{ if ne $g.hd.method "none" }}
 ## {{ T "g_hd" }}
 
-`{{ $g.hd.command }}`
+{{ if eq $g.hd.method "switch" }}{{ T "hd_switch_how" (dict "name" $g.hd.switch) }}{{ else }}`{{ $g.hd.command }}`{{ end }}
 {{ end }}
 ## {{ T "g_status" }}
 {{ range $g.status }}

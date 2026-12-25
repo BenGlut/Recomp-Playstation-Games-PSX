@@ -1,5 +1,5 @@
 ---
-source_sha: "6c6759d9206a"
+source_sha: "c13bc635b99c"
 title: "Textures HD"
 description: "Des versions plus grandes et plus nettes des images d'origine, faites sur votre ordinateur à partir de votre propre disque."
 weight: 2
@@ -14,7 +14,7 @@ Sur la PlayStation, les images qui recouvrent les décors et les personnages son
 
 1. Construisez d'abord le jeu, avec son [guide d'installation]({{< ref "/get-started" >}}).
 2. Suivez la partie HD de la page de votre jeu : elle donne la commande ou le bouton exact.
-3. Dans le lanceur, ouvrez **Mods** et activez **HD Texture Packs**.
+3. Dans le lanceur, ouvrez **Mods** et activez le bouton HD que cite la page de votre jeu : **HD Texture Packs**, ou **HD Textures (from your disc)**.
 4. Dans **Settings**, choisissez OpenGL et une **résolution interne** (*Internal resolution*) de 4x ou plus. À la résolution d'origine, vous verriez à peine la différence.
 
 ## Comment ça marche : TwinPass HD
@@ -35,6 +35,6 @@ Le jeu utilise un seul pack à la fois. Nous n'en partageons aucun : un pack fai
 
 ## Les images d'origine s'affichent encore
 
-- **HD Texture Packs** est désactivé dans la page **Mods**, ou le moteur d'affichage n'est pas OpenGL.
+- Le bouton HD est désactivé dans la page **Mods**, ou le moteur d'affichage n'est pas OpenGL.
 - Vous avez chargé une sauvegarde instantanée faite sans le pack. Les images HD reviennent à l'écran suivant.
 - La scène vient de commencer : certaines images se chargent la première fois qu'elles apparaissent.

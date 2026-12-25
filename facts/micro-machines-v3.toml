@@ -37,11 +37,12 @@ windows = "built"
 linux = "built"
 
 [hd]
-method = "command"
+method = "switch"
+switch = "HD Textures (from your disc)"
 command = "python3 tools/assets/mmv3_hdpack.py \"path/to/your disc.cue\" --out build-release/mods/texture-packs/SLES-00016"
 ai_pass = true
-time = "a few minutes"
-size = "about 200 MB"
+time = "about 3 minutes"
+size = "about 210 MB"
 needs = ["OpenGL", "internal resolution 4x or more", "a graphics card with Vulkan or Metal for the second pass"]
 
 [[adds]]
@@ -63,6 +64,15 @@ text = "HD textures made from your own disc"
 [[adds]]
 id = "stages"
 text = "13 tracks that the single-player Challenge never shows"
+
+[[mods]]
+id = "mmv3.hd-textures"
+name = "HD Textures (from your disc)"
+text = "Makes HD textures from your own disc, once, then uses them"
+since = "0.11.0"
+tested = "macOS"
+experimental = false
+offline_only = false
 
 [[mods]]
 id = "mmv3.widescreen"
