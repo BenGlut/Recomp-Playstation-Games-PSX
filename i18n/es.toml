@@ -1,4 +1,4 @@
-site_name = "Rebuilt from your disc"
+site_name = "Recomp Playstation Games PSX"
 site_tagline = "Juegos de PlayStation como programas nativos"
 home_title = "Tu disco de PlayStation, en versión nativa en tu ordenador"
 home_lead = "{{ .count }} juegos de PlayStation, convertidos en programas para Mac, Windows y Linux. Más nítidos, más fluidos y gratis. Tú pones tu disco; tu ordenador hace el resto."

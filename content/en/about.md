@@ -18,4 +18,4 @@ They are free, their source code is public, and nobody earns money with them.
 
 ## Help the projects
 
-The most useful thing you can do is play on **Windows or Linux** and tell us what happens: nobody on the team has done it yet. Corrections to a translation of this site are welcome too, on [its page on GitHub](https://github.com/BenGlut/rebuilt-from-your-disc/issues).
+The most useful thing you can do is play on **Windows or Linux** and tell us what happens: nobody on the team has done it yet. Corrections to a translation of this site are welcome too, on [its page on GitHub](https://github.com/BenGlut/Recomp-Playstation-Games-PSX/issues).

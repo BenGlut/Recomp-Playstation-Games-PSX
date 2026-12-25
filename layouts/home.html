@@ -1,7 +1,8 @@
 {{ define "main" }}
 {{ $games := partial "gamelist.html" . }}
 <section class="hero"><div>
-  <h1>{{ T "home_title" }}</h1>
+  <h1>{{ T "site_name" }}</h1>
+  <p class="sub">{{ T "home_title" }}</p>
   <p class="lead">{{ T "home_lead" (dict "count" (len $games)) }}</p>
   <p>{{ with site.GetPage "/get-started" }}<a class="btn main" href="{{ .RelPermalink }}">{{ T "cta_start" }}</a>{{ end }}</p></div>
   <ul class="wall">{{ range $games }}{{ $g := . }}{{ with site.GetPage (printf "/games/%s" .id) }}<li class="g-{{ $g.id }}"><a href="{{ .RelPermalink }}"><img src="{{ printf "img/%s/%s-480.jpg" $g.id $g.wall | relURL }}" width="480" height="360" alt="{{ $g.original }}"></a></li>{{ end }}{{ end }}</ul>

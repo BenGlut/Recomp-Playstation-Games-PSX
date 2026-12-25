@@ -3,6 +3,6 @@
   <ul class="foot">
   {{- range slice (slice "nav_about" "/about") (slice "nav_releases" "/releases") (slice "nav_port" "/make-your-own-port") (slice "nav_legal" "/legal") }}
     {{- $k := index . 0 }}{{ with site.GetPage (index . 1) }}<li><a href="{{ .RelPermalink }}">{{ T $k }}</a></li>{{ end }}
-  {{- end }}<li><a href="https://github.com/BenGlut/rebuilt-from-your-disc">{{ T "footer_source" }}</a></li></ul>
+  {{- end }}<li><a href="https://github.com/BenGlut/Recomp-Playstation-Games-PSX">{{ T "footer_source" }}</a></li></ul>
   <p>{{ T "footer_unofficial" }} {{ T "footer_data" (dict "date" (time.Format ":date_long" (time.AsTime hugo.Data.site.checked))) }}</p>
 </footer>

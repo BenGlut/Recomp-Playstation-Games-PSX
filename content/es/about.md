@@ -1,5 +1,5 @@
 ---
-source_sha: "ecb14c7b6a0e"
+source_sha: "d107e00926b3"
 title: "Acerca de"
 description: "Quién hace estos proyectos, por qué y gracias al trabajo de quién."
 weight: 7
@@ -19,4 +19,4 @@ Son gratuitos, su código fuente es público y nadie gana dinero con ellos.
 
 ## Ayuda a los proyectos
 
-Lo más útil que puedes hacer es jugar en **Windows o Linux** y contarnos qué pasa: nadie del equipo lo ha hecho todavía. También se agradecen las correcciones a las traducciones de este sitio, en [su página de GitHub](https://github.com/BenGlut/rebuilt-from-your-disc/issues).
+Lo más útil que puedes hacer es jugar en **Windows o Linux** y contarnos qué pasa: nadie del equipo lo ha hecho todavía. También se agradecen las correcciones a las traducciones de este sitio, en [su página de GitHub](https://github.com/BenGlut/Recomp-Playstation-Games-PSX/issues).

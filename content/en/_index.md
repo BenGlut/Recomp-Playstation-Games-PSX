@@ -1,3 +1,3 @@
 ---
-title: "Rebuilt from your disc"
+title: "Recomp Playstation Games PSX"
 ---
