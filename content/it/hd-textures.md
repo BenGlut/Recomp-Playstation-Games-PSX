@@ -1,5 +1,5 @@
 ---
-source_sha: "c13bc635b99c"
+source_sha: "46f11386a16b"
 title: "Texture HD"
 description: "Versioni più grandi e pulite delle immagini originali, create sul tuo computer dal tuo disco."
 weight: 2
@@ -17,9 +17,9 @@ Sulla PlayStation, le immagini che ricoprono scenari e personaggi sono minuscole
 3. Nel launcher, apri **Mods** e attiva l'interruttore HD indicato nella pagina del tuo gioco: **HD Texture Packs** oppure **HD Textures (from your disc)**.
 4. In **Settings** (impostazioni), scegli OpenGL e una **risoluzione interna** (*Internal resolution*) di 4x o più. Alla risoluzione originale, la differenza si noterebbe appena.
 
-## Come funziona: TwinPass HD
+## Come funziona: DualPass HD
 
-Un programma che ingrandisce un'immagine minuscola deve tirare a indovinare, e spesso rovina le lettere sottili. TwinPass HD lavora in due passaggi:
+Un programma che ingrandisce un'immagine minuscola deve tirare a indovinare, e spesso rovina le lettere sottili. DualPass HD lavora in due passaggi:
 
 1. **Pulizia.** Una regola semplice arrotonda i contorni a scaletta. Non inventa niente.
 2. **Levigatura.** [Real-ESRGAN](https://github.com/xinntao/Real-ESRGAN), un programma addestrato sui disegni, parte da quell'immagine pulita, così lettere e volti restano leggibili. Richiede una scheda grafica con Vulkan o Metal e si scarica una volta sola, circa 50 MB.

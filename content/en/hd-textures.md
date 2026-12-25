@@ -16,9 +16,9 @@ On the PlayStation, the pictures that cover the scenery and the characters are t
 3. In the launcher, open **Mods** and turn on the HD switch that your game's page names: **HD Texture Packs**, or **HD Textures (from your disc)**.
 4. In **Settings**, choose OpenGL and an **internal resolution** of 4x or more. At the original resolution, you would hardly see the difference.
 
-## How it works: TwinPass HD
+## How it works: DualPass HD
 
-A program that enlarges a tiny picture has to guess, and it often breaks thin letters. TwinPass HD does the work in two passes:
+A program that enlarges a tiny picture has to guess, and it often breaks thin letters. DualPass HD does the work in two passes:
 
 1. **Clean up.** A simple rule rounds the staircase edges. It invents nothing.
 2. **Smooth.** [Real-ESRGAN](https://github.com/xinntao/Real-ESRGAN), a program trained on drawings, starts from that clean picture, so letters and faces stay readable. It needs a graphics card with Vulkan or Metal and is downloaded once, about 50 MB.

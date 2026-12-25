@@ -2,6 +2,7 @@
 
 ## 2026-12-25
 
+- The HD method in two passes is now called DualPass HD (before: TwinPass HD). The method is the same, and packs already made keep working.
 - Speed is now said in two numbers: the speed of the game, and the new pictures it draws each second. Micro Maniacs: Smooth motion
   removed, the option does nothing in 0.3.0.
 - The site has its own repository and address: https://benglut.github.io/Recomp-Playstation-Games-PSX/

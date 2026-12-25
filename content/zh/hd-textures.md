@@ -1,5 +1,5 @@
 ---
-source_sha: "c13bc635b99c"
+source_sha: "46f11386a16b"
 title: "高清纹理"
 description: "比原版图片更大、更清晰的版本，在你的电脑上用你自己的光盘制作。"
 weight: 2
@@ -17,9 +17,9 @@ weight: 2
 3. 在启动器中打开 **Mods**（模组），启用游戏页面上提到的高清开关：**HD Texture Packs**（高清纹理包），或者 **HD Textures (from your disc)**（用你的光盘制作的高清纹理）。
 4. 在 **Settings**（设置）中选择 OpenGL，并把**内部分辨率**设为 4x 或更高。如果用原始分辨率，你几乎看不出区别。
 
-## 工作原理：TwinPass HD
+## 工作原理：DualPass HD
 
-用程序放大一张很小的图片，细节只能靠猜，细小的字母常常因此变形。TwinPass HD 分两遍来处理：
+用程序放大一张很小的图片，细节只能靠猜，细小的字母常常因此变形。DualPass HD 分两遍来处理：
 
 1. **清理**：用一条简单的规则把锯齿状的边缘变圆滑，不会凭空添加任何东西。
 2. **平滑**：[Real-ESRGAN](https://github.com/xinntao/Real-ESRGAN) 是一个用绘画图像训练出来的程序，它从清理好的图片开始处理，所以文字和人脸依然清楚。它需要支持 Vulkan 或 Metal 的显卡，只需下载一次，约 50 MB。

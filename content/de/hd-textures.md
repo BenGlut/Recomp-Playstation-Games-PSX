@@ -1,5 +1,5 @@
 ---
-source_sha: "c13bc635b99c"
+source_sha: "46f11386a16b"
 title: "HD-Texturen"
 description: "Größere, sauberere Versionen der Originalbilder, auf Ihrem Computer aus Ihrer eigenen Disc erzeugt."
 weight: 2
@@ -17,9 +17,9 @@ Auf der PlayStation sind die Bilder, die Landschaft und Figuren bedecken, winzig
 3. Öffnen Sie im Launcher **Mods** und schalten Sie den HD-Schalter ein, den die Seite Ihres Spiels nennt: **HD Texture Packs** oder **HD Textures (from your disc)**.
 4. Wählen Sie unter **Settings** (Einstellungen) OpenGL und eine **interne Auflösung** ab 4x. Bei der Originalauflösung sieht man kaum einen Unterschied.
 
-## So funktioniert es: TwinPass HD
+## So funktioniert es: DualPass HD
 
-Ein Programm, das ein winziges Bild vergrößert, muss raten, und dünne Buchstaben gehen dabei oft kaputt. TwinPass HD arbeitet in zwei Durchgängen:
+Ein Programm, das ein winziges Bild vergrößert, muss raten, und dünne Buchstaben gehen dabei oft kaputt. DualPass HD arbeitet in zwei Durchgängen:
 
 1. **Säubern.** Eine einfache Regel rundet die Treppenkanten ab. Sie erfindet nichts dazu.
 2. **Glätten.** [Real-ESRGAN](https://github.com/xinntao/Real-ESRGAN), ein mit Zeichnungen trainiertes Programm, geht von diesem sauberen Bild aus, sodass Buchstaben und Gesichter lesbar bleiben. Es braucht eine Grafikkarte mit Vulkan oder Metal und wird einmalig heruntergeladen, etwa 50 MB.
