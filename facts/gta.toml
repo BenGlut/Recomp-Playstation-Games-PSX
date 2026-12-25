@@ -40,8 +40,8 @@ linux = "built"
 method = "command"
 command = "python3 tools/gta_hdpack.py"
 ai_pass = false
-time = "a few minutes"
-size = ""
+time = "about a minute"
+size = "about 9 MB"
 needs = ["OpenGL", "internal resolution 4x or more"]
 
 [[adds]]
@@ -67,7 +67,7 @@ text = "HD textures made from your own disc"
 [[mods]]
 id = "gta.widescreen"
 name = "Widescreen"
-text = "Shows more of the city on both sides; menus, map and movies stay 4:3"
+text = "Shows more of the city, in 16:9 or to fit the window, with the score and weapon at the edges; menus, map and movies stay 4:3"
 since = "0.2.0"
 tested = "First level of the three cities"
 experimental = true
@@ -83,7 +83,7 @@ experimental = true
 offline_only = false
 
 [[mods]]
-id = "gta.stick"
+id = "gta.analog"
 name = "Analog Stick"
 text = "Go where the left stick points, or steer in proportion"
 since = "0.3.0"
@@ -92,7 +92,7 @@ experimental = true
 offline_only = false
 
 [[mods]]
-id = "gta.loading"
+id = "gta.fast-loading"
 name = "Fast Loading"
 text = "Speeds up the disc drive 4, 8 or 16 times; movies and music keep their speed"
 since = "0.3.0"
@@ -128,6 +128,18 @@ action = "Brake"
 pad = "L1 / L2"
 action = "Next / previous weapon"
 
+[[controls]]
+pad = "R2"
+action = "Special action"
+
+[[controls]]
+pad = "Select"
+action = "Repeat the last message"
+
+[[controls]]
+pad = "Start"
+action = "Pause"
+
 [[status]]
 area = "Intro movie, menus, map, demos"
 state = "Works"
@@ -137,11 +149,23 @@ area = "First level of the three cities: walking, driving"
 state = "Works"
 
 [[status]]
+area = "Later missions, cut-scenes, credits"
+state = "Not tested yet"
+
+[[status]]
+area = "Menus and first mission text in English, French, German and Italian"
+state = "Works"
+
+[[status]]
+area = "HD textures, first level of the three cities"
+state = "Works"
+
+[[status]]
 area = "Radio and sound effects"
 state = "Works"
 
 [[status]]
-area = "Speed"
+area = "Speed, during 30 minutes in Liberty City"
 state = "Full speed (50 Hz)"
 
 [[status]]
@@ -149,5 +173,11 @@ area = "Memory card: save and load"
 state = "Works"
 
 [[status]]
-area = "Later missions, cut-scenes, credits"
+area = "A real controller with the Analog Stick mod"
 state = "Not tested yet"
+
+[[known_issues]]
+text = "The installed game takes about 1.4 GB, because the setup keeps a copy of your disc image."
+
+[[known_issues]]
+text = "The controls above are layout One. The game has five; choose yours in its options."
