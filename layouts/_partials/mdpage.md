@@ -3,4 +3,4 @@
 
 > {{ $m.desc }}
 
-{{ with .Params.game }}{{ if $.Params.os }}{{ partial "mdinstall.md" $ | htmlUnescape | safeHTML }}{{ else }}{{ partial "mdgame.md" $ | htmlUnescape | safeHTML }}{{ end }}{{ else }}{{ .RenderShortcodes | htmlUnescape | safeHTML }}{{ end }}
+{{ with .Params.game }}{{ if $.Params.os }}{{ partial "mdinstall.md" $ | htmlUnescape | safeHTML }}{{ else }}{{ partial "mdgame.md" $ | htmlUnescape | safeHTML }}{{ end }}{{ else }}{{ .RenderShortcodes | replaceRE ` \{#[a-z-]+\}` "" | htmlUnescape | safeHTML }}{{ end }}
