@@ -1,0 +1,17 @@
+{{- /* an example written for this page: the values are really computed, line by line, by site.js */ -}}
+{{- $rows := slice
+  (slice "lw    v0, 0(a0)" "v0 = load32(a0);" "load")
+  (slice "nop" "" "")
+  (slice "addu  v0, v0, a1" "v0 = v0 + a1;" "add")
+  (slice "slti  at, v0, 100" "at = v0 < 100;" "test")
+  (slice "bne   at, zero, L1" "if (at) goto L1;" "jump")
+  (slice "nop" "" "")
+  (slice "li    v0, 99" "v0 = 99;" "cap")
+  (slice "L1: jr  ra" "L1:" "")
+  (slice "sw    v0, 0(a0)" "store32(a0, v0); return;" "store") -}}
+<figure class="xlat" dir="ltr">
+  <div class="scroll"><table><thead><tr><th scope="col">{{ T "made_a" }}</th><th scope="col">{{ T "made_b" }}</th></tr></thead>
+  <tbody>{{ range $rows }}<tr{{ with index . 2 }} data-op="{{ . }}"{{ end }}><td><code>{{ index . 0 }}</code></td><td>{{ with index . 1 }}<code>{{ . }}</code>{{ end }}</td></tr>{{ end }}</tbody></table></div>
+  <dl class="regs" aria-hidden="true"><div><dt>{{ T "made_score" }}</dt><dd data-r="mem">95</dd></div><div><dt>a1</dt><dd data-r="a1">3</dd></div><div><dt>v0</dt><dd data-r="v0">0</dd></div><div><dt>at</dt><dd data-r="at">0</dd></div></dl>
+  <figcaption>{{ T "made_note" }}</figcaption>
+</figure>

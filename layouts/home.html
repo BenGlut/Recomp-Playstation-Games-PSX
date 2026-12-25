@@ -1,28 +1,52 @@
 {{ define "main" }}
 {{ $games := partial "gamelist.html" . }}
-<section class="hero"><div>
-  <h1>{{ T "site_name" }}</h1>
-  <p class="sub">{{ T "home_title" }}</p>
-  <p class="lead">{{ T "home_lead" (dict "count" (len $games)) }}</p>
-  <p>{{ with site.GetPage "/get-started" }}<a class="btn main" href="{{ .RelPermalink }}">{{ T "cta_start" }}</a>{{ end }}</p></div>
-  <ul class="wall">{{ range $games }}{{ $g := . }}{{ with site.GetPage (printf "/games/%s" .id) }}<li class="g-{{ $g.id }}"><a href="{{ .RelPermalink }}"><img src="{{ printf "img/%s/%s-480.jpg" $g.id $g.wall | relURL }}" width="480" height="360" alt="{{ $g.original }}"></a></li>{{ end }}{{ end }}</ul>
-</section>
-<aside class="rule"><strong>{{ T "rule_title" }}.</strong> {{ T "rule_text" }}</aside>
-<section aria-labelledby="games"><h2 id="games">{{ T "games_title" }}</h2>
-{{ range $i, $g := $games }}
-<article class="game g-{{ $g.id }}">
-  {{ $page := site.GetPage (printf "/games/%s" $g.id) }}
-  <div class="shot">{{ partial "pic.html" (dict "id" $g.id "name" "main" "w" $g.pic.w "h" $g.pic.h "alt" (partial "gt.html" $g.pic.alt | plainify) "eager" (eq $i 0) "sizes" "(min-width: 60rem) 32rem, 100vw") }}</div>
-  <div class="txt">
-    <h3><a href="{{ $page.RelPermalink }}">{{ $g.original }}</a> <small>{{ $g.year }}</small></h3>
-    <p>{{ partial "gt.html" $g.summary }}</p>
-    <p class="tag"><bdi>{{ $g.serial }}</bdi>{{ with $g.live.version }} · {{ T "col_version" }} <bdi>{{ . }}</bdi>{{ else }} · {{ T "plate_soon" }}{{ end }}</p>
-    <p class="lbl">{{ T "cta_install" }}</p>{{ partial "osbuttons.html" $g }}
+<section class="hero g-{{ (index $games 0).id }}">
+  {{ partial "stage.html" (dict "games" $games) }}
+  <div class="over">
+    <h1 data-px>{{ T "site_name" }}</h1>
+    <p class="sub">{{ T "home_title" }}</p>
+    <p class="lead">{{ T "home_lead" (dict "count" (len $games)) }}</p>
+    <p class="go">{{ with site.GetPage "/get-started" }}<a class="btn main" href="{{ .RelPermalink }}">{{ T "cta_start" }}</a>{{ end }}<a class="btn" href="#games">{{ T "cta_games" }}</a></p>
   </div>
+  <ul class="reel" aria-label="{{ T "games_title" }}">{{ range $i, $g := $games }}<li class="g-{{ $g.id }}"><button type="button" data-id="{{ $g.id }}" data-src="{{ printf "video/%s" $g.id | relURL }}" data-poster="{{ printf "img/%s/poster.jpg" $g.id | relURL }}"{{ if eq $i 0 }} aria-current="true"{{ end }}>{{ $g.original }} <small>{{ $g.year }}</small></button></li>{{ end }}</ul>
+</section>
+<aside class="own"><div class="wrap"><strong>{{ T "rule_title" }}.</strong> {{ T "rule_text" }}</div></aside>
+
+<section class="wrap show" aria-labelledby="adds"><h2 id="adds" data-px>{{ T "x_title" }}</h2>
+  <article class="x x-hd g-final-bout">{{ partial "compare.html" . }}
+    <div class="txt"><h3>{{ T "x_hd_t" }}</h3><p>{{ T "x_hd" }}</p>{{ with site.GetPage "/hd-textures" }}<p><a href="{{ .RelPermalink }}">{{ T "hd_more" }}</a></p>{{ end }}</div></article>
+  <div class="pair">
+  <article class="x x-wide g-micro-machines-v3"><div class="wide">{{ partial "clip.html" (index hugo.Data.games "micro-machines-v3") }}<span class="cap a" aria-hidden="true"><bdi>4:3</bdi></span><span class="cap b" aria-hidden="true"><bdi>16:9</bdi></span></div>
+    <div class="txt"><h3>{{ T "x_wide_t" }}</h3><p>{{ T "x_wide" }}</p></div></article>
+  <article class="x x-load g-gta"><div class="race" data-race>
+      {{ range slice (slice "x_load_slow" 17) (slice "x_load_fast" 5) }}<div class="lane" data-s="{{ index . 1 }}"><p>{{ T (index . 0) }} <output>{{ index . 1 }}&nbsp;s</output></p><div class="bar"><i></i></div></div>{{ end }}
+      <button type="button" class="btn" hidden>{{ T "x_load_again" }}</button></div>
+    <div class="txt"><h3>{{ T "x_load_t" }}</h3><p>{{ T "x_load" }}</p></div></article>
+  </div>
+  <article class="x x-eight"><div class="track" aria-hidden="true">{{ range seq 0 7 }}<i style="--n:{{ . }}"></i>{{ end }}<b>8</b></div>
+    <div class="txt"><h3>{{ T "x_eight_t" }}</h3><p>{{ T "x_eight" }}</p>{{ with site.GetPage "/mods" }}<p><a href="{{ .RelPermalink }}">{{ T "x_mods" }}</a></p>{{ end }}</div></article>
+</section>
+
+<section class="made" aria-labelledby="how"><div class="wrap">
+  <div class="disc" aria-hidden="true"></div>
+  <h2 id="how" data-px>{{ T "made_title" }}</h2><p class="lead">{{ T "made_lead" }}</p>
+  {{ partial "translate.html" . }}
+  <ol class="how">{{ range slice "how_1" "how_2" "how_3" }}<li><h3>{{ T (printf "%s_t" .) }}</h3><p>{{ T . }}</p></li>{{ end }}</ol>
+  {{ with site.GetPage "/make-your-own-port" }}<p><a href="{{ .RelPermalink }}">{{ T "nav_port" }}</a></p>{{ end }}
+</div></section>
+
+<section class="wrap" aria-labelledby="games"><h2 id="games" data-px>{{ T "games_title" }}</h2>
+<div class="games">
+{{ range $games }}{{ $g := . }}{{ $page := site.GetPage (printf "/games/%s" $g.id) }}
+<article class="game g-{{ $g.id }}">
+  <a class="shot" href="{{ $page.RelPermalink }}" tabindex="-1" aria-hidden="true">{{ partial "clip.html" $g }}</a>
+  <h3><a href="{{ $page.RelPermalink }}">{{ $g.original }}</a> <small>{{ $g.year }}</small></h3>
+  <p>{{ partial "gt.html" $g.summary }}</p>
+  <p class="lbl">{{ T "cta_install" }}{{ with $g.live.version }} · {{ T "col_version" }} <bdi>{{ . }}</bdi>{{ else }} · {{ T "plate_soon" }}{{ end }}</p>{{ partial "osbuttons.html" $g }}
 </article>
-{{ end }}</section>
-<section aria-labelledby="how"><h2 id="how">{{ T "how_title" }}</h2>
-<ol class="how">{{ range slice "1" "2" "3" }}<li><h3>{{ T (printf "how_%s_t" .) }}</h3><p>{{ T (printf "how_%s" .) }}</p></li>{{ end }}</ol></section>
-<section class="new"><h2>{{ T "new_title" }}</h2><p>{{ T "new_text" }}</p><p>{{ with site.GetPage "/get-started" }}<a class="btn main" href="{{ .RelPermalink }}">{{ T "nav_start" }}</a>{{ end }}</p></section>
-<section aria-labelledby="rel"><h2 id="rel">{{ T "releases_title" }}</h2>{{ partial "releases.html" (dict "n" 3) }}</section>
+{{ end }}</div></section>
+
+{{ partial "faq.html" . }}
+<section class="wrap last"><div><h2 id="new">{{ T "new_title" }}</h2><p>{{ T "new_text" }}</p><p>{{ with site.GetPage "/get-started" }}<a class="btn main" href="{{ .RelPermalink }}">{{ T "cta_start" }}</a>{{ end }}</p></div>
+<div><h2 id="rel">{{ T "releases_title" }}</h2>{{ partial "releases.html" (dict "n" 4) }}</div></section>
 {{ end }}

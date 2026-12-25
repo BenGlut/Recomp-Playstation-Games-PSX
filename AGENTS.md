@@ -13,6 +13,9 @@ repositories are in English only; this site is their front door, in several lang
 | Buttons, install steps, labels | `i18n/en.toml`, then every other `i18n/<lang>.toml` |
 | Pages | `content/en/`, then every other `content/<lang>/` |
 | Pictures and clips | `static/img/<id>/`, `static/video/`, and a line in `static/img/pictures.toml` |
+| Titles and descriptions for search engines | `home_meta`, `home_desc`, `g_title`, `g_desc` in `i18n/`, the first lines of each page in `content/` |
+| Questions on the home page | `faq_1` to `faq_6` in `i18n/`; the page, the structured data and `llms.txt` all read them |
+| The look | `assets/css/site.css`, `assets/js/site.js`; the colour of each game is in `games.toml` |
 | The list of games | `games.toml` (its first lines say what a new game needs) |
 | A new language | a block in `hugo.toml`, then `i18n/`, `text/` and `content/` |
 
@@ -32,11 +35,25 @@ Pages for each game and each system are made by `tools/fetch.py`; do not write t
 7. CSS uses logical properties (`margin-inline-start`, not `margin-left`), so that right-to-left languages work.
 8. Commits by BenGlut with the GitHub noreply address, no co-author line.
 
+## The design
+
+- **Dark is the default, for everyone.** Light appears only when the visitor chooses it with the button.
+- The idea of the site is "the resolution goes up": titles and pictures start in large dots and become sharp. Nothing else moves without a reason.
+- Every moving thing obeys the pause button in the header, and starts paused for a visitor who asked for reduced motion or data saving.
+- Clips have no sound and no publisher's logo. For each game: `static/video/<id>.mp4` (1280x720, 25 per second), `<id>-s.mp4` (640x360, phones),
+  `static/img/<id>/poster.jpg` and `poster-s.jpg`. `video/hd.mp4` holds the same fight twice: original textures above, HD below.
+  `compare = true` in `pictures.toml` shows that comparison on a game's page.
+- Share pictures: `static/img/<id>/card-<lang>.jpg`, 1200x630, one per language (`site` for the other pages).
+- `tools/budgets.toml` holds the largest size of each kind of file. Make the file smaller before you raise a number.
+
 ## Before a push
 
 ```bash
 python3 tools/fetch.py && python3 tools/check_i18n.py && hugo --minify --panicOnWarning && python3 tools/check_site.py
 ```
+
+Without Hugo on your computer: push a branch and run `gh workflow run deploy.yml --ref <branch>`. It builds and checks, publishes nothing,
+and keeps the pages in the `github-pages` artifact.
 
 The same checks run on GitHub; the site is published only when they pass. Then open the changed page, in English and in one other language.
 

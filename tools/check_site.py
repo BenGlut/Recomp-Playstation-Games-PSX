@@ -28,6 +28,7 @@ class Page(html.parser.HTMLParser):
         for part in (a.get('srcset') or '').split(','):
             if part.strip(): s.links.append(('img', part.split()[0]))
         if tag == 'img' and not (a.get('alt') or '').strip(): s.alts.append(a.get('src'))
+        if tag == 'meta' and a.get('property', '').startswith('og:'): s.meta[a['property']] = a.get('content', '')
         if tag == 'meta' and a.get('name') == 'description': s.meta['description'] = a.get('content', '')
         if re.fullmatch('h[1-6]', tag): s.h.append(int(tag[1]))
         if tag not in ('meta', 'link', 'img', 'br', 'input', 'source', 'hr'): s._in.append((tag, a.get('type')))
@@ -52,6 +53,11 @@ for p, g in pages.items():
     if any(b > a + 1 for a, b in zip(g.h, g.h[1:])): err('a heading level is skipped: %s' % g.h)
     if not g.lang: err('no lang')
     if not g.meta.get('description'): err('no description')
+    elif len(g.meta['description']) > 175: err('description of %d characters, search engines cut it' % len(g.meta['description']))
+    for k in ('og:title', 'og:description', 'og:url', 'og:image', 'og:image:alt'):
+        if not g.meta.get(k): err('no ' + k)
+    card = PUB / g.meta.get('og:image', '').removeprefix(SITE).strip('/')
+    if not card.is_file(): err('share picture missing: %s' % g.meta.get('og:image'))
     if not u.endswith('404.html'): titles[g.lang, g.title].append(u); descs[g.lang, g.meta.get('description')].append(u)
     for a in g.alts: err('picture without alt text: %s' % a)
     for l in g.ld:

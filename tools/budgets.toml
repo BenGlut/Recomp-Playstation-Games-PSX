@@ -1,6 +1,7 @@
 # limits of the built site, in kB
 html_kb = 60
 picture_kb = 145
-clip_kb = 1200
-script_kb = 10
-style_kb = 20
+# 6 to 8 seconds at 1280x720, loaded only for the clip being shown; phones get the "-s" clip, always under 700 kB
+clip_kb = 1900
+script_kb = 16
+style_kb = 32

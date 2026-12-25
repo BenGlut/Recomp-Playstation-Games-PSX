@@ -16,6 +16,10 @@
 {{ range site.RegularPages }}{{ if .Params.os }}{{ $m := partial "meta.html" . }}
 - [{{ $m.title }}]({{ (.OutputFormats.Get "markdown").Permalink }}){{ end }}{{ end }}
 
+## {{ T "faq_title" }}
+{{ $d := slice }}{{ range partial "gamelist.html" . }}{{ $d = $d | append (printf "%s (%s)" .original .serial) }}{{ end }}{{ range seq 6 }}
+- {{ T (printf "faq_%d_q" .) }} {{ T (printf "faq_%d" .) (dict "discs" (delimit $d ", ")) }}{{ end }}
+
 ## Optional
 
 - [games.json]({{ "data/games.json" | absURL }}): the same facts as data

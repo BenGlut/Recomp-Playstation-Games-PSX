@@ -3,14 +3,239 @@
     get: function (k) { try { return localStorage.getItem(k); } catch (e) { return null; } },
     set: function (k, v) { try { localStorage.setItem(k, v); } catch (e) { /* private window */ } }
   };
-  // light or dark
+  var $ = function (s, r) { return Array.prototype.slice.call((r || d).querySelectorAll(s)); };
+  // dark unless the visitor chose light
   var b = d.querySelector('.theme');
   b.hidden = false;
   b.addEventListener('click', function () {
-    var dark = root.dataset.theme ? root.dataset.theme === 'dark' : matchMedia('(prefers-color-scheme: dark)').matches;
-    root.dataset.theme = dark ? 'light' : 'dark';
-    store.set('theme', root.dataset.theme);
+    if (root.dataset.theme === 'light') delete root.dataset.theme; else root.dataset.theme = 'light';
+    store.set('theme', root.dataset.theme || 'dark');
   });
+
+  // everything that moves: one switch in the header; still at first for who asked their system for less motion or less data
+  var calm = matchMedia('(prefers-reduced-motion: reduce)').matches || (navigator.connection || {}).saveData;
+  var saved = store.get('motion'), moving = saved ? saved === 'on' : !calm, onMove = [], m = d.querySelector('.motion'), says = m.getAttribute('aria-label');
+  function setMotion() {
+    root.classList.toggle('still', !moving);
+    m.setAttribute('aria-label', moving ? says : m.dataset.play);
+    onMove.forEach(function (f) { f(); });
+  }
+  m.hidden = false;
+  m.addEventListener('click', function () { moving = !moving; store.set('motion', moving ? 'on' : 'off'); setMotion(); });
+
+  // tell f when an element comes on the screen and when it leaves
+  function seen(el, f, margin) {
+    new IntersectionObserver(function (l) { f(l[l.length - 1].isIntersecting); }, { rootMargin: margin || '0px' }).observe(el);
+  }
+  // a clip plays only while it is on the screen
+  function clip(v, load) {
+    var on = false;
+    function go() { if (on && moving) { load(); var p = v.play(); if (p) p.catch(function () {}); } else v.pause(); }
+    seen(v, function (x) { on = x; go(); });
+    onMove.push(go);
+    return go;
+  }
+  $('video.clip').forEach(function (v) { clip(v, function () { if (!v.src) v.src = v.dataset.src; }); });
+
+  // run f once for every new picture of a clip
+  function frames(v, f) {
+    if (v.requestVideoFrameCallback) (function next() { v.requestVideoFrameCallback(function () { f(); next(); }); })();
+    else (function next() { if (!v.paused) f(); requestAnimationFrame(next); })();
+  }
+  // the line between two pictures: it moves by itself until somebody takes it
+  function line(box, from, to) {
+    var r = box.querySelector('input'), mine = false, on = false, t0 = 0, run = false;
+    function put(x) { box.style.setProperty('--x', x + '%'); }
+    function tick(t) {
+      if (mine || !on || !moving) { run = false; return; }
+      var x = (from + to) / 2 + (to - from) / 2 * Math.sin((t - t0) / 1700);
+      r.value = x; put(x);
+      requestAnimationFrame(tick);
+    }
+    function go() { if (!run && !mine && on && moving) { run = true; t0 = t0 || performance.now(); requestAnimationFrame(tick); } }
+    r.hidden = false;
+    box.classList.add('on');
+    put(r.value);
+    r.addEventListener('input', function () { mine = true; put(r.value); });
+    r.addEventListener('pointerdown', function () { mine = true; });
+    r.addEventListener('keydown', function (e) {
+      var s = { ArrowLeft: -4, ArrowDown: -4, ArrowRight: 4, ArrowUp: 4 }[e.key];
+      if (s) { e.preventDefault(); mine = true; r.value = +r.value + s; put(r.value); }
+    });
+    seen(box, function (x) { on = x; go(); });
+    onMove.push(go);
+  }
+
+  // the big picture: the clip, and the same picture reduced to the resolution of the console
+  $('[data-stage]').forEach(function (box) {
+    var v = box.querySelector('video'), c = box.querySelector('canvas').getContext('2d'), solo = box.parentNode.dataset.src;
+    var reel = $('.reel button'), cur = 0, small = innerWidth < 768 ? '-s.mp4' : '.mp4';
+    var src = solo || reel[0].dataset.src, picked = false;
+    c.imageSmoothingEnabled = false;
+    function draw(x) { try { c.drawImage(x || v, 0, 0, 320, 180); } catch (e) { /* not ready */ } }
+    function still(url) { var i = new Image(); i.onload = function () { if (v.paused || v.readyState < 2) draw(i); }; i.src = url; }
+    function load() { if (v.dataset.now !== src) { v.dataset.now = src; v.src = src + small; } }
+    var go = clip(v, load);
+    still(v.poster);
+    frames(v, function () { draw(); });
+    line(box, innerWidth < 768 ? 22 : 48, 78);
+    if (solo) { v.loop = true; return; }
+    function show(n) {
+      reel[cur].removeAttribute('aria-current'); reel[cur].style.setProperty('--p', 0);
+      cur = n; var x = reel[n];
+      x.setAttribute('aria-current', 'true');
+      src = x.dataset.src; v.poster = x.dataset.poster; v.setAttribute('aria-label', x.firstChild.textContent.trim());
+      box.closest('.hero').className = 'hero g-' + x.dataset.id;
+      if (!moving) { v.removeAttribute('src'); delete v.dataset.now; v.load(); }
+      still(v.poster); go();
+    }
+    reel.forEach(function (x, n) { x.addEventListener('click', function () { picked = true; show(n); }); });
+    v.addEventListener('ended', function () { if (picked) { v.currentTime = 0; go(); } else show((cur + 1) % reel.length); });
+    (function bar() { if (v.duration && !v.paused) reel[cur].style.setProperty('--p', v.currentTime / v.duration); requestAnimationFrame(bar); })();
+  });
+
+  // original and HD textures: both halves come from one picture of one clip, so they are always at the same instant
+  $('[data-compare]').forEach(function (box) {
+    var c = $('canvas', box).map(function (x) { return x.getContext('2d'); }), v = d.createElement('video');
+    v.muted = v.loop = v.playsInline = true; v.preload = 'none';
+    function draw() { c[0].drawImage(v, 0, 450, 800, 450, 0, 0, 800, 450); c[1].drawImage(v, 0, 0, 800, 450, 0, 0, 800, 450); }
+    function load() { if (!v.src) v.src = box.dataset.compare; }
+    var on = false;
+    function go() { if (on) load(); if (on && moving) { var p = v.play(); if (p) p.catch(function () {}); } else v.pause(); }
+    v.addEventListener('seeked', draw);
+    v.addEventListener('loadeddata', function () { draw(); if (!moving) v.currentTime = 2; });
+    v.setAttribute('aria-hidden', 'true');
+    frames(v, draw);
+    seen(box, function (x) { on = x; if (x && !moving) v.preload = 'auto'; go(); }, '200px');
+    onMove.push(go);
+    line(box, 22, 78);
+  });
+
+  // 4:3 opens to 16:9
+  $('.wide').forEach(function (w) {
+    var v = w.querySelector('video'), a = w.querySelector('.a'), z = w.querySelector('.b');
+    (function tick(t) {
+      if (moving && !v.paused) {
+        var s = Math.min(1, Math.max(0, .5 - 1.6 * Math.cos((t || 0) / 1500))), k = 12.5 * (1 - s * s * (3 - 2 * s));
+        v.style.clipPath = 'inset(0 ' + k + '%)';
+        a.style.opacity = k > 11 ? 1 : 0; z.style.opacity = k < 1.5 ? 1 : 0;
+      } else if (!moving) { v.style.clipPath = ''; a.style.opacity = 0; z.style.opacity = 1; }
+      requestAnimationFrame(tick);
+    })(0);
+  });
+
+  // the two loading times, in real seconds
+  $('[data-race]').forEach(function (r) {
+    var lanes = $('.lane', r), again = r.querySelector('button'), t0 = 0, done = false;
+    function tick(t) {
+      var left = 0;
+      lanes.forEach(function (l) {
+        var s = +l.dataset.s, p = Math.min((t - t0) / 1000, s);
+        l.querySelector('i').style.transform = 'scaleX(' + p / s + ')';
+        l.querySelector('output').textContent = p.toFixed(1) + ' s';
+        if (p < s) left++;
+      });
+      if (left) requestAnimationFrame(tick); else again.disabled = false;
+    }
+    function start() { again.disabled = true; t0 = performance.now(); requestAnimationFrame(tick); }
+    again.hidden = false;
+    again.addEventListener('click', start);
+    seen(r, function (x) { if (x && moving && !done) { done = true; start(); } }, '-20% 0px');
+  });
+
+  // the little program really runs, one line at a time
+  $('.xlat').forEach(function (x) {
+    var rows = $('tbody tr', x), out = {}, pc = 0, on = false, id = 0, s = { mem: 95, a1: 3, v0: 0, at: 0 };
+    $('[data-r]', x).forEach(function (e) { out[e.dataset.r] = e; });
+    function set(k, val) {
+      s[k] = val; out[k].textContent = val;
+      out[k].classList.remove('hit'); void out[k].offsetWidth; out[k].classList.add('hit');
+    }
+    function step() {
+      rows.forEach(function (r) { r.classList.remove('now'); });
+      var r = rows[pc], op = r.dataset.op;
+      r.classList.add('now'); pc++;
+      if (op === 'load') { if (s.mem >= 99) set('mem', 90); set('v0', s.mem); }
+      else if (op === 'add') set('v0', s.v0 + s.a1);
+      else if (op === 'test') set('at', s.v0 < 100 ? 1 : 0);
+      else if (op === 'cap') set('v0', 99);
+      else if (op === 'store') { set('mem', s.v0); pc = 0; }
+      if (pc === 6 && s.at) pc = 7;
+    }
+    function go() { clearInterval(id); if (on && moving) id = setInterval(step, 850); }
+    seen(x, function (y) { on = y; go(); });
+    onMove.push(go);
+  });
+  // the disc turns with the page
+  var disc = d.querySelector('.disc');
+  if (disc) addEventListener('scroll', function () { if (moving) disc.style.setProperty('--turn', (disc.getBoundingClientRect().top * -.35).toFixed(1)); }, { passive: true });
+
+  // titles arrive the way the games do: first in large dots, then sharp
+  function sharpen(h) {
+    if (!moving || !h.offsetWidth) return;
+    var cs = getComputedStyle(h), w = h.offsetWidth, tall = h.offsetHeight, text = h.firstChild, lines = [], r = d.createRange(), box = h.getBoundingClientRect(), i;
+    if (!text || text.nodeType !== 3 || cs.direction === 'rtl') return;
+    for (i = 0; i < text.length; i++) {
+      r.setStart(text, i); r.setEnd(text, i + 1);
+      var q = r.getClientRects()[0]; if (!q || !q.width) continue;
+      var l = lines[lines.length - 1];
+      if (!l || Math.abs(l.y - q.top) > 4) lines.push(l = { y: q.top, h: q.height, x: q.left, t: '' });
+      l.t += text.data[i];
+    }
+    var full = d.createElement('span'), c = d.createElement('canvas'), g = c.getContext('2d'), pad = 8;
+    full.className = 't'; full.textContent = text.data;
+    h.replaceChild(full, text); h.classList.add('px-text'); h.appendChild(c);
+    c.setAttribute('aria-hidden', 'true');
+    c.style.width = w + 'px'; c.style.height = tall + pad * 2 + 'px'; c.style.top = -pad + 'px';
+    var sizes = [9, 6, 4, 3], n = 0;
+    (function next() {
+      if (n === sizes.length) { h.replaceChild(d.createTextNode(full.textContent), full); c.remove(); h.classList.remove('px-text'); return; }
+      var k = sizes[n++];
+      c.width = Math.ceil(w / k); c.height = Math.ceil((tall + pad * 2) / k);
+      g.scale(1 / k, 1 / k);
+      g.font = cs.fontWeight + ' ' + cs.fontSize + ' ' + cs.fontFamily; g.fillStyle = cs.color; g.textBaseline = 'middle';
+      if ('letterSpacing' in g) g.letterSpacing = cs.letterSpacing;
+      lines.forEach(function (l) { g.fillText(l.t, l.x - box.left, l.y - box.top + l.h / 2 + pad); });
+      var px = g.getImageData(0, 0, c.width, c.height), a = px.data;      // hard dots, no soft edge
+      for (var j = 3; j < a.length; j += 4) a[j] = a[j] > 100 ? 255 : 0;
+      g.putImageData(px, 0, 0);
+      setTimeout(next, n === 1 ? 260 : 130);
+    })();
+  }
+  $('[data-px]').forEach(function (h) {
+    var done = false;
+    seen(h, function (x) { if (x && !done) { done = true; sharpen(h); } }, '0px 0px -10% 0px');
+  });
+  // so do the pictures of the games
+  $('.shot, .pics img').forEach(function (e) {
+    var img = e.tagName === 'IMG' ? e : null, host = e, done = false;
+    if (img) { host = d.createElement('div'); img.replaceWith(host); host.appendChild(img); }
+    host.classList.add('px-in');
+    seen(host, function (x) {
+      if (!x || done || !moving) return;
+      done = true;
+      var i = new Image(), c = d.createElement('canvas'), g = c.getContext('2d'), n = 0;
+      i.onload = function () {
+        c.className = 'grain'; host.appendChild(c);
+        (function next() {
+          if (n === 4) return c.remove();
+          c.width = 14 << n; c.height = Math.round(c.width * i.height / i.width); n++;
+          g.drawImage(i, 0, 0, c.width, c.height);
+          setTimeout(next, 130);
+        })();
+      };
+      i.src = img ? img.currentSrc || img.src : host.querySelector('video').poster;
+    }, '0px 0px -12% 0px');
+  });
+  // the list beside a long page follows the reading
+  var toc = $('.toc a');
+  if (toc.length) $('.body > h2[id]').forEach(function (h) {
+    new IntersectionObserver(function (l) {
+      if (l[0].isIntersecting) toc.forEach(function (a) { a.classList.toggle('here', a.hash === '#' + h.id); });
+    }, { rootMargin: '-10% 0px -70% 0px' }).observe(h);
+  });
+  setMotion();
+
   // offer the visitor's language, once; never redirect
   var offer = d.querySelector('.offer'), here = offer.dataset.lang;
   if (!store.get('lang')) {

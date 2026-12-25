@@ -11,7 +11,8 @@
     <details class="langs"><summary><span class="vh">{{ T "lang_menu" }}: </span>{{ site.Language.Label }}</summary>
       <ul>{{ range .AllTranslations }}<li><a lang="{{ .Language.Locale }}" hreflang="{{ .Language.Name }}" href="{{ .RelPermalink }}"{{ if eq .Language.Name site.Language.Name }} aria-current="true"{{ end }}>{{ .Language.Label }}</a></li>{{ end }}</ul>
     </details>
-    <button class="theme" type="button" hidden aria-label="{{ T "theme" }}"><svg viewBox="0 0 24 24" width="20" height="20" aria-hidden="true"><circle cx="12" cy="12" r="8.5" fill="none" stroke="currentColor" stroke-width="1.8"/><path d="M12 3.5a8.5 8.5 0 0 1 0 17z" fill="currentColor"/></svg></button>
+    <button class="icon motion" type="button" hidden aria-label="{{ T "motion_stop" }}" data-play="{{ T "motion_play" }}"><svg viewBox="0 0 24 24" width="20" height="20" aria-hidden="true"><path class="stop" fill="currentColor" d="M6 5h4v14H6zM14 5h4v14h-4z"/><path class="play" fill="currentColor" d="M7 4h3v2h3v2h3v2h3v4h-3v2h-3v2h-3v2H7z"/></svg></button>
+    <button class="icon theme" type="button" hidden aria-label="{{ T "theme" }}"><svg viewBox="0 0 24 24" width="20" height="20" aria-hidden="true"><circle cx="12" cy="12" r="8.5" fill="none" stroke="currentColor" stroke-width="1.8"/><path d="M12 3.5a8.5 8.5 0 0 1 0 17z" fill="currentColor"/></svg></button>
   </div>
 </header>
 <div class="offer" hidden data-lang="{{ site.Language.Name }}">{{ range .AllTranslations }}{{ $l := .Language }}<p hidden lang="{{ $l.Locale }}" data-for="{{ $l.Name }}">{{ index hugo.Data.offers $l.Name "text" }} <a href="{{ .RelPermalink }}">{{ index hugo.Data.offers $l.Name "go" }}</a> <button type="button">{{ index hugo.Data.offers $l.Name "stay" }}</button></p>{{ end }}</div>

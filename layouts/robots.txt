@@ -1,4 +1,5 @@
 User-agent: *
 Allow: /
 
+# For answer engines: every page also exists as Markdown (same address, index.md); the list is in llms.txt
 Sitemap: {{ "sitemap.xml" | absURL }}

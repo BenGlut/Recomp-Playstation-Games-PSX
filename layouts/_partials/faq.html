@@ -1,0 +1,5 @@
+{{- /* the visible questions; jsonld.html gives search engines the same words */ -}}
+{{- $d := slice }}{{ range partial "gamelist.html" . }}{{ $d = $d | append (printf "%s (%s)" .original .serial) }}{{ end -}}
+<section class="wrap faq" aria-labelledby="faq"><h2 id="faq">{{ T "faq_title" }}</h2><div>
+{{ range seq 6 }}<details{{ if le . 2 }} open{{ end }}><summary>{{ T (printf "faq_%d_q" .) }}</summary><p>{{ T (printf "faq_%d" .) (dict "discs" (delimit $d ", ")) }}</p></details>
+{{ end }}</div></section>

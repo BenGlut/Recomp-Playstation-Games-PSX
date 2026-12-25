@@ -1,6 +1,10 @@
 {{- $p := .page -}}{{- $m := .meta -}}{{- $items := slice -}}
+{{- $who := dict "@type" "Person" "name" "BenGlut" "url" "https://github.com/BenGlut" -}}
 {{- if $p.IsHome -}}
-{{- $items = $items | append (dict "@type" "WebSite" "name" (T "site_name") "url" $p.Permalink "inLanguage" site.Language.Locale "description" $m.desc) -}}
+{{- $items = $items | append (dict "@type" "WebSite" "name" (T "site_name") "url" $p.Permalink "inLanguage" site.Language.Locale "description" $m.desc "publisher" $who) -}}
+{{- $list := slice -}}{{- $discs := slice -}}{{- range $i, $g := partial "gamelist.html" . -}}{{- $discs = $discs | append (printf "%s (%s)" $g.original $g.serial) -}}{{- with site.GetPage (printf "/games/%s" $g.id) -}}{{- $list = $list | append (dict "@type" "ListItem" "position" (add 1 $i) "name" $g.original "url" .Permalink) -}}{{- end -}}{{- end -}}
+{{- $qa := slice -}}{{- range seq 6 -}}{{- $qa = $qa | append (dict "@type" "Question" "name" (T (printf "faq_%d_q" .)) "acceptedAnswer" (dict "@type" "Answer" "text" (T (printf "faq_%d" .) (dict "discs" (delimit $discs ", "))))) -}}{{- end -}}
+{{- $items = $items | append (dict "@type" "ItemList" "name" (T "games_title") "itemListElement" $list) (dict "@type" "FAQPage" "inLanguage" site.Language.Locale "mainEntity" $qa) -}}
 {{- else -}}
   {{- $list := slice (dict "@type" "ListItem" "position" 1 "name" (T "site_name") "item" site.Home.Permalink) -}}
   {{- if $p.Params.os -}}{{- with site.GetPage (printf "/games/%s" $p.Params.game) -}}{{- $list = $list | append (dict "@type" "ListItem" "position" 2 "name" (index hugo.Data.games $p.Params.game).name "item" .Permalink) -}}{{- end -}}{{- end -}}
@@ -9,8 +13,14 @@
 {{- end -}}
 {{- if and $p.Params.game (not $p.Params.os) -}}
   {{- $g := index hugo.Data.games $p.Params.game -}}
-  {{- $app := dict "@type" (slice "VideoGame" "SoftwareApplication") "name" $g.name "url" $p.Permalink "description" $m.desc "applicationCategory" "GameApplication" "operatingSystem" "macOS, Windows, Linux" "gamePlatform" "PC" "isAccessibleForFree" true "offers" (dict "@type" "Offer" "price" "0" "priceCurrency" "EUR") "softwareRequirements" (printf "Your own %s disc (%s)" $g.original $g.serial) "isBasedOn" (dict "@type" "VideoGame" "name" $g.original "datePublished" (string $g.year) "gamePlatform" "PlayStation") "image" (printf "img/%s/card.jpg" $g.id | absURL) -}}
+  {{- $app := dict "@type" (slice "VideoGame" "SoftwareApplication") "name" $g.name "url" $p.Permalink "description" $m.desc "applicationCategory" "GameApplication" "operatingSystem" "macOS, Windows, Linux" "gamePlatform" "PC" "isAccessibleForFree" true "inLanguage" $g.languages "author" $who "offers" (dict "@type" "Offer" "price" "0" "priceCurrency" "EUR") "softwareRequirements" (printf "Your own %s disc (%s)" $g.original $g.serial) "isBasedOn" (dict "@type" "VideoGame" "name" $g.original "datePublished" (string $g.year) "gamePlatform" "PlayStation") "image" (printf "img/%s/card-%s.jpg" $g.id site.Language.Name | absURL) -}}
   {{- with $g.live.version -}}{{- $app = merge $app (dict "softwareVersion" . "datePublished" $g.live.date "downloadUrl" $g.live.url) -}}{{- end -}}
+  {{- $items = $items | append (dict "@type" "VideoObject" "name" (printf "%s, %s" $g.original (T "stage_right")) "description" (T "card_alt" (dict "name" $g.original)) "thumbnailUrl" (printf "img/%s/poster.jpg" $g.id | absURL) "contentUrl" (printf "video/%s.mp4" $g.id | absURL) "uploadDate" "2026-12-25T00:00:00Z" "duration" "PT7S") -}}
   {{- $items = $items | append $app (dict "@type" "SoftwareSourceCode" "name" $g.name "codeRepository" (printf "https://github.com/%s" $g.repo)) -}}
+{{- end -}}
+{{- with $p.Params.os -}}
+  {{- $g := index hugo.Data.games $p.Params.game -}}{{- $steps := slice -}}
+  {{- range $i, $a := slice "download" "disc" "tools" "build" -}}{{- $steps = $steps | append (dict "@type" "HowToStep" "position" (add 1 $i) "name" (T (printf "i_s%d" (add 1 $i))) "url" (printf "%s#%s" $p.Permalink $a)) -}}{{- end -}}
+  {{- $items = $items | append (dict "@type" "HowTo" "name" $m.title "description" $m.desc "totalTime" "PT15M" "inLanguage" site.Language.Locale "supply" (dict "@type" "HowToSupply" "name" (printf "%s (%s)" $g.original $g.serial)) "step" $steps) -}}
 {{- end -}}
 <script type="application/ld+json">{{ dict "@context" "https://schema.org" "@graph" $items | jsonify | safeJS }}</script>

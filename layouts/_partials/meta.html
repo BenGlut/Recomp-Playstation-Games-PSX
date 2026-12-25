@@ -1,6 +1,8 @@
 {{- /* title and description of any page, also the ones made from the games' facts */ -}}
 {{- $t := .Title -}}{{- $d := .Description -}}
-{{- if .IsHome -}}{{- $t = T "home_title" -}}{{- $d = T "home_desc" -}}{{- end -}}
+{{- if .IsHome -}}{{- $t = T "home_meta" -}}{{- $d = T "home_desc" -}}{{- end -}}
+{{- /* longer titles for search engines; the page itself keeps its short one */ -}}
+{{- with .File -}}{{- if in (slice "get-started" "hd-textures" "mods" "troubleshooting") .ContentBaseName -}}{{- $t = T (printf "t_%s" (replace .ContentBaseName "-" "_")) -}}{{- end -}}{{- end -}}
 {{- if eq .Kind "404" -}}{{- $t = T "nf_title" -}}{{- $d = T "home_desc" -}}{{- end -}}
 {{- with .Params.game -}}
   {{- $g := index hugo.Data.games . -}}
@@ -8,7 +10,7 @@
     {{- $o := dict "original" $g.original "serial" $g.serial "os" (partial "osname.html" .) -}}
     {{- $t = T "i_title" $o -}}{{- $d = T "i_desc" $o -}}
   {{- else -}}
-    {{- $t = $g.name -}}{{- $d = T "g_desc" (dict "original" $g.original "serial" $g.serial "year" (string $g.year)) -}}
+    {{- $t = T "g_title" (dict "original" $g.original) -}}{{- $d = T "g_desc" (dict "original" $g.original "serial" $g.serial "year" (string $g.year)) -}}
   {{- end -}}
 {{- end -}}
 {{- return (dict "title" $t "desc" $d) -}}

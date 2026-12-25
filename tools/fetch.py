@@ -105,10 +105,12 @@ def main():
         (ROOT / 'content' / l / 'games' / '_index.md').write_text('---\ntitle: "%s"\nbuild:\n  render: never\n  list: never\n---\n' % t['nav_games'])
     write(ROOT / 'data/offers.json', offers)
     write(ROOT / 'data/text.json', text)
-    css = ''.join('.g-%s{--acc:%s;--on:#fffdf8}' % (c['id'], c['accent']) for c in conf)
-    dark = ''.join('%%s.g-%s{--acc:%s;--on:#0e0f12}' % (c['id'], c['accent_dark']) for c in conf)
+    # dark is the default of the site; the light accents only count when the visitor chose light
+    css = ''.join('.g-%s{--acc:%s;--on:#0b0a0f}' % (c['id'], c['accent_dark']) for c in conf)
+    css += ''.join(':root[data-theme=light] .g-%s{--acc:%s;--on:#fff}' % (c['id'], c['accent']) for c in conf)
+    css += ''.join(':root[data-theme=light] .hero.g-%s,:root[data-theme=light] .reel .g-%s{--acc:%s;--on:#0b0a0f}' % (c['id'], c['id'], c['accent_dark']) for c in conf)
     (ROOT / 'assets/css').mkdir(parents=True, exist_ok=True)
-    (ROOT / 'assets/css/accents.css').write_text(css + '\n@media (prefers-color-scheme:dark){' + dark.replace('%s', ':root:not([data-theme=light]) ') + '}\n' + dark.replace('%s', ':root[data-theme=dark] ') + '\n')
+    (ROOT / 'assets/css/accents.css').write_text(css + '\n')
 
 
 if __name__ == '__main__':

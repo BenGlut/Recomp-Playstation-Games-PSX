@@ -11,16 +11,30 @@
 {{ with .OutputFormats.Get "markdown" }}<link rel="alternate" type="text/markdown" href="{{ .Permalink }}">
 {{ end -}}
 <link rel="icon" href="{{ "favicon.svg" | relURL }}" type="image/svg+xml">
-<meta name="color-scheme" content="light dark">
+<meta name="color-scheme" content="dark light">
+<meta name="theme-color" content="#0b0a0f">
 <meta property="og:type" content="website">
 <meta property="og:site_name" content="{{ T "site_name" }}">
 <meta property="og:title" content="{{ cond .IsHome (T "site_name") $m.title }}">
 <meta property="og:description" content="{{ $m.desc }}">
 <meta property="og:url" content="{{ .Permalink }}">
-<meta property="og:locale" content="{{ site.Language.Locale }}">
-<meta property="og:image" content="{{ printf "img/%s/card.jpg" (or .Params.game "site") | absURL }}">
+{{ $loc := dict "en" "en_US" "fr" "fr_FR" "de" "de_DE" "es" "es_ES" "it" "it_IT" -}}
+<meta property="og:locale" content="{{ index $loc site.Language.Name }}">
+{{ $card := printf "img/%s/card-%s.jpg" (or .Params.game "site") site.Language.Name | absURL }}{{ $what := T "site_name" }}{{ with .Params.game }}{{ $what = (index hugo.Data.games .).original }}{{ end -}}
+<meta property="og:image" content="{{ $card }}">
+<meta property="og:image:type" content="image/jpeg">
+<meta property="og:image:width" content="1200">
+<meta property="og:image:height" content="630">
+<meta property="og:image:alt" content="{{ T "card_alt" (dict "name" $what) }}">
+{{ range .Translations }}<meta property="og:locale:alternate" content="{{ index $loc .Language.Name }}">
+{{ end -}}
 <meta name="twitter:card" content="summary_large_image">
-<script>try{var t=localStorage.getItem("theme");if(t)document.documentElement.dataset.theme=t}catch(e){}</script>
+<meta name="twitter:title" content="{{ cond .IsHome (T "site_name") $m.title }}">
+<meta name="twitter:description" content="{{ $m.desc }}">
+<meta name="twitter:image" content="{{ $card }}">
+<meta name="robots" content="index,follow,max-image-preview:large,max-snippet:-1,max-video-preview:-1">
+<meta name="author" content="BenGlut">
+<script>try{var t=localStorage.getItem("theme");if(t==="light")document.documentElement.dataset.theme=t}catch(e){}</script>
 {{ $css := slice (resources.Get "css/site.css") (resources.Get "css/accents.css") | resources.Concat "css/all.css" | minify | fingerprint }}<link rel="stylesheet" href="{{ $css.RelPermalink }}" integrity="{{ $css.Data.Integrity }}">
 {{ $js := resources.Get "js/site.js" | minify | fingerprint }}<script defer src="{{ $js.RelPermalink }}" integrity="{{ $js.Data.Integrity }}"></script>
 {{ partial "jsonld.html" (dict "page" . "meta" $m) }}
