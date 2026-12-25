@@ -1,0 +1,1 @@
+{{- /* one icon of assets/icons.svg, by its name; the text beside it, or .vh, says the same */ -}}{{- $s := resources.Get "icons.svg" | fingerprint -}}<svg class="i" width="24" height="24" aria-hidden="true"><use href="{{ $s.RelPermalink }}#{{ . }}"/></svg>

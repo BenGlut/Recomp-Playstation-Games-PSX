@@ -8,6 +8,7 @@
     </ul>
   </nav>
   <div class="tools">
+    {{ $r := "https://github.com/BenGlut?tab=repositories" }}{{ with .Params.game }}{{ $r = printf "https://github.com/%s" (index hugo.Data.games .).repo }}{{ end }}{{ partial "logolink.html" (dict "class" "icon logo" "id" "github" "url" $r "label" "GitHub") }}{{ partial "logolink.html" (dict "class" "icon logo" "id" "discord" "url" site.Params.discord "label" "Discord R.A.I.D.") }}
     <details class="langs"><summary><span class="vh">{{ T "lang_menu" }}: </span>{{ site.Language.Label }}</summary>
       <ul>{{ range .AllTranslations }}<li><a lang="{{ .Language.Locale }}" hreflang="{{ .Language.Name }}" href="{{ .RelPermalink }}"{{ if eq .Language.Name site.Language.Name }} aria-current="true"{{ end }}>{{ .Language.Label }}</a></li>{{ end }}</ul>
     </details>

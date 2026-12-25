@@ -1,11 +1,11 @@
 {{- $g := . -}}
 <dl class="plate">
-  <div><dt>{{ T "plate_serial" }}</dt><dd><bdi>{{ $g.serial }}</bdi></dd></div>
-  <div><dt>{{ T "plate_region" }}</dt><dd>{{ partial "gt.html" $g.region }}</dd></div>
-  <div><dt>{{ T "plate_tracks" }}</dt><dd>{{ partial "image.html" $g }}</dd></div>
-  <div><dt>{{ T "plate_version" }}</dt><dd>{{ with $g.live.version }}<bdi>{{ . }}</bdi>{{ else }}{{ T "plate_soon" }}{{ end }}</dd></div>
-  {{ with $g.live.date }}<div><dt>{{ T "plate_date" }}</dt><dd><time datetime="{{ . }}">{{ time.Format ":date_medium" (time.AsTime .) }}</time></dd></div>{{ end }}
-  {{ with $g.live.size }}<div><dt>{{ T "plate_size" }}</dt><dd><bdi>{{ T "unit_mb" (dict "n" .) }}</bdi></dd></div>{{ end }}
-  {{ with $g.live.downloads }}<div><dt>{{ T "plate_downloads" }}</dt><dd>{{ lang.FormatNumber 0 . }}</dd></div>{{ end }}
-  <div><dt>{{ T "plate_systems" }}</dt><dd><ul>{{ range slice "macos" "windows" "linux" }}{{ $s := index $g.systems . }}<li class="s-{{ $s }}">{{ partial "osname.html" . }} · {{ T (printf "sys_%s" $s) }}</li>{{ end }}</ul></dd></div>
+  <div title="{{ T "plate_serial" }}"><dt>{{ partial "icon.html" "disc" }}<span class="vh">{{ T "plate_serial" }}</span></dt><dd><bdi>{{ $g.serial }}</bdi></dd></div>
+  <div title="{{ T "plate_region" }}"><dt>{{ partial "icon.html" "region" }}<span class="vh">{{ T "plate_region" }}</span></dt><dd>{{ partial "gt.html" $g.region }}</dd></div>
+  <div title="{{ T "plate_tracks" }}"><dt>{{ partial "icon.html" "image" }}<span class="vh">{{ T "plate_tracks" }}</span></dt><dd>{{ partial "image.html" $g }}</dd></div>
+  <div title="{{ T "plate_version" }}"><dt>{{ partial "icon.html" "version" }}<span class="vh">{{ T "plate_version" }}</span></dt><dd>{{ with $g.live.version }}<bdi>{{ . }}</bdi>{{ else }}{{ T "plate_soon" }}{{ end }}</dd></div>
+  {{ with $g.live.date }}<div title="{{ T "plate_date" }}"><dt>{{ partial "icon.html" "date" }}<span class="vh">{{ T "plate_date" }}</span></dt><dd><time datetime="{{ . }}">{{ time.Format ":date_medium" (time.AsTime .) }}</time></dd></div>{{ end }}
+  {{ with $g.live.size }}<div title="{{ T "plate_size" }}"><dt>{{ partial "icon.html" "size" }}<span class="vh">{{ T "plate_size" }}</span></dt><dd><bdi>{{ T "unit_mb" (dict "n" .) }}</bdi></dd></div>{{ end }}
+  {{ with $g.live.downloads }}<div title="{{ T "plate_downloads" }}"><dt>{{ partial "icon.html" "download" }}<span class="vh">{{ T "plate_downloads" }}</span></dt><dd>{{ lang.FormatNumber 0 . }}</dd></div>{{ end }}
+  <div title="{{ T "plate_systems" }}"><dt>{{ partial "icon.html" "systems" }}<span class="vh">{{ T "plate_systems" }}</span></dt><dd><ul>{{ range slice "macos" "windows" "linux" }}{{ $s := index $g.systems . }}{{ $t := printf "%s: %s" (partial "osname.html" .) (T (printf "sys_%s" $s)) }}<li class="s-{{ $s }}" title="{{ $t }}">{{ partial "icon.html" . }}{{ partial "icon.html" $s }}<span class="vh">{{ $t }}</span></li>{{ end }}</ul></dd></div>
 </dl>

@@ -2,6 +2,7 @@
 
 ## 2026-12-25
 
+- Logos and icons take the place of many words: GitHub, Discord, Windows, macOS and Linux as buttons, and one icon for each fact and each addition of a game. The words stay for screen readers and show on hover.
 - The HD method in two passes is now called DualPass HD (before: TwinPass HD). The method is the same, and packs already made keep working.
 - Speed is now said in two numbers: the speed of the game, and the new pictures it draws each second. Micro Maniacs: Smooth motion
   removed, the option does nothing in 0.3.0.

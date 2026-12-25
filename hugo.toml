@@ -7,6 +7,9 @@ enableMissingTranslationPlaceholders = true
 printI18nWarnings = true
 timeZone = "UTC"
 
+[params]
+discord = "https://discord.gg/Ad9BwSzctP"
+
 [languages.en]
 locale = "en"
 label = "English"
