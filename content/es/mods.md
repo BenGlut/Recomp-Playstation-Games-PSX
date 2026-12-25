@@ -1,7 +1,7 @@
 ---
-source_sha: "1d53cd2864d0"
+source_sha: "e951d2d6bb74"
 title: "Mods y modos"
-description: "Pantalla panorámica, más jugadores, movimiento más fluido, copas nuevas: lo que cada juego puede hacer además de lo original."
+description: "Mods para los juegos de PS1 recompilados: pantalla panorámica, hasta 8 jugadores, movimiento más fluido, cargas rápidas y copas nuevas. Cada mod se activa en el lanzador."
 weight: 3
 ---
 Cada mod es un interruptor en la página **Mods** del lanzador. Al principio todos están desactivados: así el juego funciona como en la consola. Activa los que quieras y abre el juego. Si cambias de opinión, vuelve y desactívalos. Tu disco nunca se modifica.

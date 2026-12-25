@@ -1,7 +1,7 @@
 ---
-source_sha: "dbcb83934a08"
+source_sha: "5a840d02c2b1"
 title: "开始使用"
-description: "选好游戏和你的电脑系统。每份教程只有四步，并告诉你每一步之后应该看到什么。"
+description: "如何在 Mac、Windows 电脑或 Linux 上玩你自己的 PlayStation（PS1）光盘：选好游戏和电脑系统，然后跟着四个步骤做。不需要模拟器，也不需要 BIOS 文件。"
 weight: 1
 ---
 {{< chooser >}}

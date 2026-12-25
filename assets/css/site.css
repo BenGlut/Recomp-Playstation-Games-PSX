@@ -83,6 +83,7 @@ button{font:inherit;color:inherit;background:none;border:1px solid var(--line);c
 .screen input:focus-visible{outline-offset:-6px;outline-color:#fff}
 .cap{position:absolute;inset-block-start:1rem;background:#0b0a0f;color:#fff;padding:.25rem .7rem;font-size:.9rem;font-weight:600;pointer-events:none;z-index:3}
 .cap.a{inset-inline-start:1rem}.cap.b{inset-inline-end:1rem}
+@media (max-width:35.99rem){.cmp .cap.b{inset-block:auto 1rem}.cap{font-size:.85rem}}
 /* home: hero */
 .hero{position:relative;background:#0b0a0f;color:#f1eff5;--fg:#f1eff5;--bg:#0b0a0f;--mut:#c4bfd0;--line:#3a3646;border-block-end:1px solid var(--line)}
 .hero .screen{block-size:min(46rem,calc(100svh - 9rem));min-block-size:34rem}
@@ -222,9 +223,12 @@ th,td{text-align:start;vertical-align:top;padding:.7rem 1rem .7rem 0;border-bloc
 thead th{font-size:.9rem;color:var(--mut);font-weight:600}
 th small{font-weight:400;color:var(--mut);display:block}
 .mods th{min-inline-size:9rem}
-.chooser{display:grid;gap:1px;background:var(--line);border:1px solid var(--line);margin-block:2rem 3rem}
-.chooser section{background:var(--card);padding:1.4rem;border-inline-start:5px solid var(--acc)}
+.chooser{display:grid;gap:1.2rem;grid-template-columns:repeat(auto-fit,minmax(min(100%,19rem),1fr));margin-block:2rem 3rem}
+.chooser section{background:var(--card);border:1px solid var(--line);border-block-start:5px solid var(--acc);display:flex;flex-direction:column}
+.chooser img{inline-size:100%;aspect-ratio:16/9;object-fit:cover}
+.chooser div{padding:1.1rem 1.2rem 1.3rem}
 .chooser h2{font-size:1.4rem;margin-block-end:.4rem}
+.prose .cols{padding-block:1rem 0;gap:0}
 footer{border-block-start:1px solid var(--line);padding:2.2rem var(--in) 3rem;color:var(--mut);font-size:.95rem}
 .foot{gap:0 1.6rem;margin-block-end:1rem}
 .foot a{display:inline-flex;align-items:center;gap:.5rem;min-block-size:44px;color:var(--fg)}
@@ -246,6 +250,9 @@ footer{border-block-start:1px solid var(--line);padding:2.2rem var(--in) 3rem;co
  .toc ul{list-style:none;padding:0;margin:0;border-inline-start:3px solid var(--line)}
  .toc a{display:flex;align-items:center;gap:.65rem;padding:.45rem 1rem;margin-inline-start:-3px;border-inline-start:3px solid transparent;text-decoration:none;color:var(--mut)}
  .toc a:hover,.toc a.here{color:var(--fg);border-color:var(--acc)}
+ .prose.long{padding-inline-end:var(--in)}
+ .prose .cols{gap:4rem}
+ .toc a{line-height:1.3}
 }
 @media (max-width:67.99rem){
  .top{flex-wrap:wrap}

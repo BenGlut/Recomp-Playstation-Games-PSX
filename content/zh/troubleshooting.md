@@ -1,7 +1,7 @@
 ---
-source_sha: "8a77ef77c377"
+source_sha: "8d25d145abed"
 title: "帮助"
-description: "常见问题和解决办法，按你可能遇到的先后顺序排列。"
+description: "这些 PS1 移植版常见问题的解决办法：macOS 提示应用已损坏、光盘被拒绝、构建中断、没有音乐、高清纹理或存档不见了。"
 weight: 4
 ---
 ## 下载和首次启动

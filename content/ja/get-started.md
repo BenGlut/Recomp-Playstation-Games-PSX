@@ -1,7 +1,7 @@
 ---
-source_sha: "dbcb83934a08"
+source_sha: "5a840d02c2b1"
 title: "はじめに"
-description: "ゲームとパソコンを選んでください。どのガイドも4つの手順で、それぞれの手順のあとに何が表示されるかも説明しています。"
+description: "自分のPlayStation（PS1）ディスクをMac、Windowsパソコン、Linuxで遊ぶ方法。ゲームとパソコンを選び、4つの手順に従うだけです。エミュレーターもBIOSファイルも不要です。"
 weight: 1
 ---
 {{< chooser >}}

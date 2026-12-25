@@ -1,7 +1,7 @@
 ---
-source_sha: "1d53cd2864d0"
+source_sha: "e951d2d6bb74"
 title: "Mod e modalità"
-description: "Widescreen, più giocatori, movimento più fluido, nuove coppe: cosa può fare ogni gioco in più dell'originale."
+description: "Mod per i giochi PS1 ricompilati: widescreen, fino a 8 giocatori, movimento più fluido, caricamenti più rapidi e nuove coppe. Ogni mod è un interruttore nel launcher."
 weight: 3
 ---
 Ogni mod è un interruttore nella pagina **Mods** del launcher. All'inizio sono tutte spente: il gioco si comporta come sulla console. Attiva quelle che ti piacciono, avvia il gioco e, se cambi idea, torna lì a disattivarle. Il tuo disco non viene mai modificato.

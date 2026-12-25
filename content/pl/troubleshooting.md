@@ -1,7 +1,7 @@
 ---
-source_sha: "8a77ef77c377"
+source_sha: "8d25d145abed"
 title: "Pomoc"
-description: "Typowe problemy, w kolejności, w jakiej możesz na nie trafić, i co wtedy zrobić."
+description: "Rozwiązania typowych problemów z tymi portami gier z PS1: uszkodzona aplikacja w macOS, odrzucona płyta, przerwane budowanie, brak muzyki, brak tekstur HD albo zapisów."
 weight: 4
 ---
 ## Pobieranie i pierwsze uruchomienie

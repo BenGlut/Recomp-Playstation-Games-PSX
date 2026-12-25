@@ -1,7 +1,7 @@
 ---
-source_sha: "dbcb83934a08"
+source_sha: "5a840d02c2b1"
 title: "Erste Schritte"
-description: "Wählen Sie Ihr Spiel und Ihren Computer. Jede Anleitung hat vier Schritte und sagt, was Sie nach jedem sehen sollten."
+description: "So spielen Sie Ihre eigenen PlayStation-Discs (PS1) auf Mac, Windows-PC oder Linux: Spiel und Computer wählen, dann vier Schritten folgen. Ohne Emulator, ohne BIOS-Datei."
 weight: 1
 ---
 {{< chooser >}}

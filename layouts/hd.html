@@ -9,6 +9,6 @@
     <p class="note">{{ T "hdp_move" }}</p></div>
   <dl class="nums">{{ range slice (slice "4×" "hdp_n1") (slice "16×" "hdp_n2") (slice "2" "hdp_n3") (slice "0" "hdp_n4") }}<div><dt>{{ T (index . 1) }}</dt><dd><bdi>{{ index . 0 }}</bdi></dd></div>{{ end }}</dl>
 </section>
-<div class="hdbody">{{ .Content }}</div>
+<div class="hdbody cols">{{ partial "toc.html" (findRESubmatch `<h2 id="([^"]+)">(.*?)</h2>` .Content) }}<div class="body">{{ .Content }}</div></div>
 </article>
 {{ end }}

@@ -1,6 +1,6 @@
 ---
 title: "Mods and modes"
-description: "Widescreen, more players, smoother motion, new cups: what each game can do beyond the original."
+description: "Mods for the recompiled PS1 games: widescreen, up to 8 players, smoother motion, faster loading and new cups. Each mod is a switch in the launcher, off at first."
 weight: 3
 ---
 Every mod is a switch in the launcher's **Mods** page. All are off at first: the game then plays as on the console. Turn on what you like, start the game, and come back to turn it off if you change your mind. Your disc is never modified.

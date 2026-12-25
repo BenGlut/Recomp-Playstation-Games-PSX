@@ -1,7 +1,7 @@
 ---
-source_sha: "8a77ef77c377"
+source_sha: "8d25d145abed"
 title: "Ajuda"
-description: "Os problemas mais comuns, na ordem em que podem aparecer, e o que fazer."
+description: "Soluções para os problemas mais comuns destes ports de PS1: app danificado no macOS, disco recusado, a compilação para, não há música, faltam texturas HD ou saves."
 weight: 4
 ---
 ## Download e primeira execução

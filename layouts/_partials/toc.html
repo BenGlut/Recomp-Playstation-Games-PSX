@@ -1,0 +1,2 @@
+{{- /* the h2 of a page, as found by findRESubmatch: the list that follows the reading on wide screens */ -}}
+<nav class="toc" aria-label="{{ T "toc" }}"><ul>{{ range . }}<li><a href="#{{ index . 1 }}">{{ index . 2 | plainify | htmlUnescape }}</a></li>{{ end }}</ul></nav>

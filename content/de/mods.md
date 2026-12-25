@@ -1,7 +1,7 @@
 ---
-source_sha: "1d53cd2864d0"
+source_sha: "e951d2d6bb74"
 title: "Mods und Modi"
-description: "Breitbild, mehr Spieler, flüssigere Bewegungen, neue Pokale: was jedes Spiel über das Original hinaus kann."
+description: "Mods für die rekompilierten PS1-Spiele: Breitbild, bis zu 8 Spieler, flüssigere Bewegungen, schnelleres Laden und neue Pokale. Jeder Mod ist ein Schalter im Launcher."
 weight: 3
 ---
 Jede Mod ist ein Schalter auf der Seite **Mods** im Launcher. Am Anfang sind alle ausgeschaltet: Das Spiel läuft dann wie auf der Konsole. Schalten Sie ein, was Ihnen gefällt, und starten Sie das Spiel. Wenn Sie es sich anders überlegen, schalten Sie die Mod dort wieder aus. Ihre Disc wird nie verändert.

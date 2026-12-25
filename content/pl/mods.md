@@ -1,7 +1,7 @@
 ---
-source_sha: "1d53cd2864d0"
+source_sha: "e951d2d6bb74"
 title: "Mody i tryby"
-description: "Obraz panoramiczny, więcej graczy, płynniejszy ruch, nowe puchary: co każda gra potrafi ponad oryginał."
+description: "Mody do gier z PS1 po rekompilacji: obraz panoramiczny, do 8 graczy, płynniejszy ruch, szybsze wczytywanie i nowe puchary. Każdy mod to przełącznik w launcherze."
 weight: 3
 ---
 Każdy mod to przełącznik na stronie **Mods** (mody) w launcherze. Na początku wszystkie są wyłączone: gra działa wtedy tak jak na konsoli. Włącz to, co ci się podoba, uruchom grę, a jeśli zmienisz zdanie, wróć i wyłącz. Twoja płyta nigdy nie jest modyfikowana.

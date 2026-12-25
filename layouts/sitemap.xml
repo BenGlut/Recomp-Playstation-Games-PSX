@@ -1,0 +1,6 @@
+{{ printf "<?xml version=\"1.0\" encoding=\"utf-8\" standalone=\"yes\"?>" | safeHTML }}
+<urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9" xmlns:xhtml="http://www.w3.org/1999/xhtml">
+{{- /* the same hreflang codes as in the pages (head.html), and x-default; lastmod: the last commit of the page, or the last release of the game */ -}}
+{{ range where .Pages "Sitemap.Disable" "ne" true }}{{ if .Permalink }}{{ $mod := "" }}{{ if not .Lastmod.IsZero }}{{ $mod = .Lastmod.Format "2006-01-02" }}{{ end }}{{ with .Params.game }}{{ with (index hugo.Data.games .).live.date }}{{ $mod = substr . 0 10 }}{{ end }}{{ end }}{{ if .IsHome }}{{ with index hugo.Data.site.releases 0 }}{{ $mod = substr .date 0 10 }}{{ end }}{{ end }}
+<url><loc>{{ .Permalink }}</loc>{{ with $mod }}<lastmod>{{ . }}</lastmod>{{ end }}{{ range .AllTranslations }}<xhtml:link rel="alternate" hreflang="{{ .Language.Name }}" href="{{ .Permalink }}"/>{{ if eq .Language.Name "en" }}<xhtml:link rel="alternate" hreflang="x-default" href="{{ .Permalink }}"/>{{ end }}{{ end }}</url>{{ end }}{{ end }}
+</urlset>

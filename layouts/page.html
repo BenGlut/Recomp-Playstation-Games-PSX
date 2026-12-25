@@ -1,1 +1,4 @@
-{{ define "main" }}<article class="prose"><h1>{{ .Title }}</h1>{{ with .Description }}<p class="lead">{{ . }}</p>{{ end }}{{ .Content }}</article>{{ end }}
+{{ define "main" }}{{- /* a text page; with three sections or more, wide screens get the list of sections beside the text */ -}}
+{{ $toc := findRESubmatch `<h2 id="([^"]+)">(.*?)</h2>` .Content }}{{ $long := ge (len $toc) 3 }}
+<article class="prose{{ if $long }} long{{ end }}"><h1>{{ .Title }}</h1>{{ with .Description }}<p class="lead">{{ . }}</p>{{ end }}
+{{ if $long }}<div class="cols">{{ partial "toc.html" $toc }}<div class="body">{{ .Content }}</div></div>{{ else }}{{ .Content }}{{ end }}</article>{{ end }}

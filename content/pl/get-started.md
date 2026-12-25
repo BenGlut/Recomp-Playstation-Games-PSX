@@ -1,7 +1,7 @@
 ---
-source_sha: "dbcb83934a08"
+source_sha: "5a840d02c2b1"
 title: "Pierwsze kroki"
-description: "Wybierz grę i komputer. Każdy poradnik ma cztery kroki i mówi, co powinno się pojawić po każdym z nich."
+description: "Jak grać we własne płyty z PlayStation (PS1) na Macu, komputerze z Windows lub Linuksem: wybierz grę i komputer, potem wykonaj cztery kroki. Bez emulatora i pliku BIOS."
 weight: 1
 ---
 {{< chooser >}}

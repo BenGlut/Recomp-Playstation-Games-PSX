@@ -1,7 +1,7 @@
 ---
-source_sha: "8a77ef77c377"
+source_sha: "8d25d145abed"
 title: "Hilfe"
-description: "Die häufigsten Probleme, in der Reihenfolge, in der sie auftreten können, und was Sie dann tun."
+description: "Lösungen für häufige Probleme mit diesen PS1-Portierungen: beschädigte App unter macOS, abgelehnte Disc, abgebrochener Bau, keine Musik, fehlende HD-Texturen oder Spielstände."
 weight: 4
 ---
 ## Download und erster Start

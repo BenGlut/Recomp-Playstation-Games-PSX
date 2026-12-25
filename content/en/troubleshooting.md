@@ -1,6 +1,6 @@
 ---
 title: "Help"
-description: "The usual problems, in the order you may meet them, and what to do."
+description: "Fixes for the usual problems with these PS1 ports: macOS says the app is damaged, the setup refuses the disc, the build stops, no music, HD textures or saves are missing."
 weight: 4
 ---
 ## Download and first start

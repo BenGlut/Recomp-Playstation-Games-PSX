@@ -6,6 +6,8 @@ disableKinds = ["taxonomy", "term", "RSS"]
 enableMissingTranslationPlaceholders = true
 printI18nWarnings = true
 timeZone = "UTC"
+# the date of the last change of a page is the date of its last commit (sitemap, structured data)
+enableGitInfo = true
 
 [params]
 discord = "https://discord.gg/Ad9BwSzctP"
@@ -121,5 +123,3 @@ unsafe = true
 [markup.highlight]
 codeFences = false
 
-[sitemap]
-changefreq = "weekly"

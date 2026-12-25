@@ -1,6 +1,6 @@
 ---
 title: "Get started"
-description: "Pick your game and your computer. Each guide has four steps, and says what you should see after each one."
+description: "How to play your own PlayStation (PS1) discs on a Mac, a Windows PC or Linux: pick your game and your computer, then follow four steps. No emulator, no BIOS file."
 weight: 1
 ---
 {{< chooser >}}

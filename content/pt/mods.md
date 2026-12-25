@@ -1,7 +1,7 @@
 ---
-source_sha: "1d53cd2864d0"
+source_sha: "e951d2d6bb74"
 title: "Mods e modos"
-description: "Widescreen, mais jogadores, movimento mais fluido, novas copas: o que cada jogo pode fazer além do original."
+description: "Mods para os jogos de PS1 recompilados: widescreen, até 8 jogadores, movimento mais fluido, carregamento mais rápido e novas copas. Cada mod é uma opção no launcher."
 weight: 3
 ---
 Cada mod é uma opção na página **Mods** do launcher. Todos começam desligados: assim, o jogo roda como no console. Ligue os que quiser, comece o jogo e volte para desligar se mudar de ideia. O seu disco nunca é modificado.

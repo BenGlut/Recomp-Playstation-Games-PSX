@@ -1,7 +1,7 @@
 ---
-source_sha: "dbcb83934a08"
+source_sha: "5a840d02c2b1"
 title: "Commencer"
-description: "Choisissez votre jeu et votre ordinateur. Chaque guide a quatre étapes, et dit ce que vous devez voir après chacune."
+description: "Jouer à vos disques PlayStation (PS1) sur Mac, PC Windows ou Linux : choisissez votre jeu et votre ordinateur, puis suivez quatre étapes. Sans émulateur ni fichier BIOS."
 weight: 1
 ---
 {{< chooser >}}

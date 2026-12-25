@@ -1,7 +1,7 @@
 ---
-source_sha: "8a77ef77c377"
+source_sha: "8d25d145abed"
 title: "Aide"
-description: "Les problèmes habituels, dans l'ordre où vous pouvez les rencontrer, et quoi faire."
+description: "Les solutions aux problèmes de ces portages PS1 : app « endommagée » sur macOS, disque refusé, construction arrêtée, pas de musique, textures HD ou sauvegardes absentes."
 weight: 4
 ---
 ## Téléchargement et premier démarrage

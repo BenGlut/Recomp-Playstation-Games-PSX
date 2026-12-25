@@ -1,7 +1,7 @@
 ---
-source_sha: "1d53cd2864d0"
+source_sha: "e951d2d6bb74"
 title: "Mods et modes"
-description: "Écran large, plus de joueurs, mouvement plus fluide, nouvelles coupes : ce que chaque jeu peut faire de plus que l'original."
+description: "Mods pour les jeux PS1 recompilés : écran large, jusqu'à 8 joueurs, mouvement plus fluide, chargements plus rapides et nouvelles coupes. Chaque mod est un bouton du lanceur."
 weight: 3
 ---
 Chaque mod est un interrupteur dans la page **Mods** du lanceur. Tous sont désactivés au départ : le jeu se joue alors comme sur la console. Activez ce qui vous plaît, lancez le jeu, et revenez le désactiver si vous changez d'avis. Votre disque n'est jamais modifié.
