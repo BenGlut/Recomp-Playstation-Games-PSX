@@ -82,7 +82,7 @@ for p, g in pages.items():
         t = (PUB / path.strip('/')) if path.startswith('/') else (p.parent / path)
         t = t / 'index.html' if path.endswith('/') else t
         if not t.is_file(): err('dead link: %s' % l)
-        elif q.fragment and t in pages and q.fragment not in pages[t].ids: err('dead anchor: %s' % l)
+        elif q.fragment and t in pages and urllib.parse.unquote(q.fragment) not in pages[t].ids: err('dead anchor: %s' % l)
     if len(raw.encode()) > BUD['html_kb'] * 1000: err('page of %d KB' % (len(raw) / 1000))
 for what, d in (('title', titles), ('description', descs)):
     bad += ['same %s: %s' % (what, ', '.join(v)) for k, v in d.items() if len(v) > 1]
