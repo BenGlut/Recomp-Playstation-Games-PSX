@@ -7,7 +7,7 @@ serial = "SLES-01921"
 region = "Europe (PAL)"
 languages = ["en", "fr", "de", "es", "it"]
 summary = "The party racer on foot, with online play and widescreen."
-saves = "saves"
+saves = "saves` / `build-release/saves"
 after_build = ["PLAY"]
 
 [image]
