@@ -27,7 +27,7 @@ windows = []
 linux = ["cmake", "ninja", "python3 (3.11 or newer)", "gcc/g++ or clang"]
 
 [build]
-time = "about 3 minutes"
+time = "3 to 4 minutes"
 memory = ""
 measured_on = "Apple M1 Mac"
 
@@ -37,12 +37,13 @@ windows = "built"
 linux = "built"
 
 [hd]
-method = "none"
-command = ""
-ai_pass = false
-time = ""
-size = ""
-needs = []
+method = "switch"
+switch = "DualPass HD textures (from your disc)"
+command = "python3 tools/assets/mmr_hdpack.py \"path/to/your disc.cue\" --out build-release/mods/texture-packs/SLES-01921-dualpass --ai"
+ai_pass = true
+time = "6 to 8 minutes"
+size = "about 410 MB"
+needs = ["OpenGL", "a graphics card with Vulkan or Metal for the second pass"]
 
 [[adds]]
 id = "netplay"
@@ -53,8 +54,21 @@ id = "widescreen"
 text = "Widescreen 16:9"
 
 [[adds]]
+id = "hd-textures"
+text = "HD textures made from your own disc"
+
+[[adds]]
 id = "cheats"
 text = "Optional cheats"
+
+[[mods]]
+id = "mmr.hd-textures"
+name = "DualPass HD textures (from your disc)"
+text = "Makes HD textures from your own disc, once, then uses them"
+since = "0.4.0"
+tested = "macOS"
+experimental = false
+offline_only = false
 
 [[mods]]
 id = "mmr.widescreen"
@@ -73,6 +87,10 @@ since = ""
 tested = ""
 experimental = false
 offline_only = false
+
+[[status]]
+area = "HD textures"
+state = "Races on macOS. On Windows and Linux only the tool was checked, on made-up files"
 
 [[status]]
 area = "Boot, menus, races, Vs, movies, sound"

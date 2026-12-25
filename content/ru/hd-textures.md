@@ -1,5 +1,5 @@
 ---
-source_sha: "86cac7f01018"
+source_sha: "d9cf89146507"
 title: "HD-текстуры"
 description: "HD-текстуры для игр PlayStation (PS1): каждая картинка в 4 раза больше, в два прохода, сначала Scale2x, затем Real-ESRGAN. Их делает ваш компьютер с вашего диска."
 layout: hd
@@ -35,7 +35,7 @@ DualPass HD — наш способ делать HD-текстуры для иг
 
 {{< hd-games >}}
 
-Micro Machines V3 и Dragon Ball - Final Bout используют DualPass HD. Для Grand Theft Auto используется только один проход, созданный под графику этой игры. Для Micro Maniacs HD-пака пока нет.
+Micro Machines V3, Dragon Ball - Final Bout и Micro Maniacs используют DualPass HD. Для Grand Theft Auto используется только один проход, созданный под графику этой игры.
 
 ## Как их включить {#on}
 

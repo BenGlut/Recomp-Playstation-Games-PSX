@@ -1,5 +1,5 @@
 ---
-source_sha: "86cac7f01018"
+source_sha: "d9cf89146507"
 title: "Texture HD"
 description: "Texture HD per giochi PlayStation (PS1): ogni immagine 4 volte più grande, in due passaggi, Scale2x e poi Real-ESRGAN. Create sul tuo computer, dal tuo disco."
 layout: hd
@@ -35,7 +35,7 @@ Ingrandire non basta: il gioco deve ancora accettare le nuove immagini, e le pia
 
 {{< hd-games >}}
 
-Micro Machines V3 e Dragon Ball - Final Bout usano DualPass HD. Grand Theft Auto usa un solo passaggio, pensato per la sua grafica. Micro Maniacs non ha ancora un pacchetto HD.
+Micro Machines V3, Dragon Ball - Final Bout e Micro Maniacs usano DualPass HD. Grand Theft Auto usa un solo passaggio, pensato per la sua grafica.
 
 ## Attivale {#on}
 

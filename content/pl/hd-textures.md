@@ -1,5 +1,5 @@
 ---
-source_sha: "86cac7f01018"
+source_sha: "d9cf89146507"
 title: "Tekstury HD"
 description: "Tekstury HD do gier z PlayStation (PS1): każdy obrazek 4 razy większy, w dwóch przebiegach, najpierw Scale2x, potem Real-ESRGAN. Zrobione na twoim komputerze, z twojej płyty."
 layout: hd
@@ -35,7 +35,7 @@ Samo powiększenie nie wystarczy: gra musi jeszcze przyjąć nowe obrazki, a kaf
 
 {{< hd-games >}}
 
-Micro Machines V3 i Dragon Ball - Final Bout używają DualPass HD. Grand Theft Auto używa tylko jednego przebiegu, przygotowanego specjalnie dla grafiki tej gry. Micro Maniacs nie ma jeszcze paczki HD.
+Micro Machines V3, Dragon Ball - Final Bout i Micro Maniacs używają DualPass HD. Grand Theft Auto używa tylko jednego przebiegu, przygotowanego specjalnie dla grafiki tej gry.
 
 ## Włącz je {#on}
 

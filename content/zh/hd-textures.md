@@ -1,5 +1,5 @@
 ---
-source_sha: "86cac7f01018"
+source_sha: "d9cf89146507"
 title: "高清纹理"
 description: "PlayStation（PS1）游戏的高清纹理：每张图片放大 4 倍，分两遍处理，先 Scale2x，再 Real-ESRGAN。在你的电脑上用你自己的光盘制作。"
 layout: hd
@@ -35,7 +35,7 @@ PlayStation 的纹理非常小：一个字母可能只有 6 个像素宽。让 A
 
 {{< hd-games >}}
 
-Micro Machines V3 和 Dragon Ball - Final Bout 使用 DualPass HD。Grand Theft Auto 只处理一遍，这一遍是专门为它的美术素材做的。Micro Maniacs 还没有高清纹理包。
+Micro Machines V3、Dragon Ball - Final Bout 和 Micro Maniacs 使用 DualPass HD。Grand Theft Auto 只处理一遍，这一遍是专门为它的美术素材做的。
 
 ## 如何启用 {#on}
 

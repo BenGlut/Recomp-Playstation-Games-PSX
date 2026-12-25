@@ -1,5 +1,5 @@
 ---
-source_sha: "86cac7f01018"
+source_sha: "d9cf89146507"
 title: "HDテクスチャ"
 description: "PlayStation（PS1）ゲームのHDテクスチャ。すべての画像を4倍に、Scale2xとReal-ESRGANの2回処理で拡大します。自分のディスクから、自分のパソコンで作ります。"
 layout: hd
@@ -35,7 +35,7 @@ PlayStationのテクスチャはとても小さく、文字の幅が6ドット�
 
 {{< hd-games >}}
 
-Micro Machines V3とDragon Ball - Final BoutはDualPass HDを使います。Grand Theft Autoの処理は1回だけで、このゲームの絵柄に合わせて作られています。Micro ManiacsにはまだHDパックがありません。
+Micro Machines V3、Dragon Ball - Final Bout、Micro ManiacsはDualPass HDを使います。Grand Theft Autoの処理は1回だけで、このゲームの絵柄に合わせて作られています。
 
 ## オンにする {#on}
 

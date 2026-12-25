@@ -34,7 +34,7 @@ Enlarging is not enough: the game must still accept the new pictures, and tiles 
 
 {{< hd-games >}}
 
-Micro Machines V3 and Dragon Ball - Final Bout use DualPass HD. Grand Theft Auto uses one pass only, made for its own artwork. Micro Maniacs has no HD pack yet.
+Micro Machines V3, Dragon Ball - Final Bout and Micro Maniacs use DualPass HD. Grand Theft Auto uses one pass only, made for its own artwork.
 
 ## Turn it on {#on}
 
