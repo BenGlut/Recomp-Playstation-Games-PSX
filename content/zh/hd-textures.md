@@ -1,5 +1,5 @@
 ---
-source_sha: "5f89e17b265d"
+source_sha: "86cac7f01018"
 title: "高清纹理"
 description: "PlayStation（PS1）游戏的高清纹理：每张图片放大 4 倍，分两遍处理，先 Scale2x，再 Real-ESRGAN。在你的电脑上用你自己的光盘制作。"
 layout: hd
@@ -55,7 +55,7 @@ Micro Machines V3 和 Dragon Ball - Final Bout 使用 DualPass HD。Grand Theft 
 
 ## 局限 {#limits}
 
-- 高清纹理包让原来的图案更大、更干净。它不会重画图案，也不会增加新的细节。
+- 高清纹理包让原来的图案更大、更干净。它不会重画图案。第 2 遍的 AI 会做平滑处理，可能改变极小的细节：一颗牙齿、一颗铆钉、颗粒感。
 - 只涂了一种纯色的表面没有纹理：纹理包不会改变它。
 - 游戏里的影片不是纹理：它们保持原样。
 - 游戏运行时才生成的一组颜色（比如淡入淡出或高亮）使用第 1 遍的图片。

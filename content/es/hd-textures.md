@@ -1,5 +1,5 @@
 ---
-source_sha: "5f89e17b265d"
+source_sha: "86cac7f01018"
 title: "Texturas HD"
 description: "Texturas HD para juegos de PlayStation (PS1): cada imagen 4 veces más grande, en dos pasadas, Scale2x y luego Real-ESRGAN. Creadas en tu ordenador, con tu disco."
 layout: hd
@@ -55,7 +55,7 @@ El juego usa un solo pack a la vez. No compartimos ninguno: un pack creado a par
 
 ## Límites {#limits}
 
-- Un pack HD hace los dibujos originales más grandes y más limpios. No los vuelve a dibujar ni añade detalles nuevos.
+- Un pack HD hace los dibujos originales más grandes y más limpios. No los vuelve a dibujar. La IA de la pasada 2 suaviza y puede cambiar un detalle muy pequeño: un diente, un remache, el grano.
 - Una superficie pintada de un solo color liso no tiene textura: un pack no la cambia.
 - Los vídeos de un juego no son texturas: se quedan como están.
 - Un juego de colores que el juego solo crea mientras funciona, como un fundido o un resaltado, usa la imagen de la pasada 1.

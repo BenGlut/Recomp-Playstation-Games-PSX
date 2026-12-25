@@ -54,7 +54,7 @@ The game uses one pack at a time. We share no pack: a pack made from your disc h
 
 ## Limits {#limits}
 
-- An HD pack makes the original drawings larger and cleaner. It does not redraw them and adds no new detail.
+- An HD pack makes the original drawings larger and cleaner. It does not redraw them. The AI of pass 2 smooths, and can change a very small detail: a tooth, a stud, grain.
 - A surface painted in one flat colour has no texture: a pack does not change it.
 - The movies of a game are not textures: they stay as they are.
 - A set of colours that the game only makes while it runs, such as a fade or a highlight, uses the picture of pass 1.

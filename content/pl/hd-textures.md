@@ -1,5 +1,5 @@
 ---
-source_sha: "5f89e17b265d"
+source_sha: "86cac7f01018"
 title: "Tekstury HD"
 description: "Tekstury HD do gier z PlayStation (PS1): każdy obrazek 4 razy większy, w dwóch przebiegach, najpierw Scale2x, potem Real-ESRGAN. Zrobione na twoim komputerze, z twojej płyty."
 layout: hd
@@ -55,7 +55,7 @@ Gra używa jednej paczki naraz. Nie udostępniamy żadnych paczek: paczka zrobio
 
 ## Ograniczenia {#limits}
 
-- Paczka HD sprawia, że oryginalne rysunki są większe i czystsze. Nie rysuje ich od nowa i nie dodaje nowych szczegółów.
+- Paczka HD sprawia, że oryginalne rysunki są większe i czystsze. Nie rysuje ich od nowa. AI w przebiegu 2 wygładza i może zmienić bardzo mały szczegół: ząb, ćwiek, ziarno.
 - Powierzchnia pomalowana jednym gładkim kolorem nie ma tekstury: paczka jej nie zmienia.
 - Filmy w grze nie są teksturami: zostają takie, jakie są.
 - Zestaw kolorów, który gra tworzy dopiero w trakcie działania, na przykład przy wygaszaniu albo podświetleniu, używa obrazka z przebiegu 1.

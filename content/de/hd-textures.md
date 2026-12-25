@@ -1,5 +1,5 @@
 ---
-source_sha: "5f89e17b265d"
+source_sha: "86cac7f01018"
 title: "HD-Texturen"
 description: "HD-Texturen für PlayStation-Spiele (PS1): jedes Bild 4-mal so groß, in zwei Durchgängen, erst Scale2x, dann Real-ESRGAN. Auf Ihrem Computer aus Ihrer Disc gemacht."
 layout: hd
@@ -55,7 +55,7 @@ Das Spiel nutzt immer nur ein Paket. Wir geben keine Pakete weiter: Ein Paket au
 
 ## Grenzen {#limits}
 
-- Ein HD-Paket macht die Originalzeichnungen größer und sauberer. Es zeichnet sie nicht neu und fügt kein Detail hinzu.
+- Ein HD-Paket macht die Originalzeichnungen größer und sauberer. Es zeichnet sie nicht neu. Die KI in Durchgang 2 glättet und kann dabei ein sehr kleines Detail verändern: einen Zahn, eine Niete, Körnung.
 - Eine Fläche in einer einzigen Farbe hat keine Textur: Ein Paket ändert sie nicht.
 - Die Filme eines Spiels sind keine Texturen: Sie bleiben, wie sie sind.
 - Ein Farbsatz, den das Spiel erst beim Spielen erzeugt, etwa beim Ausblenden oder Hervorheben, nutzt das Bild aus Durchgang 1.
