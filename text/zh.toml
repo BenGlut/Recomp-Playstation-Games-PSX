@@ -135,3 +135,4 @@
 "Races on macOS. On Windows and Linux only the tool was checked, on made-up files" = "已在 macOS 上测试比赛。在 Windows 和 Linux 上只用测试文件检查了工具"
 "50 new pictures a second in the city instead of about 17" = "城市场景每秒 50 帧新画面，而不是约 17 帧"
 "Smoother movement in the city, at the same game speed; turn VSync off if the game slows down" = "城市中的动作更流畅，游戏速度不变；如果游戏变慢，请关闭 VSync"
+"Full speed (50 Hz PAL); the city draws about 17 new pictures a second, as on the PlayStation" = "全速（50 Hz PAL）；城市场景每秒约绘制 17 帧新画面，与 PlayStation 相同"

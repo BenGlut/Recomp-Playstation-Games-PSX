@@ -136,3 +136,4 @@
 "Races on macOS. On Windows and Linux only the tool was checked, on made-up files" = "Courses sur macOS. Sous Windows et Linux, seul l'outil a été vérifié, sur des fichiers d'essai"
 "50 new pictures a second in the city instead of about 17" = "50 nouvelles images par seconde en ville au lieu d'environ 17"
 "Smoother movement in the city, at the same game speed; turn VSync off if the game slows down" = "Des mouvements plus fluides en ville, à la même vitesse de jeu ; désactivez VSync si le jeu ralentit"
+"Full speed (50 Hz PAL); the city draws about 17 new pictures a second, as on the PlayStation" = "Pleine vitesse (50 Hz PAL) ; la ville dessine environ 17 nouvelles images par seconde, comme sur la PlayStation"
