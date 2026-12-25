@@ -43,6 +43,7 @@ command = "python3 tools/assets/mmv3_hdpack.py \"path/to/your disc.cue\" --out b
 ai_pass = true
 time = "about 3 minutes"
 size = "about 210 MB"
+warning = "On Windows, the HD Textures switch of version 0.11.0 can stay stuck and never finish. Until it is fixed, leave it off and make the textures with the command below."
 needs = ["OpenGL", "internal resolution 4x or more", "a graphics card with Vulkan or Metal for the second pass"]
 
 [[adds]]

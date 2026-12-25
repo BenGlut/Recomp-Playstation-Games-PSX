@@ -129,3 +129,4 @@
 "The controls above are layout One. The game has five; choose yours in its options." = "I comandi qui sopra sono la disposizione One. Il gioco ne ha cinque; scegli la tua nelle opzioni."
 "Makes HD textures from your own disc, once, then uses them" = "Crea le texture HD dal tuo disco, una volta sola, poi le usa"
 "about 210 MB" = "circa 210 MB"
+"On Windows, the HD Textures switch of version 0.11.0 can stay stuck and never finish. Until it is fixed, leave it off and make the textures with the command below." = "Su Windows, l'opzione HD Textures della versione 0.11.0 può restare bloccata e non finire mai. In attesa della correzione, lasciala disattivata e crea le texture con il comando qui sotto."
