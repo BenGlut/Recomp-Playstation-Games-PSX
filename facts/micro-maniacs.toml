@@ -27,9 +27,9 @@ windows = []
 linux = ["cmake", "ninja", "python3 (3.11 or newer)", "gcc/g++ or clang"]
 
 [build]
-time = "under 2 minutes"
+time = "about 3 minutes"
 memory = ""
-measured_on = "Apple Silicon Mac"
+measured_on = "Apple M1 Mac"
 
 [systems]
 macos = "played"
@@ -46,7 +46,7 @@ needs = []
 
 [[adds]]
 id = "netplay"
-text = "Online play, and up to 5 players on one computer"
+text = "Online play, and up to 8 players on one computer"
 
 [[adds]]
 id = "widescreen"
@@ -92,4 +92,4 @@ state = "Two copies on one Mac"
 
 [[status]]
 area = "Eight players"
-state = "Experimental, build from source only"
+state = "In the kits. Intro and menus checked with both multitaps on; a race with 6 to 8 players is not tested"
