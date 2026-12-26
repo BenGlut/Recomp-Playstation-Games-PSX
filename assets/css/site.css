@@ -88,6 +88,8 @@ button{font:inherit;color:inherit;background:none;border:1px solid var(--line);c
 .cbar [aria-pressed=true]{background:var(--acc);color:var(--on);border-color:var(--acc)}
 .screen::after{content:"";position:absolute;inset-block:0;inset-inline-start:var(--x);inline-size:3px;margin-inline-start:-1.5px;background:#fff;pointer-events:none;opacity:0}
 .screen.on::after{opacity:1}
+.screen.flat>canvas,.screen.flat>input,.screen.flat>.cap,.screen.flat::after{display:none}
+@media (min-width:48rem){.hero .screen.flat>video{inset-inline-start:28%;mask-image:linear-gradient(to right,transparent,#000 24%)}}   /* the hero runs on the left, where the title is */
 .screen input{position:absolute;inset:0;inline-size:100%;block-size:100%;margin:0;appearance:none;background:none;cursor:ew-resize;touch-action:pan-y;z-index:2}
 .screen input::-webkit-slider-thumb{appearance:none;inline-size:44px;block-size:44px;background:#fff url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 11 11'%3E%3Cpath fill='%230b0a0f' d='M4 2v7H3V8H2V7H1V6H0V5h1V4h1V3h1V2zm3 0v7h1V8h1V7h1V6h1V5h-1V4H9V3H8V2z'/%3E%3C/svg%3E") center/24px no-repeat;border:0;border-radius:0}
 .screen input::-moz-range-thumb{inline-size:44px;block-size:44px;background:#fff url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 11 11'%3E%3Cpath fill='%230b0a0f' d='M4 2v7H3V8H2V7H1V6H0V5h1V4h1V3h1V2zm3 0v7h1V8h1V7h1V6h1V5h-1V4H9V3H8V2z'/%3E%3C/svg%3E") center/24px no-repeat;border:0;border-radius:0}
