@@ -75,10 +75,9 @@ pics = [
 ]
 
 [rayman]
-credit = "Clip captured from Rayman Recompiled 0.1.0; pictures from just before its first release"
+credit = "Clip captured from Rayman Recompiled 0.2.0 with its HD textures; pictures from just before its first release"
 pic = { name = "main", w = 960, h = 720, alt = "Rayman runs through the first level, near a red flower and blue orbs" }
-video = { w = 1280, h = 720, s = 6 }
-flat = true   # drawn dot for dot like the console, so the film has no line to drag; remove it with the HD pack
+video = { w = 1280, h = 720, s = 12 }
 pics = [
   { name = "level", w = 960, h = 720, alt = "Rayman near the start of the first level, beside a wooden hand holding a blue orb" },
   { name = "map", w = 960, h = 720, alt = "The world map, with Pink Plant Woods in the Dream Forest" },
