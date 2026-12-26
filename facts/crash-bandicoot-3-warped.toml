@@ -1,0 +1,85 @@
+# Facts for the public site. "played" = the game was played on that system; "built" = a kit was built and checked there; "untested" = neither.
+schema = 1
+id = "crash-bandicoot-3-warped"
+name = "Crash Bandicoot 3 - Warped Recompiled"
+original = "Crash Bandicoot 3 - Warped"
+year = 1998
+serial = "SCES-01420"
+region = "Europe (PAL)"
+languages = ["en", "fr", "de", "es", "it"]
+summary = "Warped on your computer, native code built from your own European disc."
+saves = "saves` / `build-release/saves"
+after_build = ["Confirm BIOS and Disc", "PLAY"]
+
+[image]
+cue = 1
+bin = 1
+chd = false
+note = ""
+
+[exe]
+macos = "Crash_Bandicoot_3_Warped"
+windows = "Crash_Bandicoot_3_Warped.exe"
+linux = "Crash_Bandicoot_3_Warped"
+
+[tools]
+macos = ["xcode-select --install", "brew install cmake ninja python"]
+windows = []
+linux = ["cmake", "ninja", "python3 (3.11 or newer)", "gcc/g++ or clang"]
+
+[build]
+time = "a few minutes"
+memory = ""
+measured_on = "MacBook (Apple M1): generate and build from the macOS kit in 2 min 24 s, with internet for two libraries"
+
+[systems]
+macos = "played"
+windows = "untested"
+linux = "untested"
+
+[hd]
+method = "none"
+switch = ""
+command = ""
+ai_pass = false
+time = ""
+size = ""
+needs = []
+
+[[adds]]
+id = "computer"
+text = "Warped as native code: a program of its own, not an emulator"
+
+[[adds]]
+id = "disc"
+text = "A free BIOS comes with the kit: no PlayStation BIOS is needed"
+
+[[status]]
+area = "Title menu, New Game, intro, warp room"
+state = "Run by test scripts on macOS, not played by a person"
+
+[[status]]
+area = "Saving and loading on the memory card"
+state = "Run by test scripts on macOS, also with the macOS kit"
+
+[[status]]
+area = "Levels and bosses"
+state = "Toad Village finished by a script with save states and retries, not in one go; the others not finished"
+
+[[status]]
+area = "Speed"
+state = "As on the console: 25 pictures a second"
+
+[[status]]
+area = "Languages other than English"
+state = "Not tested"
+
+[[status]]
+area = "Controllers and sound, tried by a person"
+state = "Not tested"
+
+[[known_issues]]
+text = "Only one level, Toad Village, was finished in the tests, by a script with save states and retries."
+
+[[known_issues]]
+text = "The setup needs Python 3.11 or newer first on the PATH; the 3.9 that comes with macOS stops the build."

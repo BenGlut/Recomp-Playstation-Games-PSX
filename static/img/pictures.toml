@@ -1,5 +1,15 @@
 # Every picture and clip of the site: all are captures of the running ports, taken by the projects themselves.
 # w and h are the size of the -960 file; s is the length of the clip in seconds. "main" is the picture of the home page and of shared links; "wall" names the one at the top of the home page.
+[crash-bandicoot-3-warped]
+credit = "Captured from Crash Bandicoot 3 - Warped Recompiled 0.1.0, internal resolution 4x"
+pic = { name = "main", w = 960, h = 720, alt = "Crash jumps beside a goat loaded with fruit, in front of the tents of Toad Village" }
+video = { w = 1280, h = 720, s = 8 }
+pics = [
+  { name = "lake", w = 960, h = 720, alt = "Crash runs past a pond towards the tents of Toad Village" },
+  { name = "crate", w = 960, h = 720, alt = "Crash beside a checkpoint crate and a pit" },
+  { name = "warp", w = 960, h = 720, alt = "Crash in the warp room, in front of the way into Orient Express" },
+]
+
 [final-bout]
 wall = "goku-cell"
 compare = true
@@ -24,6 +34,17 @@ pics = [
   { name = "liberty", w = 960, h = 720, alt = "Driving through Liberty City" },
   { name = "explosion", w = 960, h = 720, alt = "A car explodes at a road junction" },
   { name = "map", w = 960, h = 720, alt = "The map of the cities, with Liberty City chosen" },
+]
+
+[crash-bash]
+flat = true
+credit = "Captured from Crash Bash Recompiled 0.1.0, internal resolution 4x"
+pic = { name = "main", w = 960, h = 720, alt = "Four characters fight with crates in the jungle" }
+video = { w = 1280, h = 720, s = 12 }
+pics = [
+  { name = "menu", w = 960, h = 720, alt = "The main menu, with Crash on his stand" },
+  { name = "characters", w = 960, h = 720, alt = "The choice of the eight characters" },
+  { name = "cup", w = 960, h = 720, alt = "The golden cup of the winner" },
 ]
 
 [micro-machines-v3]

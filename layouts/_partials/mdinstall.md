@@ -11,7 +11,9 @@
 
 ## 2. {{ T "i_s2" }}
 
-{{ T "i_s2_text" (dict "serial" $g.serial "image" (partial "image.html" $g)) }}{{ with $g.image.note }} {{ partial "gt.html" . | plainify }}{{ end }} {{ T "i_s2_how" }}
+{{ with $g.image.warning }}{{ partial "gt.html" . | plainify }}
+
+{{ end }}{{ T "i_s2_text" (dict "serial" $g.serial "image" (partial "image.html" $g)) }}{{ with $g.image.note }} {{ partial "gt.html" . | plainify }}{{ end }} {{ T "i_s2_how" }}
 
 ## 3. {{ T "i_s3" }}
 
