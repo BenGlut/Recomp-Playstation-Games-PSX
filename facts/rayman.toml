@@ -28,14 +28,14 @@ windows = []
 linux = ["cmake", "ninja", "python3 (3.11 or newer)", "gcc/g++ or clang"]
 
 [build]
-time = ""
+time = "2 to 4 minutes"
 memory = ""
-measured_on = ""
+measured_on = "Apple Silicon Mac (M1 and M4)"
 
 [systems]
 macos = "played"
-windows = "untested"
-linux = "untested"
+windows = "built"
+linux = "built"
 
 [hd]
 method = "none"
@@ -100,7 +100,7 @@ state = "Not tested yet"
 
 [[status]]
 area = "Speed"
-state = "Full speed (50 Hz PAL)"
+state = "Full speed (50 Hz PAL) during 30 minutes in the first level"
 
 [[status]]
 area = "A real controller"
@@ -111,3 +111,6 @@ text = "In the language menu, only Cross chooses; Start does nothing."
 
 [[known_issues]]
 text = "So far the game has only been played by a script on macOS, not by a person."
+
+[[known_issues]]
+text = "The installed game takes about 1.3 GB, because the setup keeps a copy of your disc image."
