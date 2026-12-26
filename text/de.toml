@@ -296,3 +296,6 @@
 "60 new pictures a second in fights, instead of 25" = "60 neue Bilder pro Sekunde in Kämpfen statt 25"
 "Spin" = "Wirbelattacke"
 "Crouch, slide" = "Ducken, rutschen"
+"With HD on, memory grows as you visit levels: about 2.2 GB in the first levels, up to 4.5 GB in a long session (0.8 GB with HD off, measured in the first level)." = "Mit HD wächst der Speicherbedarf mit jedem besuchten Level: etwa 2,2 GB in den ersten Levels, bis zu 4,5 GB in einer langen Sitzung (0,8 GB ohne HD, im ersten Level gemessen)."
+"261 of the 1001 HD pictures load late, so the original may show for a moment." = "261 der 1001 HD-Bilder werden spät geladen, deshalb kann kurz das Original erscheinen."
+"In 15 of the 76 levels a script went through, many pictures stayed original with HD on. We are looking for the reason." = "In 15 der 76 Levels, die ein Skript durchlief, blieben mit HD viele Bilder im Original. Wir suchen den Grund."

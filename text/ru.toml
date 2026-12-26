@@ -296,3 +296,6 @@
 "60 new pictures a second in fights, instead of 25" = "60 новых кадров в секунду в боях вместо 25"
 "Spin" = "Вращение"
 "Crouch, slide" = "Присесть, скользить"
+"With HD on, memory grows as you visit levels: about 2.2 GB in the first levels, up to 4.5 GB in a long session (0.8 GB with HD off, measured in the first level)." = "С HD расход памяти растёт по мере прохождения уровней: около 2,2 ГБ на первых, до 4,5 ГБ за долгую игру (0,8 ГБ без HD, измерено на первом уровне)."
+"261 of the 1001 HD pictures load late, so the original may show for a moment." = "261 из 1001 HD-картинки загружается с задержкой, поэтому на мгновение может появиться оригинал."
+"In 15 of the 76 levels a script went through, many pictures stayed original with HD on. We are looking for the reason." = "На 15 из 76 уровней, пройденных скриптом, многие картинки с включённым HD остались оригинальными. Мы ищем причину."
