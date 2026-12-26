@@ -219,3 +219,5 @@
 "Crash beside a checkpoint crate and a pit" = "Крэш рядом с ящиком контрольной точки и ямой"
 "The menu with its original pictures on the left and in HD on the right" = "Меню: слева исходные изображения, справа в HD"
 "After a new install, the first menus and races can be slower while the game compiles them in the background." = "После новой установки первые меню и гонки могут идти медленнее, пока игра компилирует их в фоне."
+"Thin black gaps can show in the ground far away (seen in Toad Village): the game itself leaves a triangle out at that distance. Not compared with a console." = "Вдали на земле могут быть видны тонкие чёрные щели (замечены в Toad Village): на таком расстоянии сама игра пропускает треугольник. С консолью не сравнивалось."
+"French, German, Spanish and Italian: title menu and a new game up to the warp room, run by a script on macOS; their levels not run" = "Французский, немецкий, испанский и итальянский: главное меню и новая игра до зала порталов, запущены скриптом на macOS; их уровни не запускались"

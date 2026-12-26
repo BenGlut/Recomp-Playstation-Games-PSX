@@ -219,3 +219,5 @@
 "Crash beside a checkpoint crate and a pit" = "Crash à côté d'une caisse de point de contrôle et d'un trou"
 "The menu with its original pictures on the left and in HD on the right" = "Le menu, avec ses images d'origine à gauche et en HD à droite"
 "After a new install, the first menus and races can be slower while the game compiles them in the background." = "Après une installation, les premiers menus et les premières courses peuvent être plus lents, le temps que le jeu les compile en arrière-plan."
+"Thin black gaps can show in the ground far away (seen in Toad Village): the game itself leaves a triangle out at that distance. Not compared with a console." = "De fines bandes noires peuvent apparaître au loin dans le sol (vues dans Toad Village) : à cette distance, le jeu lui-même laisse un triangle de côté. Pas comparé avec une console."
+"French, German, Spanish and Italian: title menu and a new game up to the warp room, run by a script on macOS; their levels not run" = "Français, allemand, espagnol et italien : le menu du titre et une nouvelle partie jusqu'à la salle de téléportation, lancés par un script sur macOS ; leurs niveaux n'ont pas été lancés"

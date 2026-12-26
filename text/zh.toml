@@ -219,3 +219,5 @@
 "Crash beside a checkpoint crate and a pit" = "克拉什站在检查点箱子和深坑旁"
 "The menu with its original pictures on the left and in HD on the right" = "菜单画面：左边是原始图像，右边是高清图像"
 "After a new install, the first menus and races can be slower while the game compiles them in the background." = "全新安装后，最初的菜单和比赛可能较慢，因为游戏正在后台编译它们。"
+"Thin black gaps can show in the ground far away (seen in Toad Village): the game itself leaves a triangle out at that distance. Not compared with a console." = "远处的地面可能出现细小的黑色缝隙（在 Toad Village 中见到）：在那个距离，游戏本身就漏画了一个三角形。未与主机对比。"
+"French, German, Spanish and Italian: title menu and a new game up to the warp room, run by a script on macOS; their levels not run" = "法语、德语、西班牙语和意大利语：由脚本在 macOS 上运行了标题菜单和新游戏，直到传送室；未运行这些语言的关卡"
