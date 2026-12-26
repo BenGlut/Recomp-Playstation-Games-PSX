@@ -9,7 +9,7 @@
     <p class="lead">{{ T "home_lead" (dict "count" (len $games)) }}</p>
     <p class="go">{{ with site.GetPage "/get-started" }}<a class="btn main" href="{{ .RelPermalink }}">{{ T "cta_start" }}</a>{{ end }}<a class="btn" href="#games">{{ T "cta_games" }}</a></p>
   </div>
-  <ul class="reel" aria-label="{{ T "games_title" }}">{{ range $i, $g := $films }}<li class="g-{{ $g.id }}"><button type="button" data-id="{{ $g.id }}" data-src="{{ printf "video/%s" $g.id | relURL }}" data-poster="{{ printf "img/%s/poster.jpg" $g.id | relURL }}"{{ if eq $i 0 }} aria-current="true"{{ end }}>{{ $g.original }} <small>{{ $g.year }}</small></button></li>{{ end }}</ul>
+  <ul class="reel" aria-label="{{ T "games_title" }}">{{ range $i, $g := $films }}<li class="g-{{ $g.id }}"><button type="button" data-id="{{ $g.id }}" data-src="{{ printf "video/%s" $g.id | relURL }}" data-poster="{{ printf "img/%s/poster.jpg" $g.id | relURL }}"{{ if $g.flat }} data-flat{{ end }}{{ if eq $i 0 }} aria-current="true"{{ end }}>{{ $g.original }} <small>{{ $g.year }}</small></button></li>{{ end }}</ul>
 </section>
 <aside class="own"><div class="wrap"><strong>{{ T "rule_title" }}.</strong> {{ T "rule_text" }}</div></aside>
 

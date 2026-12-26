@@ -61,6 +61,34 @@ text = "HD textures made from your own disc"
 id = "cheats"
 text = "Optional cheats"
 
+[[controls]]
+pad = "D-pad"
+action = "Steer; move in the menus"
+
+[[controls]]
+pad = "Left stick"
+action = "Steer"
+
+[[controls]]
+pad = "Cross"
+action = "Run; choose in the menus"
+
+[[controls]]
+pad = "Square"
+action = "Brake and go back"
+
+[[controls]]
+pad = "Triangle or R1"
+action = "Jump; Triangle goes back in the menus"
+
+[[controls]]
+pad = "L1, L2, R2 or Circle"
+action = "Use the power you picked up"
+
+[[controls]]
+pad = "Start"
+action = "Pause; skip a film"
+
 [[mods]]
 id = "mmr.hd-textures"
 name = "DualPass HD textures (from your disc)"
@@ -73,8 +101,8 @@ offline_only = false
 [[mods]]
 id = "mmr.widescreen"
 name = "Widescreen"
-text = "16:9 picture; online, the host's choice applies to everyone"
-since = ""
+text = "16:9 picture, whole since 0.5.0; online, the host's choice applies to everyone"
+since = "0.2.0"
 tested = "macOS"
 experimental = false
 offline_only = false
@@ -83,7 +111,7 @@ offline_only = false
 id = "mmr.cheats"
 name = "Cheats"
 text = "Optional cheats; online, the host's choice applies to everyone"
-since = ""
+since = "0.2.0"
 tested = ""
 experimental = false
 offline_only = false
@@ -97,6 +125,10 @@ area = "Boot, menus, races, Vs, movies, sound"
 state = "Works"
 
 [[status]]
+area = "Widescreen 16:9"
+state = "All 41 circuits looked at on macOS, two pictures each: no hole at the sides"
+
+[[status]]
 area = "Memory card: save and load"
 state = "Works"
 
@@ -106,4 +138,13 @@ state = "Two copies on one Mac"
 
 [[status]]
 area = "Eight players"
-state = "In the kits. Intro and menus checked with both multitaps on; a race with 6 to 8 players is not tested"
+state = "One button of each of the eight seats reaches the game, in the installed macOS kit; a race with 6 to 8 players is not tested"
+
+[[known_issues]]
+text = "On macOS and Linux, a Python older than 3.11 stops the setup with \"No module named 'tomli'\"."
+
+[[known_issues]]
+text = "Player 1 starts on the keyboard. Choose your controller in the launcher's PLAYER 1 tab."
+
+[[known_issues]]
+text = "Save states of an earlier version do not load in a new one. Save on the memory card before you update."

@@ -1,6 +1,6 @@
 {{ define "main" }}
 {{- /* the HD textures page: the difference first, then the method in pictures; the text and its shortcodes are in content/<lang>/hd-textures.md */ -}}
-{{ $games := slice }}{{ range slice "micro-machines-v3" "final-bout" "gta" }}{{ $games = $games | append (index hugo.Data.games .) }}{{ end }}{{ $first := index $games 0 }}
+{{ $games := slice }}{{ range slice "micro-machines-v3" "micro-maniacs" "final-bout" "gta" }}{{ $games = $games | append (index hugo.Data.games .) }}{{ end }}{{ $first := index $games 0 }}
 <article class="hdp">
 <section class="hdhero g-{{ $first.id }}">
   <div class="hh-txt"><div><p class="kick">DualPass HD</p><h1 data-px>{{ .Title }}</h1></div><p class="lead">{{ T "hdp_lead" }}</p></div>

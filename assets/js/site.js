@@ -85,7 +85,7 @@
       cur = n; var x = reel[n];
       x.setAttribute('aria-current', 'true');
       src = x.dataset.src; v.poster = x.dataset.poster; v.setAttribute('aria-label', x.firstChild.textContent.trim());
-      box.closest('.hero').className = 'hero g-' + x.dataset.id;
+      box.closest('.hero').className = 'hero g-' + x.dataset.id; box.classList.toggle('flat', 'flat' in x.dataset);
       if (!moving) { v.removeAttribute('src'); delete v.dataset.now; v.load(); }
       still(v.poster); go();
     }

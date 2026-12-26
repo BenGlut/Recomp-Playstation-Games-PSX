@@ -1,5 +1,5 @@
 ---
-source_sha: "bb018083c4ad"
+source_sha: "54c9631f8e80"
 title: "Faça o seu próprio port"
 description: "Para quem já programa: como estes projetos são feitos e como começar um para outro jogo."
 weight: 6
@@ -52,3 +52,4 @@ Os projetos são públicos. Cada um tem um arquivo `NOTES.md` que explica como o
 - [Grand Theft Auto](https://github.com/BenGlut/GrandTheftAutoRecomp)
 - [Micro Machines V3](https://github.com/BenGlut/MicroMachinesV3Recomp)
 - [Micro Maniacs](https://github.com/BenGlut/MicroManRecomp)
+- [Rayman](https://github.com/BenGlut/RaymanRecomp)

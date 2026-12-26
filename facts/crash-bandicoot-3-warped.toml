@@ -30,7 +30,7 @@ linux = ["cmake", "ninja", "python3 (3.11 or newer)", "gcc/g++ or clang"]
 [build]
 time = "a few minutes"
 memory = ""
-measured_on = "Mac mini M4: generate and build in under 2 minutes, from a project folder, not yet from a kit"
+measured_on = "MacBook (Apple M1): generate and build from the macOS kit in 2 min 24 s, with internet for two libraries"
 
 [systems]
 macos = "built"
@@ -60,11 +60,11 @@ state = "Run by test scripts on macOS, not played by a person"
 
 [[status]]
 area = "Saving and loading on the memory card"
-state = "Run by test scripts on macOS"
+state = "Run by test scripts on macOS, also with the macOS kit"
 
 [[status]]
 area = "Levels and bosses"
-state = "One level entered and ridden, none finished"
+state = "Toad Village finished by a script with save states and retries, not in one go; the others not finished"
 
 [[status]]
 area = "Speed"
@@ -79,4 +79,7 @@ area = "Controllers and sound, tried by a person"
 state = "Not tested"
 
 [[known_issues]]
-text = "No level has been finished in the tests yet."
+text = "Only one level, Toad Village, was finished in the tests, by a script with save states and retries."
+
+[[known_issues]]
+text = "The setup needs Python 3.11 or newer first on the PATH; the 3.9 that comes with macOS stops the build."

@@ -1,5 +1,5 @@
 ---
-source_sha: "bb018083c4ad"
+source_sha: "54c9631f8e80"
 title: "Créer votre propre portage"
 description: "Pour celles et ceux qui programment déjà : comment ces projets sont faits, et comment en commencer un pour un autre jeu."
 weight: 6
@@ -52,3 +52,4 @@ Les projets sont publics. Chacun a un fichier `NOTES.md` qui explique le fonctio
 - [Grand Theft Auto](https://github.com/BenGlut/GrandTheftAutoRecomp)
 - [Micro Machines V3](https://github.com/BenGlut/MicroMachinesV3Recomp)
 - [Micro Maniacs](https://github.com/BenGlut/MicroManRecomp)
+- [Rayman](https://github.com/BenGlut/RaymanRecomp)
