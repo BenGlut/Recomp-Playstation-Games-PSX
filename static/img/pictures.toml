@@ -40,13 +40,15 @@ pics = [
 ]
 
 [micro-maniacs]
-wall = "race2"
-credit = "Captured from Micro Maniacs Recompiled 0.2.0"
-pic = { name = "main", w = 960, h = 720, alt = "Two tiny runners race across a tiled floor among crumbs" }
-video = { w = 1280, h = 720, s = 6 }
+wall = "sandwich"
+compare = true
+credit = "Captured from Micro Maniacs Recompiled 0.5.0, HD textures and widescreen on"
+pic = { name = "main", w = 960, h = 540, alt = "A tiny runner crosses a sweet packet on a party table, next to an old photograph" }
+video = { w = 1280, h = 720, s = 8 }
 pics = [
-  { name = "race2", w = 960, h = 720, alt = "A race past a glass wall" },
-  { name = "win", w = 960, h = 720, alt = "A point won, with the runner in a circle" },
+  { name = "sandwich", w = 960, h = 540, alt = "The track passes a plate of sandwiches and a bottle" },
+  { name = "lace", w = 960, h = 540, alt = "A race over a lace cloth, beside a green jelly and a paper chain" },
+  { name = "drawing", w = 960, h = 540, alt = "A runner speeds past a child's drawing of a bee" },
   { name = "select", w = 960, h = 720, alt = "The character select screen" },
 ]
 
