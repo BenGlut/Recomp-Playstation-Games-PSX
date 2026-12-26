@@ -1,5 +1,5 @@
 ---
-source_sha: "fca8281cc2e6"
+source_sha: "bb018083c4ad"
 title: "Zrób własny port"
 description: "Dla osób, które już programują: jak powstają te projekty i jak zacząć własny dla innej gry."
 weight: 6
@@ -45,8 +45,9 @@ Nigdy nie edytuj wygenerowanego C. W tej kolejności:
 
 ## Przykłady do przeczytania
 
-Wszystkie cztery projekty są publiczne. Każdy ma plik `NOTES.md`, który wyjaśnia, jak działa jego gra.
+Wszystkie projekty są publiczne. Każdy ma plik `NOTES.md`, który wyjaśnia, jak działa jego gra.
 
+- [Crash Bandicoot 3 - Warped](https://github.com/BenGlut/CrashBandicoot3Recomp)
 - [Dragon Ball - Final Bout](https://github.com/BenGlut/DragonBallFinalBoutRecomp)
 - [Grand Theft Auto](https://github.com/BenGlut/GrandTheftAutoRecomp)
 - [Micro Machines V3](https://github.com/BenGlut/MicroMachinesV3Recomp)

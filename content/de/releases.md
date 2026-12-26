@@ -1,7 +1,7 @@
 ---
-source_sha: "bba201b26676"
+source_sha: "3ef45a1eda88"
 title: "Versionen"
-description: "Alle veröffentlichten Versionen der vier Spiele, die neueste zuerst."
+description: "Alle veröffentlichten Versionen aller Spiele, die neueste zuerst."
 weight: 5
 ---
 {{< releases >}}

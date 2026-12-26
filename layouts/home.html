@@ -1,14 +1,15 @@
 {{ define "main" }}
 {{ $games := partial "gamelist.html" . }}
-<section class="hero g-{{ (index $games 0).id }}">
-  {{ partial "stage.html" (dict "games" $games) }}
+{{ $films := slice }}{{ range $games }}{{ if .video }}{{ $films = $films | append . }}{{ end }}{{ end }}
+<section class="hero g-{{ (index $films 0).id }}">
+  {{ partial "stage.html" (dict "games" $films) }}
   <div class="over">
     <h1 data-px>{{ T "site_name" }}</h1>
     <p class="sub">{{ T "home_title" }}</p>
     <p class="lead">{{ T "home_lead" (dict "count" (len $games)) }}</p>
     <p class="go">{{ with site.GetPage "/get-started" }}<a class="btn main" href="{{ .RelPermalink }}">{{ T "cta_start" }}</a>{{ end }}<a class="btn" href="#games">{{ T "cta_games" }}</a></p>
   </div>
-  <ul class="reel" aria-label="{{ T "games_title" }}">{{ range $i, $g := $games }}<li class="g-{{ $g.id }}"><button type="button" data-id="{{ $g.id }}" data-src="{{ printf "video/%s" $g.id | relURL }}" data-poster="{{ printf "img/%s/poster.jpg" $g.id | relURL }}"{{ if eq $i 0 }} aria-current="true"{{ end }}>{{ $g.original }} <small>{{ $g.year }}</small></button></li>{{ end }}</ul>
+  <ul class="reel" aria-label="{{ T "games_title" }}">{{ range $i, $g := $films }}<li class="g-{{ $g.id }}"><button type="button" data-id="{{ $g.id }}" data-src="{{ printf "video/%s" $g.id | relURL }}" data-poster="{{ printf "img/%s/poster.jpg" $g.id | relURL }}"{{ if eq $i 0 }} aria-current="true"{{ end }}>{{ $g.original }} <small>{{ $g.year }}</small></button></li>{{ end }}</ul>
 </section>
 <aside class="own"><div class="wrap"><strong>{{ T "rule_title" }}.</strong> {{ T "rule_text" }}</div></aside>
 

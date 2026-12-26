@@ -1,5 +1,5 @@
 ---
-source_sha: "fca8281cc2e6"
+source_sha: "bb018083c4ad"
 title: "Сделать свой порт"
 description: "Для тех, кто уже программирует: как устроены эти проекты и как начать такой же для другой игры."
 weight: 6
@@ -45,8 +45,9 @@ weight: 6
 
 ## Примеры для чтения
 
-Все четыре проекта открыты. В каждом есть файл `NOTES.md`, который объясняет, как устроена игра.
+Все проекты открыты. В каждом есть файл `NOTES.md`, который объясняет, как устроена игра.
 
+- [Crash Bandicoot 3 - Warped](https://github.com/BenGlut/CrashBandicoot3Recomp)
 - [Dragon Ball - Final Bout](https://github.com/BenGlut/DragonBallFinalBoutRecomp)
 - [Grand Theft Auto](https://github.com/BenGlut/GrandTheftAutoRecomp)
 - [Micro Machines V3](https://github.com/BenGlut/MicroMachinesV3Recomp)

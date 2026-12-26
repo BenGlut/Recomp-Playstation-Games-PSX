@@ -8,7 +8,7 @@
 <p align="center"><b><a href="https://benglut.github.io/Recomp-Playstation-Games-PSX/">Open the website: benglut.github.io/Recomp-Playstation-Games-PSX</a></b><br>
 <a href="https://benglut.github.io/Recomp-Playstation-Games-PSX/">English</a> · <a href="https://benglut.github.io/Recomp-Playstation-Games-PSX/fr/">Français</a> · <a href="https://benglut.github.io/Recomp-Playstation-Games-PSX/de/">Deutsch</a> · <a href="https://benglut.github.io/Recomp-Playstation-Games-PSX/es/">Español</a> · <a href="https://benglut.github.io/Recomp-Playstation-Games-PSX/it/">Italiano</a></p>
 
-<p align="center"><img src="static/img/site/card.jpg" alt="The four games: a fight, a city from above, tiny cars on a table, tiny runners" width="720"></p>
+<p align="center"><img src="static/img/site/card.jpg" alt="Games of the site: a fight, a city from above, tiny cars on a table, tiny runners" width="720"></p>
 
 > [!IMPORTANT]
 > **You need your own copy of each game.** There is no game, no game data and no link to one here.
@@ -18,6 +18,7 @@
 | Game | Guide | Project | Version | Downloads |
 |---|---|---|---|---|
 | **Dragon Ball - Final Bout** (1997) | [Install and play](https://benglut.github.io/Recomp-Playstation-Games-PSX/games/final-bout/) | [DragonBallFinalBoutRecomp](https://github.com/BenGlut/DragonBallFinalBoutRecomp) | <img src="https://img.shields.io/github/v/release/BenGlut/DragonBallFinalBoutRecomp?label=" alt="latest version"> | <img src="https://img.shields.io/github/downloads/BenGlut/DragonBallFinalBoutRecomp/total?label=" alt="downloads"> |
+| **Crash Bandicoot 3 - Warped** (1998) | [Install and play](https://benglut.github.io/Recomp-Playstation-Games-PSX/games/crash-bandicoot-3-warped/) | [CrashBandicoot3Recomp](https://github.com/BenGlut/CrashBandicoot3Recomp) | <img src="https://img.shields.io/github/v/release/BenGlut/CrashBandicoot3Recomp?label=" alt="latest version"> | <img src="https://img.shields.io/github/downloads/BenGlut/CrashBandicoot3Recomp/total?label=" alt="downloads"> |
 | **Grand Theft Auto** (1997) | [Install and play](https://benglut.github.io/Recomp-Playstation-Games-PSX/games/gta/) | [GrandTheftAutoRecomp](https://github.com/BenGlut/GrandTheftAutoRecomp) | <img src="https://img.shields.io/github/v/release/BenGlut/GrandTheftAutoRecomp?label=" alt="latest version"> | <img src="https://img.shields.io/github/downloads/BenGlut/GrandTheftAutoRecomp/total?label=" alt="downloads"> |
 | **Micro Machines V3** (1997) | [Install and play](https://benglut.github.io/Recomp-Playstation-Games-PSX/games/micro-machines-v3/) | [MicroMachinesV3Recomp](https://github.com/BenGlut/MicroMachinesV3Recomp) | <img src="https://img.shields.io/github/v/release/BenGlut/MicroMachinesV3Recomp?label=" alt="latest version"> | <img src="https://img.shields.io/github/downloads/BenGlut/MicroMachinesV3Recomp/total?label=" alt="downloads"> |
 | **Micro Maniacs** (2000) | [Install and play](https://benglut.github.io/Recomp-Playstation-Games-PSX/games/micro-maniacs/) | [MicroManRecomp](https://github.com/BenGlut/MicroManRecomp) | <img src="https://img.shields.io/github/v/release/BenGlut/MicroManRecomp?label=" alt="latest version"> | <img src="https://img.shields.io/github/downloads/BenGlut/MicroManRecomp/total?label=" alt="downloads"> |

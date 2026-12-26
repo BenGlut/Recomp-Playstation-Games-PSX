@@ -8,6 +8,13 @@ accent = "#b4540a"
 accent_dark = "#f59a45"
 
 [[game]]
+id = "crash-bandicoot-3-warped"
+repo = "BenGlut/CrashBandicoot3Recomp"
+branch = "main"
+accent = "#b0271c"
+accent_dark = "#ff8f7e"
+
+[[game]]
 id = "gta"
 repo = "BenGlut/GrandTheftAutoRecomp"
 branch = "main"

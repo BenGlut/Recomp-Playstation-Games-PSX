@@ -1,5 +1,14 @@
 # Every picture and clip of the site: all are captures of the running ports, taken by the projects themselves.
 # w and h are the size of the -960 file; s is the length of the clip in seconds. "main" is the picture of the home page and of shared links; "wall" names the one at the top of the home page.
+[crash-bandicoot-3-warped]
+credit = "Captured from Crash Bandicoot 3 - Warped Recompiled, before its first release"
+pic = { name = "main", w = 960, h = 720, alt = "Coco rides a tiger towards a blue dragon on the Great Wall" }
+pics = [
+  { name = "wall", w = 960, h = 720, alt = "Coco and the tiger on the Great Wall, with a gate tower ahead" },
+  { name = "jump", w = 960, h = 720, alt = "The tiger leaps next to two crates with question marks" },
+  { name = "warp", w = 960, h = 720, alt = "Crash in the warp room, in front of the way into Orient Express" },
+]
+
 [final-bout]
 wall = "goku-cell"
 compare = true

@@ -6,6 +6,7 @@
 <h1>{{ T "i_title" (dict "original" $g.original "os" $osn) }}</h1>
 <p class="lead">{{ T "i_time" }}</p>
 {{ if eq (index $g.systems $os) "built" }}<p class="warn">{{ T "i_warn" (dict "os" $osn "issues" $issues) | markdownify }}</p>{{ end }}
+{{ if eq (index $g.systems $os) "untested" }}<p class="warn">{{ T "i_warn_untested" (dict "os" $osn "issues" $issues) | markdownify }}</p>{{ end }}
 <p class="other">{{ T "i_other" }}</p>{{ partial "osbuttons.html" $g }}
 <ol class="steps">
 <li id="download"><h2 class="ic">{{ partial "icon.html" "download" }}{{ T "i_s1" }}</h2>
@@ -22,7 +23,7 @@
   {{ else }}<p>{{ T "i_s3_linux" }}</p><ul>{{ range $g.tools.linux }}<li>{{ partial "gt.html" . }}</li>{{ end }}</ul>{{ end }}</li>
 <li id="build"><h2 class="ic">{{ partial "icon.html" "build" }}{{ T "i_s4" }}</h2>
   <ol><li>{{ T "i_s4_open" (dict "exe" $exe) | markdownify }}</li><li>{{ T "i_s4_bios" | markdownify }}</li><li>{{ T "i_s4_disc" | markdownify }}</li>
-  <li>{{ T "i_s4_go" (dict "time" (partial "gt.html" $g.build.time | plainify)) | markdownify }}{{ with $g.build.memory }} {{ T "i_s4_mem" (dict "memory" (partial "gt.html" . | plainify)) }}{{ end }}</li>
+  <li>{{ if $g.build.time }}{{ T "i_s4_go" (dict "time" (partial "gt.html" $g.build.time | plainify)) | markdownify }}{{ else }}{{ T "i_s4_go_nt" | markdownify }}{{ end }}{{ with $g.build.memory }} {{ T "i_s4_mem" (dict "memory" (partial "gt.html" . | plainify)) }}{{ end }}</li>
   <li>{{ T "i_s4_after" (dict "button" (delimit $g.after_build "**, **")) | markdownify }}</li></ol>
   <figure class="win">{{ partial "pic.html" (dict "id" "site" "name" "setup" "w" 960 "h" 1214 "alt" (T "i_shot") "sizes" "(min-width: 40rem) 30rem, 100vw") }}<figcaption aria-hidden="true">{{ T "i_shot" }}</figcaption></figure>
   <p class="see"><strong>{{ T "i_see" }}</strong> {{ T "i_s4_see" }}</p>

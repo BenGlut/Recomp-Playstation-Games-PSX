@@ -1,0 +1,82 @@
+# Facts for the public site. "played" = the game was played on that system; "built" = a kit was built and checked there; "untested" = neither.
+schema = 1
+id = "crash-bandicoot-3-warped"
+name = "Crash Bandicoot 3 - Warped Recompiled"
+original = "Crash Bandicoot 3 - Warped"
+year = 1998
+serial = "SCES-01420"
+region = "Europe (PAL)"
+languages = ["en", "fr", "de", "es", "it"]
+summary = "Warped on your computer, native code built from your own European disc."
+saves = "saves` / `build-release/saves"
+after_build = ["Confirm BIOS and Disc", "PLAY"]
+
+[image]
+cue = 1
+bin = 1
+chd = false
+note = ""
+
+[exe]
+macos = "Crash_Bandicoot_3_Warped"
+windows = "Crash_Bandicoot_3_Warped.exe"
+linux = "Crash_Bandicoot_3_Warped"
+
+[tools]
+macos = ["xcode-select --install", "brew install cmake ninja python"]
+windows = []
+linux = ["cmake", "ninja", "python3 (3.11 or newer)", "gcc/g++ or clang"]
+
+[build]
+time = "a few minutes"
+memory = ""
+measured_on = "Mac mini M4: generate and build in under 2 minutes, from a project folder, not yet from a kit"
+
+[systems]
+macos = "built"
+windows = "untested"
+linux = "untested"
+
+[hd]
+method = "none"
+switch = ""
+command = ""
+ai_pass = false
+time = ""
+size = ""
+needs = []
+
+[[adds]]
+id = "computer"
+text = "Warped as native code: a program of its own, not an emulator"
+
+[[adds]]
+id = "disc"
+text = "A free BIOS comes with the kit: no PlayStation BIOS is needed"
+
+[[status]]
+area = "Title menu, New Game, intro, warp room"
+state = "Run by test scripts on macOS, not played by a person"
+
+[[status]]
+area = "Saving and loading on the memory card"
+state = "Run by test scripts on macOS"
+
+[[status]]
+area = "Levels and bosses"
+state = "One level entered and ridden, none finished"
+
+[[status]]
+area = "Speed"
+state = "As on the console: 25 pictures a second"
+
+[[status]]
+area = "Languages other than English"
+state = "Not tested"
+
+[[status]]
+area = "Controllers and sound, tried by a person"
+state = "Not tested"
+
+[[known_issues]]
+text = "No level has been finished in the tests yet."

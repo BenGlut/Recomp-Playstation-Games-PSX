@@ -1,5 +1,5 @@
 ---
-source_sha: "fca8281cc2e6"
+source_sha: "bb018083c4ad"
 title: "自分で移植版を作る"
 description: "プログラミング経験者向け：これらのプロジェクトの作り方と、別のゲームで始める方法。"
 weight: 6
@@ -45,8 +45,9 @@ weight: 6
 
 ## 参考になる例
 
-4つのプロジェクトはすべて公開されています。それぞれに、ゲームの仕組みを説明した `NOTES.md` ファイルがあります。
+各プロジェクトはすべて公開されています。それぞれに、ゲームの仕組みを説明した `NOTES.md` ファイルがあります。
 
+- [Crash Bandicoot 3 - Warped](https://github.com/BenGlut/CrashBandicoot3Recomp)
 - [Dragon Ball - Final Bout](https://github.com/BenGlut/DragonBallFinalBoutRecomp)
 - [Grand Theft Auto](https://github.com/BenGlut/GrandTheftAutoRecomp)
 - [Micro Machines V3](https://github.com/BenGlut/MicroMachinesV3Recomp)

@@ -1,5 +1,5 @@
 ---
-source_sha: "fca8281cc2e6"
+source_sha: "bb018083c4ad"
 title: "Faça o seu próprio port"
 description: "Para quem já programa: como estes projetos são feitos e como começar um para outro jogo."
 weight: 6
@@ -45,8 +45,9 @@ O runtime tem um servidor de depuração: um script pode apertar botões, ler a 
 
 ## Exemplos para ler
 
-Os quatro projetos são públicos. Cada um tem um arquivo `NOTES.md` que explica como o jogo funciona.
+Os projetos são públicos. Cada um tem um arquivo `NOTES.md` que explica como o jogo funciona.
 
+- [Crash Bandicoot 3 - Warped](https://github.com/BenGlut/CrashBandicoot3Recomp)
 - [Dragon Ball - Final Bout](https://github.com/BenGlut/DragonBallFinalBoutRecomp)
 - [Grand Theft Auto](https://github.com/BenGlut/GrandTheftAutoRecomp)
 - [Micro Machines V3](https://github.com/BenGlut/MicroMachinesV3Recomp)
