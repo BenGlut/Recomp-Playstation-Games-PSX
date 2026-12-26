@@ -250,3 +250,5 @@
 "The main menu, with Crash on his stand" = "台の上にクラッシュがいるメインメニュー"
 "The choice of the eight characters" = "八人のキャラクターの選択画面"
 "The golden cup of the winner" = "勝者の金のカップ"
+"Thin black gaps can show in the ground far away (seen in Toad Village): the game itself leaves a triangle out at that distance. Not compared with a console." = "遠くの地面に細い黒いすき間が見えることがあります（Toad Village で確認）。その距離ではゲーム自体が三角形を 1 つ描かないためです。実機とは比較していません。"
+"French, German, Spanish and Italian: title menu and a new game up to the warp room, run by a script on macOS; their levels not run" = "フランス語、ドイツ語、スペイン語、イタリア語：タイトルメニューと、ワープルームまでの新しいゲームを macOS でスクリプトが実行。各言語のステージは未実行"
