@@ -1,5 +1,5 @@
 ---
-source_sha: "fca8281cc2e6"
+source_sha: "9b7b2881dfb3"
 title: "Crea il tuo port"
 description: "Per chi sa già programmare: come sono fatti questi progetti e come iniziarne uno per un altro gioco."
 weight: 6
@@ -45,9 +45,10 @@ Il runtime ha un server di debug: uno script può premere i tasti, leggere la me
 
 ## Esempi da leggere
 
-I quattro progetti sono pubblici. Ognuno ha un file `NOTES.md` che spiega come funziona il suo gioco.
+I progetti sono pubblici. Ognuno ha un file `NOTES.md` che spiega come funziona il suo gioco.
 
 - [Dragon Ball - Final Bout](https://github.com/BenGlut/DragonBallFinalBoutRecomp)
 - [Grand Theft Auto](https://github.com/BenGlut/GrandTheftAutoRecomp)
+- [Crash Bash](https://github.com/BenGlut/CrashBashRecomp)
 - [Micro Machines V3](https://github.com/BenGlut/MicroMachinesV3Recomp)
 - [Micro Maniacs](https://github.com/BenGlut/MicroManRecomp)

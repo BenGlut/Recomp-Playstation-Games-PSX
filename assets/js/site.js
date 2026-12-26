@@ -260,7 +260,8 @@
           setTimeout(next, 130);
         })();
       };
-      i.src = img ? img.currentSrc || img.src : host.querySelector('video').poster;
+      var v = host.querySelector('video'), s = img || host.querySelector('img');
+      i.src = v ? v.poster : s.currentSrc || s.src;
     }, '0px 0px -12% 0px');
   });
   // the list beside a long page follows the reading

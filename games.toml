@@ -15,6 +15,13 @@ accent = "#7a6200"
 accent_dark = "#e6c229"
 
 [[game]]
+id = "crash-bash"
+repo = "BenGlut/CrashBashRecomp"
+branch = "main"
+accent = "#a3196a"
+accent_dark = "#ff8ecb"
+
+[[game]]
 id = "micro-machines-v3"
 repo = "BenGlut/MicroMachinesV3Recomp"
 branch = "main"

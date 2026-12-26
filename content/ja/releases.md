@@ -1,7 +1,7 @@
 ---
-source_sha: "bba201b26676"
+source_sha: "3ef45a1eda88"
 title: "バージョン"
-description: "4つのゲームの公開済みバージョンを、新しい順にすべて掲載しています。"
+description: "すべてのゲームの公開済みバージョンを、新しい順に掲載しています。"
 weight: 5
 ---
 {{< releases >}}

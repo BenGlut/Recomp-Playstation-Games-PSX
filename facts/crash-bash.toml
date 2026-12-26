@@ -1,0 +1,74 @@
+schema = 1
+id = "crash-bash"
+name = "Crash Bash Recompiled"
+original = "Crash Bash"
+year = 2000
+serial = "SCES-02834"
+region = "Europe (PAL)"
+languages = ["en", "fr", "de", "es", "it"]
+summary = "The party game for four players, from your own European disc."
+saves = "saves` / `build-release/saves"
+after_build = ["Confirm BIOS and Disc", "PLAY"]
+
+[image]
+cue = 1
+bin = 1
+chd = false
+note = "Also the .sbi file made from the same disc, beside the .cue and with the same name: without it only Crate Crush runs."
+warning = "Adventure mode, Polar Push, Pogo Pandemonium and Ballistix need the .sbi file made from your own disc, and were not tested. Without it, Crate Crush runs."
+
+[exe]
+macos = "Crash_Bash"
+windows = "Crash_Bash.exe"
+linux = "Crash_Bash"
+
+[tools]
+macos = ["xcode-select --install", "brew install cmake ninja python"]
+windows = []
+linux = ["cmake", "ninja", "python3 (3.11 or newer)", "gcc/g++ or clang"]
+
+[build]
+time = ""
+memory = ""
+measured_on = ""
+
+[systems]
+macos = "untested"
+windows = "untested"
+linux = "untested"
+
+[hd]
+method = "none"
+switch = ""
+command = ""
+ai_pass = false
+time = ""
+size = ""
+needs = []
+
+[[adds]]
+id = "players"
+text = "Four players on a multitap, already plugged in: give each one a controller"
+
+[[adds]]
+id = "disc"
+text = "The free OpenBIOS is in the Crash Bash kit: no BIOS file to look for"
+
+[[status]]
+area = "Title screen, language, main menu"
+state = "Reached by a script on a Mac mini M4, in English and French"
+
+[[status]]
+area = "Crate Crush, four players on a multitap"
+state = "Played to the golden cup by a script on a Mac mini M4, 25 minutes at full speed; not played by a person yet"
+
+[[status]]
+area = "Adventure mode, Polar Push, Pogo Pandemonium, Ballistix"
+state = "Do not run without the disc's .sbi file; not tested with it"
+
+[[status]]
+area = "Saving and loading"
+state = "Not tested: only Adventure mode saves"
+
+[[known_issues]]
+text = "The disc is copy protected: without the .sbi file made from your own disc, only Crate Crush runs. The project does not provide this file."

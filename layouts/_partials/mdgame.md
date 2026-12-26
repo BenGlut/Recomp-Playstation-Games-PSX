@@ -1,5 +1,7 @@
 {{- $g := index hugo.Data.games .Params.game -}}
-{{ partial "gt.html" $g.summary | plainify }}
+{{ partial "gt.html" $g.summary | plainify }}{{ with $g.image.warning }}
+
+{{ partial "gt.html" . | plainify }}{{ end }}
 
 - {{ T "plate_serial" }}: {{ $g.serial }}, {{ partial "gt.html" $g.region | plainify }}, {{ partial "image.html" $g }}
 - {{ T "plate_version" }}: {{ or $g.live.version (T "plate_soon") }}{{ with $g.live.date }} ({{ . }}){{ end }}

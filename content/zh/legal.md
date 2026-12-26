@@ -1,5 +1,5 @@
 ---
-source_sha: "627102375407"
+source_sha: "0e85a6262c65"
 title: "法律与隐私"
 description: "这些项目包含什么、不包含什么，以及本站知道你的哪些信息：什么都不知道。"
 weight: 8
@@ -12,7 +12,7 @@ weight: 8
 
 ## 许可证
 
-为 Dragon Ball - Final Bout、Grand Theft Auto 和 Micro Machines V3 编写的文件采用 [PolyForm Noncommercial 1.0.0](https://polyformproject.org/licenses/noncommercial/1.0.0) 许可证：可以免费使用、研究和修改，但不能出售。Micro Maniacs 目前还没有许可证文件。其他人开发的工具仍遵循各自的许可证。
+为这些游戏编写的文件采用 [PolyForm Noncommercial 1.0.0](https://polyformproject.org/licenses/noncommercial/1.0.0) 许可证：可以免费使用、研究和修改，但不能出售。Micro Maniacs 例外：它目前还没有许可证文件。其他人开发的工具仍遵循各自的许可证。
 
 ## 隐私
 

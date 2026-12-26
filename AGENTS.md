@@ -1,6 +1,6 @@
 # Rules for this repository
 
-The public site of four game projects: https://benglut.github.io/Recomp-Playstation-Games-PSX/ . Players read it; many have never used a terminal. The four game
+The public site of the game projects: https://benglut.github.io/Recomp-Playstation-Games-PSX/ . Players read it; many have never used a terminal. The four game
 repositories are in English only; this site is their front door, in several languages.
 
 ## What goes where
