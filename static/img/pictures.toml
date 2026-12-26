@@ -37,12 +37,14 @@ pics = [
 ]
 
 [crash-bash]
-credit = "Captured from Crash Bash Recompiled, before its first release"
-pic = { name = "main", w = 960, h = 720, alt = "Four characters in a Crate Crush match, with TNT and Nitro crates and a purple blast" }
+flat = true
+credit = "Captured from Crash Bash Recompiled 0.1.0, internal resolution 4x"
+pic = { name = "main", w = 960, h = 720, alt = "Four characters fight with crates in the jungle" }
+video = { w = 1280, h = 720, s = 12 }
 pics = [
-  { name = "spin", w = 960, h = 720, alt = "Coco spins among TNT crates while the three others close in" },
-  { name = "blast", w = 960, h = 720, alt = "An explosion at the back of the arena during a four-player match" },
-  { name = "players", w = 960, h = 720, alt = "The character screen with four players, each with a number" },
+  { name = "menu", w = 960, h = 720, alt = "The main menu, with Crash on his stand" },
+  { name = "characters", w = 960, h = 720, alt = "The choice of the eight characters" },
+  { name = "cup", w = 960, h = 720, alt = "The golden cup of the winner" },
 ]
 
 [micro-machines-v3]
