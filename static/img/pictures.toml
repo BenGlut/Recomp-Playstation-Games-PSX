@@ -13,9 +13,9 @@ pics = [
 [final-bout]
 wall = "goku-cell"
 compare = true
-credit = "Captured from Dragon Ball - Final Bout Recompiled 0.1.0, 1280x960, HD textures on"
+credit = "Clips captured from Dragon Ball - Final Bout Recompiled 0.3.0, HD textures on, 60 pictures a second; other pictures from 0.1.0"
 pic = { name = "main", w = 960, h = 720, alt = "Trunks fires an energy beam at Gohan in a rocky desert" }
-video = { w = 1280, h = 720, s = 7 }
+video = { w = 1280, h = 720, s = 8 }
 pics = [
   { name = "pan-boo", w = 960, h = 720, alt = "Pan gathers her energy in front of Boo" },
   { name = "goku-cell", w = 960, h = 720, alt = "Young Goku and Cell exchange energy attacks" },
