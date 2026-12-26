@@ -1,5 +1,5 @@
 ---
-source_sha: "2b9a7a4df0ad"
+source_sha: "a44f68fb5e60"
 title: "自分で移植版を作る"
 description: "プログラミング経験者向け：これらのプロジェクトの作り方と、別のゲームで始める方法。"
 weight: 6
@@ -49,6 +49,7 @@ weight: 6
 
 - [Crash Bandicoot 3 - Warped](https://github.com/BenGlut/CrashBandicoot3Recomp)
 - [Dragon Ball - Final Bout](https://github.com/BenGlut/DragonBallFinalBoutRecomp)
+- [Gran Turismo 2](https://github.com/BenGlut/GranTurismo2Recomp)
 - [Grand Theft Auto](https://github.com/BenGlut/GrandTheftAutoRecomp)
 - [Crash Bash](https://github.com/BenGlut/CrashBashRecomp)
 - [Micro Machines V3](https://github.com/BenGlut/MicroMachinesV3Recomp)

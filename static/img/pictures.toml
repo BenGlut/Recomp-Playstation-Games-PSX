@@ -91,3 +91,15 @@ pics = [
 [site]
 credit = "The setup window of Dragon Ball - Final Bout Recompiled 0.1.0, after the disc was chosen"
 pics = [ { name = "setup", w = 960, h = 1214 } ]
+
+[gran-turismo-2]
+credit = "Captured from Gran Turismo 2 Recompiled 0.1.0, internal resolution 4x"
+pic = { name = "main", w = 960, h = 720, alt = "Six cars race on Tahiti Road, seen from behind a white Corvette" }
+video = { w = 1280, h = 720, s = 12 }
+pics = [
+  { name = "title", w = 960, h = 720, alt = "The title of the Gran Turismo Mode disc" },
+  { name = "map", w = 960, h = 720, alt = "The map of Gran Turismo Mode" },
+  { name = "car", w = 960, h = 720, alt = "A used car at the dealer, with its price" },
+  { name = "hill", w = 960, h = 720, alt = "The race goes up the hill" },
+  { name = "replay", w = 960, h = 720, alt = "The replay of a Sunday Cup race" },
+]

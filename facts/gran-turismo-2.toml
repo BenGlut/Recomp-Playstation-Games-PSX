@@ -1,0 +1,92 @@
+schema = 1
+id = "gran-turismo-2"
+name = "Gran Turismo 2 Recompiled"
+original = "Gran Turismo 2"
+year = 1999
+serial = "SCES-02380"   # disc 1, Arcade Mode; disc 2, Gran Turismo Mode, is SCES-12380 (its program: Gran_Turismo_2_GT_Mode)
+region = "Europe (PAL)"
+languages = ["en", "fr", "de", "es", "it"]
+summary = "Both discs of the driving game, Arcade Mode and Gran Turismo Mode, from your own copy."
+saves = "saves` / `build-release/saves"
+after_build = ["Confirm BIOS and Disc", "PLAY"]
+
+[image]
+cue = 1
+bin = 1
+chd = false
+note = "That is the Arcade Mode disc. For the Gran Turismo Mode disc (SCES-12380), open Gran_Turismo_2_GT_Mode instead in step 4. One disc is enough to play its own mode."
+
+[exe]
+macos = "Gran_Turismo_2_Arcade"
+windows = "Gran_Turismo_2_Arcade.exe"
+linux = "Gran_Turismo_2_Arcade"
+
+[tools]
+macos = ["xcode-select --install", "brew install cmake ninja python"]
+windows = []
+linux = ["cmake", "ninja", "python3 (3.11 or newer)", "gcc/g++ or clang"]
+
+[build]
+time = "about 2 minutes for each disc"
+memory = "up to 2.3 GB"
+measured_on = "Apple Silicon Mac (M4)"
+
+[systems]
+macos = "played"
+windows = "built"
+linux = "built"
+
+[hd]
+method = "none"
+switch = ""
+command = ""
+ai_pass = false
+time = ""
+size = ""
+needs = []
+
+[[adds]]
+id = "disc"
+text = "One kit for both discs, and the free OpenBIOS is in it: no BIOS file to look for"
+
+[[controls]]
+pad = "D-pad"
+action = "Steer; move the pointer on the map"
+
+[[controls]]
+pad = "Cross"
+action = "Accelerate; choose in the menus"
+
+[[controls]]
+pad = "Square"
+action = "Brake"
+
+[[controls]]
+pad = "Triangle"
+action = "Reverse; go back in the menus"
+
+[[controls]]
+pad = "R1"
+action = "Change the view"
+
+[[controls]]
+pad = "L1"
+action = "Look behind"
+
+[[controls]]
+pad = "Start"
+action = "Pause"
+
+[[status]]
+area = "Arcade Mode"
+state = "30 minutes of races on one course by a script, on an Apple M4"
+
+[[status]]
+area = "Gran Turismo Mode"
+state = "A car bought, licence test B-1, a Sunday Cup race, saved and loaded again, by a script, on an Apple M4"
+
+[[known_issues]]
+text = "No person has played it yet: only test scripts."
+
+[[known_issues]]
+text = "Races show 25 pictures a second, as on the console."

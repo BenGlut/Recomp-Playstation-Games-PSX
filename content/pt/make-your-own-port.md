@@ -1,5 +1,5 @@
 ---
-source_sha: "2b9a7a4df0ad"
+source_sha: "a44f68fb5e60"
 title: "Faça o seu próprio port"
 description: "Para quem já programa: como estes projetos são feitos e como começar um para outro jogo."
 weight: 6
@@ -49,6 +49,7 @@ Os projetos são públicos. Cada um tem um arquivo `NOTES.md` que explica como o
 
 - [Crash Bandicoot 3 - Warped](https://github.com/BenGlut/CrashBandicoot3Recomp)
 - [Dragon Ball - Final Bout](https://github.com/BenGlut/DragonBallFinalBoutRecomp)
+- [Gran Turismo 2](https://github.com/BenGlut/GranTurismo2Recomp)
 - [Grand Theft Auto](https://github.com/BenGlut/GrandTheftAutoRecomp)
 - [Crash Bash](https://github.com/BenGlut/CrashBashRecomp)
 - [Micro Machines V3](https://github.com/BenGlut/MicroMachinesV3Recomp)
