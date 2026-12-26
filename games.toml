@@ -27,3 +27,10 @@ repo = "BenGlut/MicroManRecomp"
 branch = "official-psxrecomp"
 accent = "#3650b8"
 accent_dark = "#93a8ff"
+
+[[game]]
+id = "rayman"
+repo = "BenGlut/RaymanRecomp"
+branch = "main"
+accent = "#7a2fc0"
+accent_dark = "#cf9bff"

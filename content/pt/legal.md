@@ -1,5 +1,5 @@
 ---
-source_sha: "627102375407"
+source_sha: "0e85a6262c65"
 title: "Aviso legal e privacidade"
 description: "O que estes projetos contêm, o que não contêm, e o que este site sabe sobre você: nada."
 weight: 8
@@ -12,7 +12,7 @@ Nenhum jogo é distribuído aqui: nem código, nem imagem, nem som, nem imagem d
 
 ## As licenças
 
-Os arquivos escritos para Dragon Ball - Final Bout, Grand Theft Auto e Micro Machines V3 estão sob a licença [PolyForm Noncommercial 1.0.0](https://polyformproject.org/licenses/noncommercial/1.0.0): você pode usar, estudar e modificar, mas não vender. Micro Maniacs ainda não tem arquivo de licença. As ferramentas de outras pessoas mantêm as próprias licenças.
+Os arquivos escritos para estes jogos estão sob a licença [PolyForm Noncommercial 1.0.0](https://polyformproject.org/licenses/noncommercial/1.0.0): você pode usar, estudar e modificar, mas não vender. A exceção é Micro Maniacs: ainda não tem arquivo de licença. As ferramentas de outras pessoas mantêm as próprias licenças.
 
 ## Privacidade
 

@@ -8,7 +8,7 @@
 <p align="center"><b><a href="https://benglut.github.io/Recomp-Playstation-Games-PSX/">Open the website: benglut.github.io/Recomp-Playstation-Games-PSX</a></b><br>
 <a href="https://benglut.github.io/Recomp-Playstation-Games-PSX/">English</a> · <a href="https://benglut.github.io/Recomp-Playstation-Games-PSX/fr/">Français</a> · <a href="https://benglut.github.io/Recomp-Playstation-Games-PSX/de/">Deutsch</a> · <a href="https://benglut.github.io/Recomp-Playstation-Games-PSX/es/">Español</a> · <a href="https://benglut.github.io/Recomp-Playstation-Games-PSX/it/">Italiano</a></p>
 
-<p align="center"><img src="static/img/site/card.jpg" alt="The four games: a fight, a city from above, tiny cars on a table, tiny runners" width="720"></p>
+<p align="center"><img src="static/img/site/card.jpg" alt="Games of the site: a fight, a city from above, tiny cars on a table, tiny runners" width="720"></p>
 
 > [!IMPORTANT]
 > **You need your own copy of each game.** There is no game, no game data and no link to one here.
@@ -21,6 +21,7 @@
 | **Grand Theft Auto** (1997) | [Install and play](https://benglut.github.io/Recomp-Playstation-Games-PSX/games/gta/) | [GrandTheftAutoRecomp](https://github.com/BenGlut/GrandTheftAutoRecomp) | <img src="https://img.shields.io/github/v/release/BenGlut/GrandTheftAutoRecomp?label=" alt="latest version"> | <img src="https://img.shields.io/github/downloads/BenGlut/GrandTheftAutoRecomp/total?label=" alt="downloads"> |
 | **Micro Machines V3** (1997) | [Install and play](https://benglut.github.io/Recomp-Playstation-Games-PSX/games/micro-machines-v3/) | [MicroMachinesV3Recomp](https://github.com/BenGlut/MicroMachinesV3Recomp) | <img src="https://img.shields.io/github/v/release/BenGlut/MicroMachinesV3Recomp?label=" alt="latest version"> | <img src="https://img.shields.io/github/downloads/BenGlut/MicroMachinesV3Recomp/total?label=" alt="downloads"> |
 | **Micro Maniacs** (2000) | [Install and play](https://benglut.github.io/Recomp-Playstation-Games-PSX/games/micro-maniacs/) | [MicroManRecomp](https://github.com/BenGlut/MicroManRecomp) | <img src="https://img.shields.io/github/v/release/BenGlut/MicroManRecomp?label=" alt="latest version"> | <img src="https://img.shields.io/github/downloads/BenGlut/MicroManRecomp/total?label=" alt="downloads"> |
+| **Rayman** (1995) | [Install and play](https://benglut.github.io/Recomp-Playstation-Games-PSX/games/rayman/) | [RaymanRecomp](https://github.com/BenGlut/RaymanRecomp) | <img src="https://img.shields.io/github/v/release/BenGlut/RaymanRecomp?label=" alt="latest version"> | <img src="https://img.shields.io/github/downloads/BenGlut/RaymanRecomp/total?label=" alt="downloads"> |
 
 New to this? [Get started](https://benglut.github.io/Recomp-Playstation-Games-PSX/get-started/) takes you from the disc to the game in four steps.
 Programmers: [make your own port](https://benglut.github.io/Recomp-Playstation-Games-PSX/make-your-own-port/).

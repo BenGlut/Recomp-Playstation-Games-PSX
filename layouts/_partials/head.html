@@ -28,7 +28,7 @@
 <meta property="og:image:type" content="image/jpeg">
 <meta property="og:image:width" content="1200">
 <meta property="og:image:height" content="630">
-<meta property="og:image:alt" content="{{ if .Params.card }}{{ T "x_hd_alt" (dict "name" "Micro Machines V3") }}{{ else }}{{ T "card_alt" (dict "name" $what) }}{{ end }}">
+<meta property="og:image:alt" content="{{ if .Params.card }}{{ T "x_hd_alt" (dict "name" "Micro Machines V3") }}{{ else }}{{ $key := "card_alt" }}{{ with .Params.game }}{{ if not (index hugo.Data.games .).video }}{{ $key = "card_alt_still" }}{{ end }}{{ end }}{{ T $key (dict "name" $what) }}{{ end }}">
 {{ range .Translations }}<meta property="og:locale:alternate" content="{{ index $loc .Language.Name }}">
 {{ end -}}
 <meta name="twitter:card" content="summary_large_image">

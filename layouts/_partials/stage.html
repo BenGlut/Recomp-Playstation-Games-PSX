@@ -1,8 +1,12 @@
 {{- /* dict games (one or more), page: a moving picture with a line to drag: console resolution on one side, the port on the other */ -}}
 {{- $g := index .games 0 -}}
+{{ if not $g.video -}}
+<div class="screen"><img src="{{ printf "img/%s/poster.jpg" $g.id | relURL }}" width="1280" height="720" alt="{{ partial "gt.html" $g.pic.alt | plainify }}" fetchpriority="high"></div>
+{{- else -}}
 <div class="screen" data-stage>
   <video muted playsinline preload="none" poster="{{ printf "img/%s/poster.jpg" $g.id | relURL }}" width="1280" height="720" aria-label="{{ $g.original }}"></video>
   <canvas width="320" height="180" aria-hidden="true"></canvas>
   <input type="range" min="0" max="100" value="58" step="0.1" aria-label="{{ T "stage_slide" }}" hidden>
   <span class="cap a" aria-hidden="true">{{ T "stage_left" }}</span><span class="cap b" aria-hidden="true">{{ T "stage_right" }}</span>
 </div>
+{{- end }}

@@ -50,6 +50,15 @@ pics = [
   { name = "select", w = 960, h = 720, alt = "The character select screen" },
 ]
 
+[rayman]
+credit = "Captured from Rayman Recompiled, before its first release"
+pic = { name = "main", w = 960, h = 720, alt = "Rayman runs through the first level, near a red flower and blue orbs" }
+pics = [
+  { name = "level", w = 960, h = 720, alt = "Rayman near the start of the first level, beside a wooden hand holding a blue orb" },
+  { name = "map", w = 960, h = 720, alt = "The world map, with Pink Plant Woods in the Dream Forest" },
+  { name = "files", w = 960, h = 720, alt = "The menu where a saved game is chosen" },
+]
+
 # the site's own pictures; their alternative text is the caption in i18n (i_shot)
 # img/site/hd-<id>.jpg, video/hd-<id>.mp4 and card-hd.jpg: the same moment of play captured twice, with the original textures and with the HD pack.
 # img/hd/tex-*.webp: a few textures at each stage of the HD tool, as illustrations of the method (strips of 3 or 4 cells, thumbs = their small pictures).

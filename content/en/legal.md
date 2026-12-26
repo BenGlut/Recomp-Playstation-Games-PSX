@@ -11,7 +11,7 @@ No game is distributed here: no code, picture, sound or disc image, and no link 
 
 ## The licences
 
-The files written for Dragon Ball - Final Bout, Grand Theft Auto and Micro Machines V3 are under the [PolyForm Noncommercial 1.0.0](https://polyformproject.org/licenses/noncommercial/1.0.0) licence: free to use, study and change, but not to sell. Micro Maniacs has no licence file yet. The tools of other people keep their own licences.
+The files written for these games are under the [PolyForm Noncommercial 1.0.0](https://polyformproject.org/licenses/noncommercial/1.0.0) licence: free to use, study and change, but not to sell. Micro Maniacs is the exception: it has no licence file yet. The tools of other people keep their own licences.
 
 ## Privacy
 

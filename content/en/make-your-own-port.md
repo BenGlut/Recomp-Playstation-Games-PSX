@@ -44,9 +44,10 @@ The runtime has a debug server: a script can press buttons, read the memory and 
 
 ## Examples to read
 
-The four projects are public. Each has a `NOTES.md` file that explains how its game works.
+The projects are public. Each has a `NOTES.md` file that explains how its game works.
 
 - [Dragon Ball - Final Bout](https://github.com/BenGlut/DragonBallFinalBoutRecomp)
 - [Grand Theft Auto](https://github.com/BenGlut/GrandTheftAutoRecomp)
 - [Micro Machines V3](https://github.com/BenGlut/MicroMachinesV3Recomp)
 - [Micro Maniacs](https://github.com/BenGlut/MicroManRecomp)
+- [Rayman](https://github.com/BenGlut/RaymanRecomp)

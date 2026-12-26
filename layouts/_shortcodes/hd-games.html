@@ -1,7 +1,7 @@
 {{- /* which game has what, from the facts of each game */ -}}
 <div class="hdgames">{{ range partial "gamelist.html" . }}{{ $g := . }}{{ $page := site.GetPage (printf "/games/%s" .id) }}
-<article class="hdgame g-{{ .id }}">{{ if eq .hd.method "none" }}<span class="badge off">{{ T "hdp_g_soon" }}</span><h3><a href="{{ $page.RelPermalink }}">{{ .original }}</a></h3><p>{{ T "hdp_g_none" }}</p>
+{{ if ne .hd.method "none" }}<article class="hdgame g-{{ .id }}">{{ if eq .hd.method "none" }}<span class="badge off">{{ T "hdp_g_soon" }}</span><h3><a href="{{ $page.RelPermalink }}">{{ .original }}</a></h3><p>{{ T "hdp_g_none" }}</p>
 {{ else }}<span class="badge">{{ if .hd.ai_pass }}DualPass HD{{ else }}{{ T "hd_one_pass" }}{{ end }}</span><h3><a href="{{ $page.RelPermalink }}">{{ .original }}</a></h3>
 <ul><li>{{ partial "icon.html" (cond (eq .hd.method "switch") "switch" "command") }}<span>{{ T (printf "hd_%s" .hd.method) }}</span></li><li>{{ partial "icon.html" "built" }}<span><span class="vh">{{ T "col_time" }}: </span>{{ partial "gt.html" .hd.time }}</span></li>{{ with .hd.size }}<li>{{ partial "icon.html" "size" }}<span><span class="vh">{{ T "col_size" }}: </span>{{ partial "gt.html" . }}</span></li>{{ end }}</ul>
-<p class="more"><a href="{{ $page.RelPermalink }}#hd">{{ T "hdp_g_link" (dict "name" .original) }}</a></p>{{ end }}</article>{{ end }}
+<p class="more"><a href="{{ $page.RelPermalink }}#hd">{{ T "hdp_g_link" (dict "name" .original) }}</a></p>{{ end }}</article>{{ end }}{{ end }}
 </div>

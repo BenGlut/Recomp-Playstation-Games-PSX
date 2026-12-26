@@ -1,5 +1,5 @@
 ---
-source_sha: "fca8281cc2e6"
+source_sha: "e6431b7ca17a"
 title: "制作你自己的移植版"
 description: "写给已经会编程的人：这些项目是怎么做出来的，以及如何为另一款游戏开始移植。"
 weight: 6
@@ -45,9 +45,10 @@ weight: 6
 
 ## 可以参考的例子
 
-这四个项目都是公开的。每个项目都有一个 `NOTES.md` 文件，解释它的游戏是如何运作的。
+这这些项目都是公开的。每个项目都有一个 `NOTES.md` 文件，解释它的游戏是如何运作的。
 
 - [Dragon Ball - Final Bout](https://github.com/BenGlut/DragonBallFinalBoutRecomp)
 - [Grand Theft Auto](https://github.com/BenGlut/GrandTheftAutoRecomp)
 - [Micro Machines V3](https://github.com/BenGlut/MicroMachinesV3Recomp)
 - [Micro Maniacs](https://github.com/BenGlut/MicroManRecomp)
+- [Rayman](https://github.com/BenGlut/RaymanRecomp)
