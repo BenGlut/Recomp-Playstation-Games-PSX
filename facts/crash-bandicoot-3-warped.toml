@@ -33,7 +33,7 @@ memory = ""
 measured_on = "MacBook (Apple M1): generate and build from the macOS kit in 2 min 24 s, with internet for two libraries"
 
 [systems]
-macos = "built"
+macos = "played"
 windows = "untested"
 linux = "untested"
 
