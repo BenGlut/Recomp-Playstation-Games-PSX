@@ -13,9 +13,9 @@ pics = [
 [final-bout]
 wall = "goku-cell"
 compare = true
-credit = "Captured from Dragon Ball - Final Bout Recompiled 0.1.0, 1280x960, HD textures on"
+credit = "Clips captured from Dragon Ball - Final Bout Recompiled 0.3.0, HD textures on, 60 pictures a second; other pictures from 0.1.0"
 pic = { name = "main", w = 960, h = 720, alt = "Trunks fires an energy beam at Gohan in a rocky desert" }
-video = { w = 1280, h = 720, s = 7 }
+video = { w = 1280, h = 720, s = 8 }
 pics = [
   { name = "pan-boo", w = 960, h = 720, alt = "Pan gathers her energy in front of Boo" },
   { name = "goku-cell", w = 960, h = 720, alt = "Young Goku and Cell exchange energy attacks" },
@@ -38,7 +38,8 @@ pics = [
 
 [crash-bash]
 flat = true
-credit = "Captured from Crash Bash Recompiled 0.1.0, internal resolution 4x"
+compare = true
+credit = "Clip and first picture captured from Crash Bash Recompiled 0.2.0, HD textures on; other pictures from 0.1.0"
 pic = { name = "main", w = 960, h = 720, alt = "Four characters fight with crates in the jungle" }
 video = { w = 1280, h = 720, s = 12 }
 pics = [
@@ -75,10 +76,10 @@ pics = [
 ]
 
 [rayman]
-credit = "Clip captured from Rayman Recompiled 0.1.0; pictures from just before its first release"
+compare = true
+credit = "Clip captured from Rayman Recompiled 0.2.0 with its HD textures; pictures from just before its first release"
 pic = { name = "main", w = 960, h = 720, alt = "Rayman runs through the first level, near a red flower and blue orbs" }
-video = { w = 1280, h = 720, s = 6 }
-flat = true   # drawn dot for dot like the console, so the film has no line to drag; remove it with the HD pack
+video = { w = 1280, h = 720, s = 12 }
 pics = [
   { name = "level", w = 960, h = 720, alt = "Rayman near the start of the first level, beside a wooden hand holding a blue orb" },
   { name = "map", w = 960, h = 720, alt = "The world map, with Pink Plant Woods in the Dream Forest" },
@@ -102,4 +103,16 @@ pics = [
   { name = "flame", w = 960, h = 720, alt = "Spyro breathes fire" },
   { name = "stone-hill", w = 960, h = 720, alt = "Spyro and the dragonfly Sparx in Stone Hill" },
   { name = "fairy", w = 960, h = 720, alt = "The fairy offers to save the game" },
+]
+
+[gran-turismo-2]
+credit = "Captured from Gran Turismo 2 Recompiled 0.1.0, internal resolution 4x"
+pic = { name = "main", w = 960, h = 720, alt = "Six cars race on Tahiti Road, seen from behind a white Corvette" }
+video = { w = 1280, h = 720, s = 12 }
+pics = [
+  { name = "title", w = 960, h = 720, alt = "The title of the Gran Turismo Mode disc" },
+  { name = "map", w = 960, h = 720, alt = "The map of Gran Turismo Mode" },
+  { name = "car", w = 960, h = 720, alt = "A used car at the dealer, with its price" },
+  { name = "hill", w = 960, h = 720, alt = "The race goes up the hill" },
+  { name = "replay", w = 960, h = 720, alt = "The replay of a Sunday Cup race" },
 ]

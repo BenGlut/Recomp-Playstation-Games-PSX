@@ -1,5 +1,5 @@
 ---
-source_sha: "8d25d145abed"
+source_sha: "ad8da66da214"
 title: "Hilfe"
 description: "Lösungen für häufige Probleme mit diesen PS1-Portierungen: beschädigte App unter macOS, abgelehnte Disc, abgebrochener Bau, keine Musik, fehlende HD-Texturen oder Spielstände."
 weight: 4
@@ -37,11 +37,19 @@ Wiederholen Sie den Schritt „Bauwerkzeuge installieren“ aus Ihrer Anleitung 
 
 Schließen Sie große Programme und versuchen Sie es noch einmal: Das Bauen braucht Arbeitsspeicher. Bricht es an derselben Stelle ab, melden Sie das Problem mit den zuletzt angezeigten Zeilen.
 
+### Das Bauen bricht mit „No module named 'tomli'“ ab
+
+Die Einrichtung hat ein zu altes Python gefunden. Installieren Sie Version 3.11 oder neuer, auf einem Mac mit `brew install python`. Öffnen Sie ein neues Terminal-Fenster und starten Sie das Programm des Spiels von dort.
+
 ## Im Spiel
 
 ### Keine Musik in Grand Theft Auto
 
 Die Radiosender sind die Dateien 2 bis 11 Ihres Disc-Abbilds. Eine davon fehlt oder wurde umbenannt.
+
+### Crash Bash schließt sich, wenn ich ein Spiel wähle
+
+Die Disc ist kopiergeschützt. Der Abenteuermodus und die meisten kleinen Spiele brauchen eine `.sbi`-Datei aus Ihrer eigenen Disc, neben der `.cue` und mit demselben Namen. Ohne sie läuft nur Crate Crush. Wir stellen diese Datei nicht bereit.
 
 ### Die ersten Minuten sind langsamer
 

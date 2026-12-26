@@ -65,6 +65,25 @@ def live(game):
     return out
 
 
+def cover(game):
+    """docs/hd-coverage.json of the game's repository: of the textured shapes drawn, how many found their HD picture. Rounded down, so 100 means all."""
+    try:
+        c = json.loads(get('https://raw.githubusercontent.com/%s/%s/docs/hd-coverage.json' % (game['repo'], game['branch']), raw=True))
+    except (urllib.error.URLError, TimeoutError):
+        return {}
+    part = lambda hit, all_: hit * 1000 // all_ / 10
+    s = [v for v in c['scenes'].values() if v[1]]
+    return {'percent': part(sum(v[0] for v in s), sum(v[1] for v in s)), 'lowest': min(part(*v) for v in s), 'scenes': len(s), 'version': c['version']}
+
+
+def upstream():
+    """the changes of BenGlut that are part of the tools now"""
+    q = 'https://api.github.com/search/issues?q=type:pr+is:merged+author:BenGlut+org:RetroPortingToolKit&sort=created&order=desc&per_page=100'
+    r = get(q)
+    last = [{'title': i['title'], 'url': i['html_url'], 'date': i['closed_at'][:10]} for i in r['items'] if not re.match(r'(README|Tests?|deps)\b', i['title'])]
+    return {'count': r['total_count'], 'last': last[:6]}
+
+
 def write(path, obj):
     path.parent.mkdir(parents=True, exist_ok=True)
     path.write_text(json.dumps(obj, ensure_ascii=False, indent=1, sort_keys=True) + '\n')
@@ -83,15 +102,21 @@ def main():
             print('::warning::%s: release API failed (%s), using the facts of the live site' % (c['id'], e))
             previous = previous or get(SITE + '/data/games.json')
             g['live'] = previous['games'][c['id']]['live']
-        g.update(repo=c['repo'], **pics[c['id']])
+        g.update(repo=c['repo'], cover=cover(c), **pics[c['id']])
         for k in OPTIONAL:
             g.setdefault(k, [])
         games[c['id']] = g
     now = datetime.datetime.now(datetime.timezone.utc).strftime('%Y-%m-%dT%H:%M:%SZ')
     rel = sorted(({'game': g['original'], **r} for g in games.values() for r in g['live']['releases']), key=lambda r: r['date'], reverse=True)
+    try:
+        up = upstream()
+    except (urllib.error.URLError, TimeoutError, KeyError) as e:
+        print('::warning::search API failed (%s), using the count of the live site' % e)
+        previous = previous or get(SITE + '/data/games.json')
+        up = previous.get('upstream', {})
     write(ROOT / 'data/games.json', games)
-    write(ROOT / 'data/site.json', {'order': [c['id'] for c in conf], 'checked': now, 'releases': rel})
-    write(ROOT / 'static/data/games.json', {'schema': 1, 'checked': now, 'site': SITE + '/', 'games': games})
+    write(ROOT / 'data/site.json', {'order': [c['id'] for c in conf], 'checked': now, 'releases': rel, 'upstream': up})
+    write(ROOT / 'static/data/games.json', {'schema': 1, 'checked': now, 'site': SITE + '/', 'upstream': up, 'games': games})
     langs = list(tomllib.loads((ROOT / 'hugo.toml').read_text())['languages'])
     offers, text = {}, {}
     for l in langs:

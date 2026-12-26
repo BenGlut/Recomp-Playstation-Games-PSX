@@ -1,5 +1,5 @@
 ---
-source_sha: "8d25d145abed"
+source_sha: "ad8da66da214"
 title: "Pomoc"
 description: "Rozwiązania typowych problemów z tymi portami gier z PS1: uszkodzona aplikacja w macOS, odrzucona płyta, przerwane budowanie, brak muzyki, brak tekstur HD albo zapisów."
 weight: 4
@@ -37,11 +37,19 @@ Wykonaj jeszcze raz krok „Zainstaluj narzędzia do budowania” ze swojego por
 
 Zamknij ciężkie programy i spróbuj ponownie: budowanie potrzebuje pamięci. Jeśli zatrzyma się w tym samym miejscu, wyślij zgłoszenie z ostatnimi wyświetlonymi liniami.
 
+### Budowanie zatrzymuje się z komunikatem „No module named 'tomli'”
+
+Instalator znalazł zbyt starego Pythona. Zainstaluj wersję 3.11 lub nowszą, na Macu poleceniem `brew install python`. Otwórz nowe okno Terminala i uruchom z niego program gry.
+
 ## W grze
 
 ### Brak muzyki w Grand Theft Auto
 
 Stacje radiowe to pliki od 2 do 11 w obrazie twojej płyty. Jednego z nich brakuje albo zmieniono jego nazwę.
+
+### Crash Bash zamyka się, gdy wybieram grę
+
+Jego płyta ma zabezpieczenie przed kopiowaniem. Tryb przygody i większość minigier wymagają pliku `.sbi` zrobionego z twojej własnej płyty, obok pliku `.cue` i o tej samej nazwie. Bez niego działa tylko Crate Crush. Nie udostępniamy tego pliku.
 
 ### Pierwsze minuty są wolniejsze
 

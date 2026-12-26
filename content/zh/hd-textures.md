@@ -1,5 +1,5 @@
 ---
-source_sha: "d9cf89146507"
+source_sha: "901fbb255a30"
 title: "高清纹理"
 description: "PlayStation（PS1）游戏的高清纹理：每张图片放大 4 倍，分两遍处理，先 Scale2x，再 Real-ESRGAN。在你的电脑上用你自己的光盘制作。"
 layout: hd
@@ -9,7 +9,7 @@ weight: 2
 ---
 ## 什么是 DualPass HD {#dualpass}
 
-DualPass HD 是我们为 PlayStation（PS1）游戏制作高清纹理的方法。它把游戏里的每张图片加宽 4 倍、加高 4 倍，也就是像素变成 16 倍，分两遍完成。第 1 遍是 Scale2x，一条简单的规则，把锯齿状的边缘变圆滑，不会凭空添加任何东西。第 2 遍是 [Real-ESRGAN](https://github.com/xinntao/Real-ESRGAN)，一个 AI 模型，把这张干净的图片变平滑。纹理包由你自己的电脑用你自己的光盘制作。
+DualPass HD 是我们为 PlayStation（PS1）游戏制作高清纹理的方法。它把游戏里的图片加宽 4 倍、加高 4 倍，也就是像素变成 16 倍，分两遍完成。第 1 遍是 Scale2x，一条简单的规则，把锯齿状的边缘变圆滑，不会凭空添加任何东西。第 2 遍是 [Real-ESRGAN](https://github.com/xinntao/Real-ESRGAN)，一个 AI 模型，把这张干净的图片变平滑。纹理包由你自己的电脑用你自己的光盘制作。
 
 {{< hd-pipeline >}}
 
@@ -35,7 +35,13 @@ PlayStation 的纹理非常小：一个字母可能只有 6 个像素宽。让 A
 
 {{< hd-games >}}
 
-Micro Machines V3、Dragon Ball - Final Bout 和 Micro Maniacs 使用 DualPass HD。Grand Theft Auto 只处理一遍，这一遍是专门为它的美术素材做的。
+Grand Theft Auto 只处理一遍，这一遍是专门为它的美术素材做的。列表中的其他游戏都使用 DualPass HD。
+
+## 每个游戏有多少画面是高清 {#count}
+
+脚本运行游戏时，游戏会统计它绘制的每个带纹理的图形，以及其中有多少找到了高清图片。下面是每个游戏的结果。
+
+{{< hd-count >}}
 
 ## 如何启用 {#on}
 
@@ -58,6 +64,7 @@ Micro Machines V3、Dragon Ball - Final Bout 和 Micro Maniacs 使用 DualPass H
 - 高清纹理包让原来的图案更大、更干净。它不会重画图案。第 2 遍的 AI 会做平滑处理，可能改变极小的细节：一颗牙齿、一颗铆钉、颗粒感。
 - 只涂了一种纯色的表面没有纹理：纹理包不会改变它。
 - 游戏里的影片不是纹理：它们保持原样。
+- 有些图片在光盘上不是以纹理形式存放的：全屏图片、Rayman 的远景、Micro Machines V3 中物体的影子。它们也保持原样。
 - 游戏运行时才生成的一组颜色（比如淡入淡出或高亮）使用第 1 遍的图片。
 - 如果显卡无法运行第 2 遍，就只使用第 1 遍。
 

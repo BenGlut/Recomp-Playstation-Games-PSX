@@ -1,5 +1,5 @@
 ---
-source_sha: "8d25d145abed"
+source_sha: "ad8da66da214"
 title: "Ajuda"
 description: "Soluções para os problemas mais comuns destes ports de PS1: app danificado no macOS, disco recusado, a compilação para, não há música, faltam texturas HD ou saves."
 weight: 4
@@ -37,11 +37,19 @@ Refaça o passo “Instale as ferramentas de compilação” do seu guia e depoi
 
 Feche os programas pesados e tente de novo: a compilação precisa de memória. Se ela for interrompida no mesmo ponto, abra um relato com as últimas linhas mostradas.
 
+### A compilação para com "No module named 'tomli'"
+
+A instalação encontrou um Python antigo demais. Instale a versão 3.11 ou mais nova, no Mac com `brew install python`. Abra uma nova janela do Terminal e inicie o programa do jogo a partir dela.
+
 ## No jogo
 
 ### Grand Theft Auto está sem música
 
 As estações de rádio são os arquivos 2 a 11 da imagem do seu disco. Um deles está faltando ou foi renomeado.
+
+### Crash Bash fecha quando escolho um jogo
+
+O disco tem proteção contra cópia. O modo Aventura e a maioria dos minijogos precisam de um arquivo `.sbi` feito a partir do seu próprio disco, ao lado do `.cue` e com o mesmo nome. Sem ele, só Crate Crush funciona. Nós não fornecemos esse arquivo.
 
 ### Os primeiros minutos são mais lentos
 

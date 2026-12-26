@@ -16,7 +16,7 @@ These come from the launcher, in **Settings**. Not every game was tested with ev
 - **Internal resolution.** The scenes are drawn with more dots, so edges are sharper. 4x suits most screens.
 - **Texture filtering and anti-aliasing.** Softer surfaces, fewer staircase edges. A matter of taste.
 - **Controllers.** Any usual controller works. Choose it for each player in the launcher.
-- **More than two players.** Turn on **Multitap** in the input settings, then give each player a controller. Micro Machines V3 was tested with eight.
+- **More than two players.** Turn on **Multitap** in the input settings, then give each player a controller. Micro Machines V3 was tested with eight. In Crash Bash it is already on.
 - **Save states.** They keep the exact moment, beside the normal saves on the memory card. They can stop working after an update, so save on the memory card too.
 - **Netplay.** Play together over the internet. Experimental; Micro Maniacs and Micro Machines V3 were tried with two copies running on one computer.
 

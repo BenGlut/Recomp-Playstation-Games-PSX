@@ -1,5 +1,5 @@
 ---
-source_sha: "d9cf89146507"
+source_sha: "901fbb255a30"
 title: "Texturas HD"
 description: "Texturas HD para jogos de PlayStation (PS1): cada imagem 4 vezes maior, em duas passadas, Scale2x e depois Real-ESRGAN. Feitas no seu computador, a partir do seu disco."
 layout: hd
@@ -9,7 +9,7 @@ weight: 2
 ---
 ## O que é o DualPass HD {#dualpass}
 
-O DualPass HD é o nosso método para fazer texturas HD para jogos de PlayStation (PS1). Ele deixa cada imagem do jogo 4 vezes mais larga e 4 vezes mais alta, ou seja, 16 vezes mais pontos, em duas passadas. A passada 1 é o Scale2x, uma regra simples que arredonda as bordas serrilhadas e não inventa nada. A passada 2 é o [Real-ESRGAN](https://github.com/xinntao/Real-ESRGAN), um modelo de IA que suaviza essa imagem limpa. Quem faz o pacote é o seu próprio computador, a partir do seu próprio disco.
+O DualPass HD é o nosso método para fazer texturas HD para jogos de PlayStation (PS1). Ele deixa as imagens do jogo 4 vezes mais largas e 4 vezes mais altas, ou seja, 16 vezes mais pontos, em duas passadas. A passada 1 é o Scale2x, uma regra simples que arredonda as bordas serrilhadas e não inventa nada. A passada 2 é o [Real-ESRGAN](https://github.com/xinntao/Real-ESRGAN), um modelo de IA que suaviza essa imagem limpa. Quem faz o pacote é o seu próprio computador, a partir do seu próprio disco.
 
 {{< hd-pipeline >}}
 
@@ -35,7 +35,13 @@ Ampliar não basta: o jogo ainda precisa aceitar as novas imagens, e os ladrilho
 
 {{< hd-games >}}
 
-Micro Machines V3, Dragon Ball - Final Bout e Micro Maniacs usam o DualPass HD. Grand Theft Auto usa uma só passada, feita para a arte do próprio jogo.
+Grand Theft Auto usa uma só passada, feita para a arte do próprio jogo. Os outros jogos desta lista usam o DualPass HD.
+
+## Quanto de cada jogo está em HD {#count}
+
+Enquanto um script joga, o jogo conta cada forma com textura que desenha e quantas encontraram a sua imagem HD. Este é o resultado, jogo por jogo.
+
+{{< hd-count >}}
 
 ## Ative as texturas {#on}
 
@@ -58,6 +64,7 @@ O jogo usa um pacote por vez. Não compartilhamos nenhum pacote: um pacote feito
 - Um pacote HD deixa os desenhos originais maiores e mais limpos. Ele não redesenha nada. A IA da passada 2 suaviza e pode mudar um detalhe muito pequeno: um dente, um rebite, a granulação.
 - Uma superfície pintada de uma única cor lisa não tem textura: um pacote não muda essa superfície.
 - Os vídeos de um jogo não são texturas: eles ficam como estão.
+- Algumas imagens não estão guardadas como texturas no disco: as imagens de tela cheia, os fundos distantes de Rayman, as sombras dos objetos em Micro Machines V3. Elas também ficam como estão.
 - Um conjunto de cores que o jogo só cria enquanto está rodando, como um esmaecimento ou um destaque, usa a imagem da passada 1.
 - Sem uma placa de vídeo capaz de fazer a passada 2, só a passada 1 é usada.
 

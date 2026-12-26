@@ -8,7 +8,7 @@ weight: 2
 ---
 ## What DualPass HD is {#dualpass}
 
-DualPass HD is our method to make HD textures for PlayStation (PS1) games. It makes every picture of the game 4 times wider and 4 times taller, so 16 times more dots, in two passes. Pass 1 is Scale2x, a simple rule that rounds the staircase edges and invents nothing. Pass 2 is [Real-ESRGAN](https://github.com/xinntao/Real-ESRGAN), an AI model that smooths that clean picture. Your own computer makes the pack, from your own disc.
+DualPass HD is our method to make HD textures for PlayStation (PS1) games. It makes the pictures of the game 4 times wider and 4 times taller, so 16 times more dots, in two passes. Pass 1 is Scale2x, a simple rule that rounds the staircase edges and invents nothing. Pass 2 is [Real-ESRGAN](https://github.com/xinntao/Real-ESRGAN), an AI model that smooths that clean picture. Your own computer makes the pack, from your own disc.
 
 {{< hd-pipeline >}}
 
@@ -34,7 +34,13 @@ Enlarging is not enough: the game must still accept the new pictures, and tiles 
 
 {{< hd-games >}}
 
-Micro Machines V3, Dragon Ball - Final Bout and Micro Maniacs use DualPass HD. Grand Theft Auto uses one pass only, made for its own artwork.
+Grand Theft Auto uses one pass only, made for its own artwork. The other games of this list use DualPass HD.
+
+## How much of each game is in HD {#count}
+
+While a script plays, the game counts every textured shape it draws, and how many of them found their HD picture. Here is the result, game by game.
+
+{{< hd-count >}}
 
 ## Turn it on {#on}
 
@@ -57,6 +63,7 @@ The game uses one pack at a time. We share no pack: a pack made from your disc h
 - An HD pack makes the original drawings larger and cleaner. It does not redraw them. The AI of pass 2 smooths, and can change a very small detail: a tooth, a stud, grain.
 - A surface painted in one flat colour has no texture: a pack does not change it.
 - The movies of a game are not textures: they stay as they are.
+- Some pictures are not stored as textures on the disc: full-screen pictures, the far backdrops of Rayman, the shadows of objects in Micro Machines V3. They stay as they are too.
 - A set of colours that the game only makes while it runs, such as a fade or a highlight, uses the picture of pass 1.
 - Without a graphics card that can run pass 2, pass 1 is used alone.
 

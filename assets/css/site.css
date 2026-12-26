@@ -141,6 +141,13 @@ main>section.wrap{padding-block:clamp(4rem,8vw,7.5rem)}
 .track i{--c:#f59a45;position:absolute;inset:0 auto auto 0;inline-size:28px;block-size:16px;background:var(--c);box-shadow:inset -9px 0 0 #0b0a0f55,6px 0 0 -3px var(--c);offset-path:inset(33px round 6rem);offset-anchor:center;animation:lap calc(6s + var(--n)*.03s) linear infinite;animation-delay:calc(var(--n)*-.72s)}
 .track i:nth-of-type(2n){--c:#e6c229}.track i:nth-of-type(3n){--c:#5fce93}.track i:nth-of-type(4n){--c:#93a8ff}.track i:nth-of-type(5n){--c:#ff7d8f}.track i:nth-of-type(7n){--c:#e9e7f0}
 @keyframes lap{to{offset-distance:100%}}
+.x-fps{margin-block:0 4.5rem}
+.fps{background:var(--card);border:1px solid var(--line);padding:1.6rem;display:grid;gap:1.6rem;min-inline-size:0}
+.fps .lane p{flex-wrap:wrap;gap:0 1rem}
+.air{block-size:4.5rem;background:var(--bg);border:1px solid var(--line);container-type:inline-size;overflow:hidden}
+.air i{display:block;inline-size:4.5rem;block-size:100%;background:radial-gradient(circle,#fff 0 22%,var(--acc) 40%,transparent 68%);animation:shot 1.2s steps(30) infinite alternate}
+.air .f60{animation-timing-function:steps(72)}
+@keyframes shot{to{transform:translateX(calc(100cqi - 100%))}}
 /* home: how a disc becomes a program */
 .made{position:relative;overflow:hidden;background:#0b0a0f;color:#f1eff5;--fg:#f1eff5;--bg:#0b0a0f;--mut:#aaa5b6;--line:#2c2936;--card:#15131b;--acc:#f1eff5;border-block:1px solid var(--line);padding-block:clamp(4rem,8vw,7.5rem)}
 .made .wrap{position:relative}
@@ -254,6 +261,7 @@ footer{border-block-start:1px solid var(--line);padding:2.2rem var(--in) 3rem;co
  .games{grid-template-columns:1fr 1fr}
  .pair{grid-template-columns:1fr 1fr;gap:2.5rem}
  .x-hd{grid-template-columns:minmax(0,2.2fr) minmax(0,1fr);gap:2.5rem}
+ .x-fps{grid-template-columns:minmax(0,1.6fr) minmax(0,1fr);gap:2.5rem}
  .x-eight{grid-template-columns:minmax(0,1.2fr) minmax(0,1fr);gap:2.5rem}
  .how{grid-template-columns:repeat(3,1fr)}
  .faq>div,.last{grid-template-columns:1fr 1fr}
@@ -270,11 +278,13 @@ footer{border-block-start:1px solid var(--line);padding:2.2rem var(--in) 3rem;co
  .toc a{line-height:1.3}
 }
 @media (max-width:67.99rem){
+ html{scroll-padding-block-start:7.5rem}
  .top{flex-wrap:wrap}
  .top nav{order:3;flex-basis:100%;overflow-x:auto}
  .top nav ul{flex-wrap:nowrap}
 }
 @media (max-width:47.99rem){
+ html{scroll-padding-block-start:1rem}
  .top{position:static}
  .hero{display:flex;flex-direction:column}
  .hero .screen{order:1;block-size:auto;min-block-size:0;aspect-ratio:4/3}
@@ -292,6 +302,6 @@ footer{border-block-start:1px solid var(--line);padding:2.2rem var(--in) 3rem;co
  .steps>li::after{display:none}
  .race{aspect-ratio:auto}
 }
-.still .track i,.still .regs .hit{animation-play-state:paused}
+.still .track i,.still .air i,.still .regs .hit{animation-play-state:paused}
 @media (prefers-reduced-motion:reduce){*{scroll-behavior:auto!important;transition:none!important}}
 @media (prefers-reduced-motion:no-preference){html{scroll-behavior:smooth}}

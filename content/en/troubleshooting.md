@@ -36,11 +36,19 @@ Do the step "Install the build tools" of your guide again, then start the setup 
 
 Close heavy programs and try again: the build needs memory. If it stops at the same place, open a report with the last lines shown.
 
+### The build stops with "No module named 'tomli'"
+
+The setup found a Python that is too old. Install version 3.11 or newer, on a Mac with `brew install python`. Open a new Terminal window, then start the game's program from it.
+
 ## In the game
 
 ### No music in Grand Theft Auto
 
 The radio stations are the files 2 to 11 of your disc image. One of them is missing or was renamed.
+
+### Crash Bash closes when I choose a game
+
+Its disc is copy protected. Adventure mode and most of the small games need a `.sbi` file made from your own disc, beside the `.cue` and with the same name. Without it, only Crate Crush runs. We do not provide this file.
 
 ### The first minutes are slower
 

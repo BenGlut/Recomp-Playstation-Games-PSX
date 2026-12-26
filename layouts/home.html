@@ -24,6 +24,9 @@
       <button type="button" class="btn" hidden>{{ T "x_load_again" }}</button></div>
     <div class="txt"><h3>{{ T "x_load_t" }}</h3><p>{{ T "x_load" }}</p></div></article>
   </div>
+  <article class="x x-fps g-final-bout"><div class="fps" aria-hidden="true">{{ range slice (slice "x_fps_a" 25) (slice "x_fps_b" 60) }}
+      <div class="lane"><p>{{ T (index . 0) }} <output>{{ T "x_fps_n" (dict "n" (index . 1)) }}</output></p><div class="air"><i class="f{{ index . 1 }}"></i></div></div>{{ end }}</div>
+    <div class="txt"><h3>{{ T "x_fps_t" }}</h3><p>{{ T "x_fps" }}</p><p><a href="{{ (site.GetPage "/games/final-bout").RelPermalink }}">Dragon Ball - Final Bout</a></p></div></article>
   <article class="x x-eight"><div class="track" aria-hidden="true">{{ range seq 0 7 }}<i style="--n:{{ . }}"></i>{{ end }}<b>8</b></div>
     <div class="txt"><h3>{{ T "x_eight_t" }}</h3><p>{{ T "x_eight" }}</p>{{ with site.GetPage "/mods" }}<p><a href="{{ .RelPermalink }}">{{ T "x_mods" }}</a></p>{{ end }}</div></article>
 </section>

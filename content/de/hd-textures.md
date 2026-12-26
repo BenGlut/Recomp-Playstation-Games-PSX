@@ -1,5 +1,5 @@
 ---
-source_sha: "d9cf89146507"
+source_sha: "901fbb255a30"
 title: "HD-Texturen"
 description: "HD-Texturen für PlayStation-Spiele (PS1): jedes Bild 4-mal so groß, in zwei Durchgängen, erst Scale2x, dann Real-ESRGAN. Auf Ihrem Computer aus Ihrer Disc gemacht."
 layout: hd
@@ -9,7 +9,7 @@ weight: 2
 ---
 ## Was DualPass HD ist {#dualpass}
 
-DualPass HD ist unsere Methode, HD-Texturen für PlayStation-Spiele (PS1) zu erzeugen. Sie macht jedes Bild des Spiels 4-mal so breit und 4-mal so hoch, also 16-mal so viele Punkte, in zwei Durchgängen. Durchgang 1 ist Scale2x, eine einfache Regel, die die Treppenkanten abrundet und nichts erfindet. Durchgang 2 ist [Real-ESRGAN](https://github.com/xinntao/Real-ESRGAN), ein KI-Modell, das dieses saubere Bild glättet. Das Paket erstellt Ihr eigener Computer, aus Ihrer eigenen Disc.
+DualPass HD ist unsere Methode, HD-Texturen für PlayStation-Spiele (PS1) zu erzeugen. Sie macht die Bilder des Spiels 4-mal so breit und 4-mal so hoch, also 16-mal so viele Punkte, in zwei Durchgängen. Durchgang 1 ist Scale2x, eine einfache Regel, die die Treppenkanten abrundet und nichts erfindet. Durchgang 2 ist [Real-ESRGAN](https://github.com/xinntao/Real-ESRGAN), ein KI-Modell, das dieses saubere Bild glättet. Das Paket erstellt Ihr eigener Computer, aus Ihrer eigenen Disc.
 
 {{< hd-pipeline >}}
 
@@ -35,7 +35,13 @@ Vergrößern allein genügt nicht: Das Spiel muss die neuen Bilder noch annehmen
 
 {{< hd-games >}}
 
-Micro Machines V3, Dragon Ball - Final Bout und Micro Maniacs nutzen DualPass HD. Grand Theft Auto nutzt nur einen Durchgang, der auf seine Grafik abgestimmt ist.
+Grand Theft Auto nutzt nur einen Durchgang, der auf seine Grafik abgestimmt ist. Die anderen Spiele dieser Liste nutzen DualPass HD.
+
+## Wie viel von jedem Spiel in HD ist {#count}
+
+Während ein Skript spielt, zählt das Spiel jede gezeichnete Form mit Textur und wie viele davon ihr HD-Bild gefunden haben. Hier ist das Ergebnis, Spiel für Spiel.
+
+{{< hd-count >}}
 
 ## So schalten Sie sie ein {#on}
 
@@ -58,6 +64,7 @@ Das Spiel nutzt immer nur ein Paket. Wir geben keine Pakete weiter: Ein Paket au
 - Ein HD-Paket macht die Originalzeichnungen größer und sauberer. Es zeichnet sie nicht neu. Die KI in Durchgang 2 glättet und kann dabei ein sehr kleines Detail verändern: einen Zahn, eine Niete, Körnung.
 - Eine Fläche in einer einzigen Farbe hat keine Textur: Ein Paket ändert sie nicht.
 - Die Filme eines Spiels sind keine Texturen: Sie bleiben, wie sie sind.
+- Manche Bilder liegen nicht als Texturen auf der Disc: Vollbilder, die fernen Hintergründe von Rayman, die Schatten der Gegenstände in Micro Machines V3. Auch sie bleiben, wie sie sind.
 - Ein Farbsatz, den das Spiel erst beim Spielen erzeugt, etwa beim Ausblenden oder Hervorheben, nutzt das Bild aus Durchgang 1.
 - Ohne eine Grafikkarte, die Durchgang 2 ausführen kann, wird nur Durchgang 1 verwendet.
 

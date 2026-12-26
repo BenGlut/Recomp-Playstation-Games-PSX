@@ -15,6 +15,13 @@ accent = "#b0271c"
 accent_dark = "#ff8f7e"
 
 [[game]]
+id = "gran-turismo-2"
+repo = "BenGlut/GranTurismo2Recomp"
+branch = "main"
+accent = "#48566e"
+accent_dark = "#c5cfdf"
+
+[[game]]
 id = "gta"
 repo = "BenGlut/GrandTheftAutoRecomp"
 branch = "main"

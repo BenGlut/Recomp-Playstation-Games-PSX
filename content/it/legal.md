@@ -1,5 +1,5 @@
 ---
-source_sha: "0e85a6262c65"
+source_sha: "6bf9770c61ef"
 title: "Note legali e privacy"
 description: "Cosa contengono questi progetti, cosa non contengono e cosa sa di te questo sito: niente."
 weight: 8
@@ -12,7 +12,7 @@ Qui non viene distribuito nessun gioco: né codice, né immagini, né suoni, né
 
 ## Le licenze
 
-I file scritti per questi giochi sono sotto licenza [PolyForm Noncommercial 1.0.0](https://polyformproject.org/licenses/noncommercial/1.0.0): puoi usarli, studiarli e modificarli liberamente, ma non venderli. Fa eccezione Micro Maniacs: non ha ancora un file di licenza. Gli strumenti realizzati da altri mantengono le proprie licenze.
+I file scritti per questi giochi sono sotto licenza [PolyForm Noncommercial 1.0.0](https://polyformproject.org/licenses/noncommercial/1.0.0): puoi usarli, studiarli e modificarli liberamente, ma non venderli. Gli strumenti realizzati da altri mantengono le proprie licenze.
 
 ## Privacy
 

@@ -1,5 +1,5 @@
 ---
-source_sha: "d107e00926b3"
+source_sha: "97cf45dcd973"
 title: "Sobre"
 description: "Quem faz estes projetos, por quê, e com o trabalho de quem."
 weight: 7
@@ -16,6 +16,12 @@ Eles são gratuitos, o código-fonte é público e ninguém ganha dinheiro com e
 - [OpenBIOS](https://github.com/grumpycoders/pcsx-redux), do projeto PCSX-Redux: a BIOS livre que vem em todos os kits.
 - [Real-ESRGAN](https://github.com/xinntao/Real-ESRGAN), de Xintao Wang e colaboradores: a segunda passada das texturas HD.
 - As pessoas que fizeram os jogos originais.
+
+## O que devolvemos {#upstream}
+
+O que consertamos para um jogo muitas vezes ajuda todos os outros. Por isso enviamos ao [psxrecomp](https://github.com/RetroPortingToolKit/psxrecomp) e ao [recomp-ui](https://github.com/RetroPortingToolKit/recomp-ui), as ferramentas com que todos estes jogos são feitos, e testamos as mudanças que outras pessoas propõem.
+
+{{< upstream >}}
 
 ## Ajude os projetos
 
