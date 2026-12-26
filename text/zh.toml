@@ -124,7 +124,6 @@
 "Three camera distances, changed with Select during a race" = "三种镜头距离，比赛中按 Select 切换"
 "Three secret groups bring 13 more tracks, once ROCK HARD is won" = "赢下 ROCK HARD 之后，三个隐藏组别会带来另外 13 条赛道"
 "Every Challenge group is raced as a points cup" = "每个 Challenge（挑战）组别都以积分杯赛的形式进行"
-"Menus in English, French, Italian and Spanish are slower for about two minutes on the first start." = "第一次启动时，英语、法语、意大利语和西班牙语菜单会有大约两分钟比较慢。"
 "High Frame Rate can leave marks around fast edges and add a little delay to the controls." = "High Frame Rate 可能会在快速移动的边缘留下痕迹，并让操作略有延迟。"
 "For more than two players, turn on Multitap in Settings > General > Input." = "两人以上同玩时，请在 Settings > General > Input（设置 > 常规 > 输入）中打开 Multitap（多人分插器）。"
 "Intro, menus and races, in five languages" = "开场、菜单和比赛，五种语言"
@@ -218,3 +217,5 @@
 "Crash jumps beside a goat loaded with fruit, in front of the tents of Toad Village" = "克拉什在驮着水果的山羊旁跳起，背后是 Toad Village 的帐篷"
 "Crash runs past a pond towards the tents of Toad Village" = "克拉什沿着池塘跑向 Toad Village 的帐篷"
 "Crash beside a checkpoint crate and a pit" = "克拉什站在检查点箱子和深坑旁"
+"The menu with its original pictures on the left and in HD on the right" = "菜单画面：左边是原始图像，右边是高清图像"
+"After a new install, the first menus and races can be slower while the game compiles them in the background." = "全新安装后，最初的菜单和比赛可能较慢，因为游戏正在后台编译它们。"

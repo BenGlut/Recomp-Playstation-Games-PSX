@@ -107,7 +107,6 @@
 "Three camera distances, changed with Select during a race" = "Trois distances de caméra, à changer avec Select pendant la course"
 "Three secret groups bring 13 more tracks, once ROCK HARD is won" = "Trois groupes secrets apportent 13 circuits de plus, une fois ROCK HARD gagné"
 "Every Challenge group is raced as a points cup" = "Chaque groupe du mode Challenge se joue comme une coupe aux points"
-"Menus in English, French, Italian and Spanish are slower for about two minutes on the first start." = "Les menus en anglais, français, italien et espagnol sont plus lents pendant environ deux minutes au premier démarrage."
 "Intro, menus and races, in five languages" = "Introduction, menus et courses, en cinq langues"
 "Eight players with eight real controllers" = "Huit joueurs avec huit vraies manettes"
 "Netplay" = "Jeu en ligne"
@@ -218,3 +217,5 @@
 "Crash jumps beside a goat loaded with fruit, in front of the tents of Toad Village" = "Crash saute à côté d'une chèvre chargée de fruits, devant les tentes de Toad Village"
 "Crash runs past a pond towards the tents of Toad Village" = "Crash court le long d'un étang vers les tentes de Toad Village"
 "Crash beside a checkpoint crate and a pit" = "Crash à côté d'une caisse de point de contrôle et d'un trou"
+"The menu with its original pictures on the left and in HD on the right" = "Le menu, avec ses images d'origine à gauche et en HD à droite"
+"After a new install, the first menus and races can be slower while the game compiles them in the background." = "Après une installation, les premiers menus et les premières courses peuvent être plus lents, le temps que le jeu les compile en arrière-plan."

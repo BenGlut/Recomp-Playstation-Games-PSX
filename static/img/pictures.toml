@@ -39,10 +39,11 @@ pics = [
 [micro-machines-v3]
 wall = "billiards"
 compare = true
-credit = "Clips captured from Micro Machines V3 Recompiled 0.11.2, HD textures, widescreen and High Frame Rate on; pictures from 0.10.0"
+credit = "Clips and the menu picture captured from Micro Machines V3 Recompiled 0.11.4, HD textures, widescreen and High Frame Rate on; other pictures from 0.10.0"
 pic = { name = "main", w = 960, h = 540, alt = "Tiny cars race between peas, carrots and a spoon on a dinner table" }
 video = { w = 1280, h = 720, s = 8 }
 pics = [
+  { name = "menu", w = 960, h = 540, alt = "The menu with its original pictures on the left and in HD on the right" },
   { name = "desk", w = 960, h = 540, alt = "A race across an office desk" },
   { name = "pond", w = 960, h = 540, alt = "Boats race on a garden pond" },
   { name = "billiards", w = 960, h = 540, alt = "Cars along the edge of a billiard table" },

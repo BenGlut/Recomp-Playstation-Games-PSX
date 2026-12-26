@@ -124,7 +124,6 @@
 "Three camera distances, changed with Select during a race" = "Trzy odległości kamery, zmieniane przyciskiem Select podczas wyścigu"
 "Three secret groups bring 13 more tracks, once ROCK HARD is won" = "Trzy sekretne grupy dodają 13 kolejnych tras, gdy wygrasz ROCK HARD"
 "Every Challenge group is raced as a points cup" = "Każda grupa trybu Challenge staje się pucharem na punkty"
-"Menus in English, French, Italian and Spanish are slower for about two minutes on the first start." = "Przy pierwszym uruchomieniu menu po angielsku, francusku, włosku i hiszpańsku działają wolniej przez około dwie minuty."
 "High Frame Rate can leave marks around fast edges and add a little delay to the controls." = "High Frame Rate może zostawiać ślady wokół szybko poruszających się krawędzi i dodawać niewielkie opóźnienie sterowania."
 "For more than two players, turn on Multitap in Settings > General > Input." = "Dla więcej niż dwóch graczy włącz Multitap w Settings > General > Input (ustawienia > ogólne > sterowanie)."
 "Intro, menus and races, in five languages" = "Intro, menu i wyścigi, w pięciu językach"
@@ -218,3 +217,5 @@
 "Crash jumps beside a goat loaded with fruit, in front of the tents of Toad Village" = "Crash skacze obok kozy obładowanej owocami, przed namiotami Toad Village"
 "Crash runs past a pond towards the tents of Toad Village" = "Crash biegnie obok stawu w stronę namiotów Toad Village"
 "Crash beside a checkpoint crate and a pit" = "Crash obok skrzynki punktu kontrolnego i dołu"
+"The menu with its original pictures on the left and in HD on the right" = "Menu: po lewej z oryginalnymi obrazami, po prawej w HD"
+"After a new install, the first menus and races can be slower while the game compiles them in the background." = "Po nowej instalacji pierwsze menu i wyścigi mogą działać wolniej, gdy gra kompiluje je w tle."

@@ -124,7 +124,6 @@
 "Three camera distances, changed with Select during a race" = "カメラの距離は3段階。レース中にSelectボタンで切り替え"
 "Three secret groups bring 13 more tracks, once ROCK HARD is won" = "ROCK HARDに勝つと、3つの隠しグループで13コースが加わる"
 "Every Challenge group is raced as a points cup" = "Challengeの各グループを、ポイント制のカップ戦として走る"
-"Menus in English, French, Italian and Spanish are slower for about two minutes on the first start." = "英語、フランス語、イタリア語、スペイン語のメニューは、最初の起動時に約2分間、動作が遅くなります。"
 "High Frame Rate can leave marks around fast edges and add a little delay to the controls." = "High Frame Rateを使うと、速く動くものの輪郭に跡が残ったり、操作がわずかに遅れたりすることがあります。"
 "For more than two players, turn on Multitap in Settings > General > Input." = "3人以上で遊ぶには、Settings > General > Input（設定 > 一般 > 入力）でMultitap（マルチタップ）をオンにしてください。"
 "Intro, menus and races, in five languages" = "イントロ、メニュー、レース（5言語）"
@@ -218,3 +217,5 @@
 "Crash jumps beside a goat loaded with fruit, in front of the tents of Toad Village" = "Toad Villageのテントの前、果物を積んだヤギの横でジャンプするクラッシュ"
 "Crash runs past a pond towards the tents of Toad Village" = "池のそばをToad Villageのテントへ走るクラッシュ"
 "Crash beside a checkpoint crate and a pit" = "チェックポイントの箱と穴の横にいるクラッシュ"
+"The menu with its original pictures on the left and in HD on the right" = "メニュー画面。左は元の画像、右はHD"
+"After a new install, the first menus and races can be slower while the game compiles them in the background." = "新しくインストールした直後は、ゲームがバックグラウンドでコンパイルしている間、最初のメニューやレースが遅くなることがあります。"
