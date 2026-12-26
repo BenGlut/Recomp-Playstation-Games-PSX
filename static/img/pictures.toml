@@ -54,6 +54,7 @@ pics = [
 credit = "Clip captured from Rayman Recompiled 0.1.0; pictures from just before its first release"
 pic = { name = "main", w = 960, h = 720, alt = "Rayman runs through the first level, near a red flower and blue orbs" }
 video = { w = 1280, h = 720, s = 6 }
+flat = true   # drawn dot for dot like the console, so the film has no line to drag; remove it with the HD pack
 pics = [
   { name = "level", w = 960, h = 720, alt = "Rayman near the start of the first level, beside a wooden hand holding a blue orb" },
   { name = "map", w = 960, h = 720, alt = "The world map, with Pink Plant Woods in the Dream Forest" },
