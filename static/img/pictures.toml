@@ -38,6 +38,7 @@ pics = [
 
 [crash-bash]
 flat = true
+compare = true
 credit = "Captured from Crash Bash Recompiled 0.1.0, internal resolution 4x"
 pic = { name = "main", w = 960, h = 720, alt = "Four characters fight with crates in the jungle" }
 video = { w = 1280, h = 720, s = 12 }
@@ -75,6 +76,7 @@ pics = [
 ]
 
 [rayman]
+compare = true
 credit = "Clip captured from Rayman Recompiled 0.2.0 with its HD textures; pictures from just before its first release"
 pic = { name = "main", w = 960, h = 720, alt = "Rayman runs through the first level, near a red flower and blue orbs" }
 video = { w = 1280, h = 720, s = 12 }

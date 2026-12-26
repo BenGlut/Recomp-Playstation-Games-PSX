@@ -1,0 +1,3 @@
+{{ with hugo.Data.site.upstream }}{{ with .count }}<p><strong>{{ T "up_count" (dict "n" .) }}</strong></p>{{ end }}
+<p>{{ T "up_last" }}</p><ul lang="en">{{ range .last }}<li><a href="{{ .url }}">{{ .title }}</a></li>{{ end }}</ul>{{ end }}
+<p><a href="https://github.com/search?q=org%3ARetroPortingToolKit+author%3ABenGlut+is%3Apr&amp;type=pullrequests">{{ T "up_all" }}</a></p>

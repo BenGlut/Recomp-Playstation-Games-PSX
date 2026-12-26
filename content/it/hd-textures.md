@@ -1,5 +1,5 @@
 ---
-source_sha: "d9cf89146507"
+source_sha: "901fbb255a30"
 title: "Texture HD"
 description: "Texture HD per giochi PlayStation (PS1): ogni immagine 4 volte più grande, in due passaggi, Scale2x e poi Real-ESRGAN. Create sul tuo computer, dal tuo disco."
 layout: hd
@@ -9,7 +9,7 @@ weight: 2
 ---
 ## Che cos'è DualPass HD {#dualpass}
 
-DualPass HD è il nostro metodo per creare texture HD per i giochi PlayStation (PS1). Rende ogni immagine del gioco 4 volte più larga e 4 volte più alta, cioè 16 volte più punti, in due passaggi. Il passaggio 1 è Scale2x, una regola semplice che arrotonda i contorni a scaletta e non inventa niente. Il passaggio 2 è [Real-ESRGAN](https://github.com/xinntao/Real-ESRGAN), un modello di IA che leviga quell'immagine pulita. Il pacchetto lo crea il tuo computer, a partire dal tuo disco.
+DualPass HD è il nostro metodo per creare texture HD per i giochi PlayStation (PS1). Rende le immagini del gioco 4 volte più larghe e 4 volte più alte, cioè 16 volte più punti, in due passaggi. Il passaggio 1 è Scale2x, una regola semplice che arrotonda i contorni a scaletta e non inventa niente. Il passaggio 2 è [Real-ESRGAN](https://github.com/xinntao/Real-ESRGAN), un modello di IA che leviga quell'immagine pulita. Il pacchetto lo crea il tuo computer, a partire dal tuo disco.
 
 {{< hd-pipeline >}}
 
@@ -35,7 +35,13 @@ Ingrandire non basta: il gioco deve ancora accettare le nuove immagini, e le pia
 
 {{< hd-games >}}
 
-Micro Machines V3, Dragon Ball - Final Bout e Micro Maniacs usano DualPass HD. Grand Theft Auto usa un solo passaggio, pensato per la sua grafica.
+Grand Theft Auto usa un solo passaggio, pensato per la sua grafica. Gli altri giochi di questo elenco usano DualPass HD.
+
+## Quanta parte di ogni gioco è in HD {#count}
+
+Mentre uno script gioca, il gioco conta ogni forma con texture che disegna e quante hanno trovato la loro immagine HD. Ecco il risultato, gioco per gioco.
+
+{{< hd-count >}}
 
 ## Attivale {#on}
 
@@ -58,6 +64,7 @@ Il gioco usa un pacchetto alla volta. Noi non ne condividiamo nessuno: un pacche
 - Un pacchetto HD rende i disegni originali più grandi e più puliti. Non li ridisegna. L'IA del passaggio 2 leviga e può cambiare un dettaglio molto piccolo: un dente, una borchia, la grana.
 - Una superficie dipinta di un solo colore uniforme non ha texture: un pacchetto non la cambia.
 - I filmati di un gioco non sono texture: restano come sono.
+- Alcune immagini non sono salvate come texture sul disco: le immagini a schermo intero, gli sfondi lontani di Rayman, le ombre degli oggetti in Micro Machines V3. Anche loro restano come sono.
 - Un insieme di colori che il gioco crea solo mentre è in funzione, come una dissolvenza o un'evidenziazione, usa l'immagine del passaggio 1.
 - Senza una scheda grafica in grado di eseguire il passaggio 2, si usa solo il passaggio 1.
 

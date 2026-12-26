@@ -1,5 +1,5 @@
 ---
-source_sha: "d107e00926b3"
+source_sha: "97cf45dcd973"
 title: "О проекте"
 description: "Кто делает эти проекты, зачем и на чью работу они опираются."
 weight: 7
@@ -16,6 +16,12 @@ weight: 7
 - [OpenBIOS](https://github.com/grumpycoders/pcsx-redux) из проекта PCSX-Redux: бесплатный BIOS в каждом комплекте.
 - [Real-ESRGAN](https://github.com/xinntao/Real-ESRGAN), авторы Xintao Wang и другие участники: второй проход для HD-текстур.
 - Люди, которые сделали оригинальные игры.
+
+## Что мы отдаём обратно {#upstream}
+
+То, что мы чиним для одной игры, часто помогает всем остальным. Поэтому мы отправляем это в [psxrecomp](https://github.com/RetroPortingToolKit/psxrecomp) и [recomp-ui](https://github.com/RetroPortingToolKit/recomp-ui), инструменты, на которых сделаны все эти игры, и проверяем изменения, которые предлагают другие.
+
+{{< upstream >}}
 
 ## Как помочь проектам
 

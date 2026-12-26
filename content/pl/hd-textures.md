@@ -1,5 +1,5 @@
 ---
-source_sha: "d9cf89146507"
+source_sha: "901fbb255a30"
 title: "Tekstury HD"
 description: "Tekstury HD do gier z PlayStation (PS1): każdy obrazek 4 razy większy, w dwóch przebiegach, najpierw Scale2x, potem Real-ESRGAN. Zrobione na twoim komputerze, z twojej płyty."
 layout: hd
@@ -9,7 +9,7 @@ weight: 2
 ---
 ## Czym jest DualPass HD {#dualpass}
 
-DualPass HD to nasza metoda robienia tekstur HD do gier z PlayStation (PS1). Sprawia, że każdy obrazek z gry jest 4 razy szerszy i 4 razy wyższy, czyli ma 16 razy więcej punktów, w dwóch przebiegach. Przebieg 1 to Scale2x, prosta reguła, która zaokrągla schodkowate krawędzie i niczego nie wymyśla. Przebieg 2 to [Real-ESRGAN](https://github.com/xinntao/Real-ESRGAN), model AI, który wygładza ten czysty obrazek. Paczkę robi twój własny komputer, z twojej własnej płyty.
+DualPass HD to nasza metoda robienia tekstur HD do gier z PlayStation (PS1). Sprawia, że obrazki z gry są 4 razy szersze i 4 razy wyższe, czyli mają 16 razy więcej punktów, w dwóch przebiegach. Przebieg 1 to Scale2x, prosta reguła, która zaokrągla schodkowate krawędzie i niczego nie wymyśla. Przebieg 2 to [Real-ESRGAN](https://github.com/xinntao/Real-ESRGAN), model AI, który wygładza ten czysty obrazek. Paczkę robi twój własny komputer, z twojej własnej płyty.
 
 {{< hd-pipeline >}}
 
@@ -35,7 +35,13 @@ Samo powiększenie nie wystarczy: gra musi jeszcze przyjąć nowe obrazki, a kaf
 
 {{< hd-games >}}
 
-Micro Machines V3, Dragon Ball - Final Bout i Micro Maniacs używają DualPass HD. Grand Theft Auto używa tylko jednego przebiegu, przygotowanego specjalnie dla grafiki tej gry.
+Grand Theft Auto używa tylko jednego przebiegu, przygotowanego specjalnie dla grafiki tej gry. Pozostałe gry z tej listy używają DualPass HD.
+
+## Jaka część każdej gry jest w HD {#count}
+
+Gdy gra skrypt, gra liczy każdy narysowany kształt z teksturą oraz to, ile z nich znalazło swój obrazek HD. Oto wynik dla każdej gry.
+
+{{< hd-count >}}
 
 ## Włącz je {#on}
 
@@ -58,6 +64,7 @@ Gra używa jednej paczki naraz. Nie udostępniamy żadnych paczek: paczka zrobio
 - Paczka HD sprawia, że oryginalne rysunki są większe i czystsze. Nie rysuje ich od nowa. AI w przebiegu 2 wygładza i może zmienić bardzo mały szczegół: ząb, ćwiek, ziarno.
 - Powierzchnia pomalowana jednym gładkim kolorem nie ma tekstury: paczka jej nie zmienia.
 - Filmy w grze nie są teksturami: zostają takie, jakie są.
+- Niektóre obrazki nie są zapisane na płycie jako tekstury: obrazy pełnoekranowe, dalekie tła w Raymanie, cienie przedmiotów w Micro Machines V3. One też zostają takie, jakie są.
 - Zestaw kolorów, który gra tworzy dopiero w trakcie działania, na przykład przy wygaszaniu albo podświetleniu, używa obrazka z przebiegu 1.
 - Bez karty graficznej, która potrafi wykonać przebieg 2, używany jest sam przebieg 1.
 

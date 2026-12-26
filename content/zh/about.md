@@ -1,5 +1,5 @@
 ---
-source_sha: "d107e00926b3"
+source_sha: "97cf45dcd973"
 title: "关于"
 description: "这些项目由谁制作，为什么要做，又用到了哪些人的成果。"
 weight: 7
@@ -16,6 +16,12 @@ weight: 7
 - [OpenBIOS](https://github.com/grumpycoders/pcsx-redux)，来自 PCSX-Redux 项目：每个安装包里自带的免费 BIOS。
 - [Real-ESRGAN](https://github.com/xinntao/Real-ESRGAN)，作者 Xintao Wang 及其他贡献者：负责高清纹理的第二遍处理。
 - 当年制作这些游戏的人们。
+
+## 我们的回馈 {#upstream}
+
+为一个游戏做的修复，往往也能帮到其他所有游戏。所以我们把它们提交给 [psxrecomp](https://github.com/RetroPortingToolKit/psxrecomp) 和 [recomp-ui](https://github.com/RetroPortingToolKit/recomp-ui)，也就是制作这些游戏所用的工具，并测试其他人提出的改动。
+
+{{< upstream >}}
 
 ## 帮助这些项目
 

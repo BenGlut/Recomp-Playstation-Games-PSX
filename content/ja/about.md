@@ -1,5 +1,5 @@
 ---
-source_sha: "d107e00926b3"
+source_sha: "97cf45dcd973"
 title: "このサイトについて"
 description: "このプロジェクトは誰が、なぜ、誰の成果をもとに作っているのか。"
 weight: 7
@@ -16,6 +16,12 @@ weight: 7
 - [OpenBIOS](https://github.com/grumpycoders/pcsx-redux)（PCSX-Reduxプロジェクト）：すべてのキットに入っている無料のBIOS。
 - [Real-ESRGAN](https://github.com/xinntao/Real-ESRGAN)（Xintao Wangと協力者たち）：HDテクスチャの2回目の処理。
 - オリジナルのゲームを作った人たち。
+
+## 私たちが還元していること {#upstream}
+
+1つのゲームのための修正が、ほかのすべてのゲームに役立つことはよくあります。そこで、これらのゲームを作るためのツールである[psxrecomp](https://github.com/RetroPortingToolKit/psxrecomp)と[recomp-ui](https://github.com/RetroPortingToolKit/recomp-ui)に修正を送り、ほかの人が提案した変更もテストしています。
+
+{{< upstream >}}
 
 ## プロジェクトに協力する
 

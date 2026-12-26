@@ -1,5 +1,5 @@
 ---
-source_sha: "d9cf89146507"
+source_sha: "901fbb255a30"
 title: "Textures HD"
 description: "Textures HD pour jeux PlayStation (PS1) : chaque image 4 fois plus grande, en deux passes, Scale2x puis Real-ESRGAN. Faites sur votre ordinateur, avec votre disque."
 layout: hd
@@ -9,7 +9,7 @@ weight: 2
 ---
 ## Ce qu'est DualPass HD {#dualpass}
 
-DualPass HD est notre méthode pour fabriquer des textures HD pour les jeux PlayStation (PS1). Elle rend chaque image du jeu 4 fois plus large et 4 fois plus haute, soit 16 fois plus de points, en deux passes. La passe 1 est Scale2x, une règle simple qui arrondit les contours en escalier et n'invente rien. La passe 2 est [Real-ESRGAN](https://github.com/xinntao/Real-ESRGAN), un modèle d'IA qui lisse cette image propre. C'est votre ordinateur qui fabrique le pack, à partir de votre propre disque.
+DualPass HD est notre méthode pour fabriquer des textures HD pour les jeux PlayStation (PS1). Elle rend les images du jeu 4 fois plus larges et 4 fois plus hautes, soit 16 fois plus de points, en deux passes. La passe 1 est Scale2x, une règle simple qui arrondit les contours en escalier et n'invente rien. La passe 2 est [Real-ESRGAN](https://github.com/xinntao/Real-ESRGAN), un modèle d'IA qui lisse cette image propre. C'est votre ordinateur qui fabrique le pack, à partir de votre propre disque.
 
 {{< hd-pipeline >}}
 
@@ -35,7 +35,13 @@ Agrandir ne suffit pas : le jeu doit encore accepter les nouvelles images, et le
 
 {{< hd-games >}}
 
-Micro Machines V3, Dragon Ball - Final Bout et Micro Maniacs utilisent DualPass HD. Grand Theft Auto n'utilise qu'une passe, faite pour ses propres dessins.
+Grand Theft Auto n'utilise qu'une passe, faite pour ses propres dessins. Les autres jeux de cette liste utilisent DualPass HD.
+
+## Quelle part de chaque jeu est en HD {#count}
+
+Pendant qu'un script joue, le jeu compte chaque forme texturée qu'il dessine, et combien ont trouvé leur image HD. Voici le résultat, jeu par jeu.
+
+{{< hd-count >}}
 
 ## Activez-les {#on}
 
@@ -58,6 +64,7 @@ Le jeu utilise un seul pack à la fois. Nous n'en partageons aucun : un pack fai
 - Un pack HD rend les dessins d'origine plus grands et plus nets. Il ne les redessine pas. L'IA de la passe 2 lisse, et peut changer un très petit détail : une dent, un clou, du grain.
 - Une surface peinte d'une seule couleur unie n'a pas de texture : un pack ne la change pas.
 - Les films d'un jeu ne sont pas des textures : ils restent tels quels.
+- Certaines images ne sont pas rangées comme des textures sur le disque : les images plein écran, les décors lointains de Rayman, les ombres des objets dans Micro Machines V3. Elles restent aussi telles quelles.
 - Un jeu de couleurs que le jeu ne fabrique qu'en cours de partie, comme un fondu ou une surbrillance, utilise l'image de la passe 1.
 - Sans carte graphique capable de faire la passe 2, la passe 1 est utilisée seule.
 

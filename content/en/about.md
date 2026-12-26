@@ -16,6 +16,12 @@ They are free, their source code is public, and nobody earns money with them.
 - [Real-ESRGAN](https://github.com/xinntao/Real-ESRGAN), by Xintao Wang and contributors: the second pass of the HD textures.
 - The people who made the original games.
 
+## What we give back {#upstream}
+
+What we repair for one game often helps every other one. So we send it to [psxrecomp](https://github.com/RetroPortingToolKit/psxrecomp) and [recomp-ui](https://github.com/RetroPortingToolKit/recomp-ui), the tools all these games are made with, and we test the changes other people propose.
+
+{{< upstream >}}
+
 ## Help the projects
 
 The most useful thing you can do is play on **Windows or Linux** and tell us what happens: nobody on the team has done it yet. Corrections to a translation of this site are welcome too, on [its page on GitHub](https://github.com/BenGlut/Recomp-Playstation-Games-PSX/issues).

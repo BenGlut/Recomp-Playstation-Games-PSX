@@ -1,5 +1,5 @@
 ---
-source_sha: "0e85a6262c65"
+source_sha: "6bf9770c61ef"
 title: "法的情報とプライバシー"
 description: "これらのプロジェクトに含まれるもの、含まれないもの。そして、このサイトがあなたについて知っていること：何もありません。"
 weight: 8
@@ -12,7 +12,7 @@ weight: 8
 
 ## ライセンス
 
-これらのゲームのために書かれたファイルには、[PolyForm Noncommercial 1.0.0](https://polyformproject.org/licenses/noncommercial/1.0.0) ライセンスが適用されます。自由に使い、調べ、変更できますが、販売はできません。ただしMicro Maniacsには、まだライセンスファイルがありません。ほかの人が作ったツールには、それぞれのライセンスが適用されます。
+これらのゲームのために書かれたファイルには、[PolyForm Noncommercial 1.0.0](https://polyformproject.org/licenses/noncommercial/1.0.0) ライセンスが適用されます。自由に使い、調べ、変更できますが、販売はできません。ほかの人が作ったツールには、それぞれのライセンスが適用されます。
 
 ## プライバシー
 

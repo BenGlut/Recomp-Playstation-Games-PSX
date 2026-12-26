@@ -1,5 +1,5 @@
 ---
-source_sha: "e951d2d6bb74"
+source_sha: "0dcea2164ae4"
 title: "Mods e modos"
 description: "Mods para os jogos de PS1 recompilados: widescreen, até 8 jogadores, movimento mais fluido, carregamento mais rápido e novas copas. Cada mod é uma opção no launcher."
 weight: 3
@@ -17,7 +17,7 @@ Eles vêm do launcher, em **Settings** (configurações). Nem todo jogo foi test
 - **Resolução interna.** As cenas são desenhadas com mais pontos, então as bordas ficam mais nítidas. 4x serve para a maioria das telas.
 - **Filtro de texturas e anti-aliasing.** Superfícies mais suaves, menos serrilhado. É questão de gosto.
 - **Controles.** Qualquer controle comum funciona. Escolha o de cada jogador no launcher.
-- **Mais de dois jogadores.** Ligue **Multitap** nas configurações de entrada e depois dê um controle a cada jogador. Micro Machines V3 foi testado com oito.
+- **Mais de dois jogadores.** Ligue **Multitap** nas configurações de entrada e depois dê um controle a cada jogador. Micro Machines V3 foi testado com oito. Em Crash Bash ele já vem ligado.
 - **Save states.** Eles guardam o momento exato, além dos saves normais no memory card. Podem parar de funcionar depois de uma atualização, então salve também no memory card.
 - **Jogo online.** Jogue com outras pessoas pela internet. Experimental; Micro Maniacs e Micro Machines V3 foram testados com duas cópias rodando em um só computador.
 
