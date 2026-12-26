@@ -67,7 +67,7 @@ state = "Passed on macOS by script, at full speed"
 
 [[status]]
 area = "Levels and bosses"
-state = "No level finished; a script walked into Stone Hill and left by the pause menu"
+state = "Stone Hill finished by a script that tried again from save states; no other level tried"
 
 [[status]]
 area = "Languages other than English"
@@ -78,7 +78,7 @@ area = "Controllers and sound, tried by a person"
 state = "Not tested"
 
 [[known_issues]]
-text = "No level was finished in the tests."
+text = "No level was finished by a person, or in one unbroken run."
 
 [[known_issues]]
 text = "No person has played it yet: only test scripts."
