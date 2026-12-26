@@ -1,7 +1,8 @@
 # Every picture and clip of the site: all are captures of the running ports, taken by the projects themselves.
 # w and h are the size of the -960 file; s is the length of the clip in seconds. "main" is the picture of the home page and of shared links; "wall" names the one at the top of the home page.
 [crash-bandicoot-3-warped]
-credit = "Captured from Crash Bandicoot 3 - Warped Recompiled 0.1.0, internal resolution 4x"
+compare = true
+credit = "Captured from Crash Bandicoot 3 - Warped Recompiled 0.1.0, internal resolution 4x; HD comparison from 0.2.0"
 pic = { name = "main", w = 960, h = 720, alt = "Crash jumps beside a goat loaded with fruit, in front of the tents of Toad Village" }
 video = { w = 1280, h = 720, s = 8 }
 pics = [
