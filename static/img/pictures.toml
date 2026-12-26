@@ -1,5 +1,15 @@
 # Every picture and clip of the site: all are captures of the running ports, taken by the projects themselves.
 # w and h are the size of the -960 file; s is the length of the clip in seconds. "main" is the picture of the home page and of shared links; "wall" names the one at the top of the home page.
+[crash-bandicoot-3-warped]
+credit = "Captured from Crash Bandicoot 3 - Warped Recompiled 0.1.0, internal resolution 4x"
+pic = { name = "main", w = 960, h = 720, alt = "Crash jumps beside a goat loaded with fruit, in front of the tents of Toad Village" }
+video = { w = 1280, h = 720, s = 8 }
+pics = [
+  { name = "lake", w = 960, h = 720, alt = "Crash runs past a pond towards the tents of Toad Village" },
+  { name = "crate", w = 960, h = 720, alt = "Crash beside a checkpoint crate and a pit" },
+  { name = "warp", w = 960, h = 720, alt = "Crash in the warp room, in front of the way into Orient Express" },
+]
+
 [final-bout]
 wall = "goku-cell"
 compare = true
@@ -38,10 +48,11 @@ pics = [
 [micro-machines-v3]
 wall = "billiards"
 compare = true
-credit = "Clips captured from Micro Machines V3 Recompiled 0.11.2, HD textures, widescreen and High Frame Rate on; pictures from 0.10.0"
+credit = "Clips and the menu picture captured from Micro Machines V3 Recompiled 0.11.4, HD textures, widescreen and High Frame Rate on; other pictures from 0.10.0"
 pic = { name = "main", w = 960, h = 540, alt = "Tiny cars race between peas, carrots and a spoon on a dinner table" }
 video = { w = 1280, h = 720, s = 8 }
 pics = [
+  { name = "menu", w = 960, h = 540, alt = "The menu with its original pictures on the left and in HD on the right" },
   { name = "desk", w = 960, h = 540, alt = "A race across an office desk" },
   { name = "pond", w = 960, h = 540, alt = "Boats race on a garden pond" },
   { name = "billiards", w = 960, h = 540, alt = "Cars along the edge of a billiard table" },
@@ -49,14 +60,27 @@ pics = [
 ]
 
 [micro-maniacs]
-wall = "race2"
-credit = "Captured from Micro Maniacs Recompiled 0.2.0"
-pic = { name = "main", w = 960, h = 720, alt = "Two tiny runners race across a tiled floor among crumbs" }
-video = { w = 1280, h = 720, s = 6 }
+wall = "sandwich"
+compare = true
+credit = "Captured from Micro Maniacs Recompiled 0.5.0, HD textures and widescreen on"
+pic = { name = "main", w = 960, h = 540, alt = "A tiny runner crosses a sweet packet on a party table, next to an old photograph" }
+video = { w = 1280, h = 720, s = 8 }
 pics = [
-  { name = "race2", w = 960, h = 720, alt = "A race past a glass wall" },
-  { name = "win", w = 960, h = 720, alt = "A point won, with the runner in a circle" },
+  { name = "sandwich", w = 960, h = 540, alt = "The track passes a plate of sandwiches and a bottle" },
+  { name = "lace", w = 960, h = 540, alt = "A race over a lace cloth, beside a green jelly and a paper chain" },
+  { name = "drawing", w = 960, h = 540, alt = "A runner speeds past a child's drawing of a bee" },
   { name = "select", w = 960, h = 720, alt = "The character select screen" },
+]
+
+[rayman]
+credit = "Clip captured from Rayman Recompiled 0.1.0; pictures from just before its first release"
+pic = { name = "main", w = 960, h = 720, alt = "Rayman runs through the first level, near a red flower and blue orbs" }
+video = { w = 1280, h = 720, s = 6 }
+flat = true   # drawn dot for dot like the console, so the film has no line to drag; remove it with the HD pack
+pics = [
+  { name = "level", w = 960, h = 720, alt = "Rayman near the start of the first level, beside a wooden hand holding a blue orb" },
+  { name = "map", w = 960, h = 720, alt = "The world map, with Pink Plant Woods in the Dream Forest" },
+  { name = "files", w = 960, h = 720, alt = "The menu where a saved game is chosen" },
 ]
 
 # the site's own pictures; their alternative text is the caption in i18n (i_shot)

@@ -1,5 +1,5 @@
 ---
-source_sha: "9b7b2881dfb3"
+source_sha: "2b9a7a4df0ad"
 title: "自分で移植版を作る"
 description: "プログラミング経験者向け：これらのプロジェクトの作り方と、別のゲームで始める方法。"
 weight: 6
@@ -47,8 +47,10 @@ weight: 6
 
 各プロジェクトはすべて公開されています。それぞれに、ゲームの仕組みを説明した `NOTES.md` ファイルがあります。
 
+- [Crash Bandicoot 3 - Warped](https://github.com/BenGlut/CrashBandicoot3Recomp)
 - [Dragon Ball - Final Bout](https://github.com/BenGlut/DragonBallFinalBoutRecomp)
 - [Grand Theft Auto](https://github.com/BenGlut/GrandTheftAutoRecomp)
 - [Crash Bash](https://github.com/BenGlut/CrashBashRecomp)
 - [Micro Machines V3](https://github.com/BenGlut/MicroMachinesV3Recomp)
 - [Micro Maniacs](https://github.com/BenGlut/MicroManRecomp)
+- [Rayman](https://github.com/BenGlut/RaymanRecomp)

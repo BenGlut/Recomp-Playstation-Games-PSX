@@ -46,8 +46,10 @@ The runtime has a debug server: a script can press buttons, read the memory and 
 
 The projects are public. Each has a `NOTES.md` file that explains how its game works.
 
+- [Crash Bandicoot 3 - Warped](https://github.com/BenGlut/CrashBandicoot3Recomp)
 - [Dragon Ball - Final Bout](https://github.com/BenGlut/DragonBallFinalBoutRecomp)
 - [Grand Theft Auto](https://github.com/BenGlut/GrandTheftAutoRecomp)
 - [Crash Bash](https://github.com/BenGlut/CrashBashRecomp)
 - [Micro Machines V3](https://github.com/BenGlut/MicroMachinesV3Recomp)
 - [Micro Maniacs](https://github.com/BenGlut/MicroManRecomp)
+- [Rayman](https://github.com/BenGlut/RaymanRecomp)

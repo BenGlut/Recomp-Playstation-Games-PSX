@@ -1,5 +1,5 @@
 ---
-source_sha: "9b7b2881dfb3"
+source_sha: "2b9a7a4df0ad"
 title: "Créer votre propre portage"
 description: "Pour celles et ceux qui programment déjà : comment ces projets sont faits, et comment en commencer un pour un autre jeu."
 weight: 6
@@ -47,8 +47,10 @@ Le moteur a un serveur de débogage : un script peut appuyer sur les boutons, li
 
 Les projets sont publics. Chacun a un fichier `NOTES.md` qui explique le fonctionnement de son jeu.
 
+- [Crash Bandicoot 3 - Warped](https://github.com/BenGlut/CrashBandicoot3Recomp)
 - [Dragon Ball - Final Bout](https://github.com/BenGlut/DragonBallFinalBoutRecomp)
 - [Grand Theft Auto](https://github.com/BenGlut/GrandTheftAutoRecomp)
 - [Crash Bash](https://github.com/BenGlut/CrashBashRecomp)
 - [Micro Machines V3](https://github.com/BenGlut/MicroMachinesV3Recomp)
 - [Micro Maniacs](https://github.com/BenGlut/MicroManRecomp)
+- [Rayman](https://github.com/BenGlut/RaymanRecomp)

@@ -1,5 +1,5 @@
 ---
-source_sha: "9b7b2881dfb3"
+source_sha: "2b9a7a4df0ad"
 title: "Zrób własny port"
 description: "Dla osób, które już programują: jak powstają te projekty i jak zacząć własny dla innej gry."
 weight: 6
@@ -47,8 +47,10 @@ Nigdy nie edytuj wygenerowanego C. W tej kolejności:
 
 Wszystkie projekty są publiczne. Każdy ma plik `NOTES.md`, który wyjaśnia, jak działa jego gra.
 
+- [Crash Bandicoot 3 - Warped](https://github.com/BenGlut/CrashBandicoot3Recomp)
 - [Dragon Ball - Final Bout](https://github.com/BenGlut/DragonBallFinalBoutRecomp)
 - [Grand Theft Auto](https://github.com/BenGlut/GrandTheftAutoRecomp)
 - [Crash Bash](https://github.com/BenGlut/CrashBashRecomp)
 - [Micro Machines V3](https://github.com/BenGlut/MicroMachinesV3Recomp)
 - [Micro Maniacs](https://github.com/BenGlut/MicroManRecomp)
+- [Rayman](https://github.com/BenGlut/RaymanRecomp)

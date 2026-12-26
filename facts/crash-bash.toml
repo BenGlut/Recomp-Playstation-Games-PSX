@@ -15,7 +15,7 @@ cue = 1
 bin = 1
 chd = false
 note = "Also the .sbi file made from the same disc, beside the .cue and with the same name: without it only Crate Crush runs."
-warning = "Adventure mode, Polar Push, Pogo Pandemonium and Ballistix need the .sbi file made from your own disc, and were not tested. Without it, Crate Crush runs."
+warning = "Adventure mode, Polar Push, Pogo Pandemonium and Ballistix need the .sbi file made from your own disc, and were not tested. Without it only Crate Crush runs: the game says so and closes if you choose one of them."
 
 [exe]
 macos = "Crash_Bash"
@@ -28,14 +28,14 @@ windows = []
 linux = ["cmake", "ninja", "python3 (3.11 or newer)", "gcc/g++ or clang"]
 
 [build]
-time = ""
-memory = ""
-measured_on = ""
+time = "2 to 4 minutes"
+memory = "up to 1.6 GB"
+measured_on = "Apple Silicon Mac (M1 and M4)"
 
 [systems]
-macos = "untested"
-windows = "untested"
-linux = "untested"
+macos = "played"
+windows = "built"
+linux = "built"
 
 [hd]
 method = "none"
@@ -54,17 +54,37 @@ text = "Four players on a multitap, already plugged in: give each one a controll
 id = "disc"
 text = "The free OpenBIOS is in the Crash Bash kit: no BIOS file to look for"
 
+[[controls]]
+pad = "D-pad"
+action = "Move; choose in the menus"
+
+[[controls]]
+pad = "Circle"
+action = "Pick up a crate, press again to throw it"
+
+[[controls]]
+pad = "Square"
+action = "Kick a crate"
+
+[[controls]]
+pad = "Cross"
+action = "Jump; confirm in the menus"
+
+[[controls]]
+pad = "Triangle"
+action = "Back in the menus"
+
 [[status]]
 area = "Title screen, language, main menu"
 state = "Reached by a script on a Mac mini M4, in English and French"
 
 [[status]]
 area = "Crate Crush, four players on a multitap"
-state = "Played to the golden cup by a script on a Mac mini M4, 25 minutes at full speed; not played by a person yet"
+state = "Played to the golden cup by a script on a Mac mini M4, 30 minutes at full speed without a gap in the sound; not played by a person yet"
 
 [[status]]
 area = "Adventure mode, Polar Push, Pogo Pandemonium, Ballistix"
-state = "Do not run without the disc's .sbi file; not tested with it"
+state = "Need the .sbi file of your disc, and were not tested with it. Without it a message says so and the game closes"
 
 [[status]]
 area = "Saving and loading"

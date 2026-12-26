@@ -3,7 +3,7 @@
 {{ if not $g.video -}}
 <div class="screen"><img src="{{ printf "img/%s/poster.jpg" $g.id | relURL }}" width="1280" height="720" alt="{{ partial "gt.html" $g.pic.alt | plainify }}" fetchpriority="high"></div>
 {{- else -}}
-<div class="screen" data-stage>
+<div class="screen{{ if $g.flat }} flat{{ end }}" data-stage>
   <video muted playsinline preload="none" poster="{{ printf "img/%s/poster.jpg" $g.id | relURL }}" width="1280" height="720" aria-label="{{ $g.original }}"></video>
   <canvas width="320" height="180" aria-hidden="true"></canvas>
   <input type="range" min="0" max="100" value="58" step="0.1" aria-label="{{ T "stage_slide" }}" hidden>

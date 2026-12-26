@@ -8,6 +8,13 @@ accent = "#b4540a"
 accent_dark = "#f59a45"
 
 [[game]]
+id = "crash-bandicoot-3-warped"
+repo = "BenGlut/CrashBandicoot3Recomp"
+branch = "main"
+accent = "#b0271c"
+accent_dark = "#ff8f7e"
+
+[[game]]
 id = "gta"
 repo = "BenGlut/GrandTheftAutoRecomp"
 branch = "main"
@@ -34,3 +41,10 @@ repo = "BenGlut/MicroManRecomp"
 branch = "official-psxrecomp"
 accent = "#3650b8"
 accent_dark = "#93a8ff"
+
+[[game]]
+id = "rayman"
+repo = "BenGlut/RaymanRecomp"
+branch = "main"
+accent = "#7a2fc0"
+accent_dark = "#cf9bff"
