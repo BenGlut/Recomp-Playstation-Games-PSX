@@ -1,5 +1,5 @@
 ---
-source_sha: "e6431b7ca17a"
+source_sha: "7bce33a1cc87"
 title: "制作你自己的移植版"
 description: "写给已经会编程的人：这些项目是怎么做出来的，以及如何为另一款游戏开始移植。"
 weight: 6
@@ -52,3 +52,4 @@ weight: 6
 - [Micro Machines V3](https://github.com/BenGlut/MicroMachinesV3Recomp)
 - [Micro Maniacs](https://github.com/BenGlut/MicroManRecomp)
 - [Rayman](https://github.com/BenGlut/RaymanRecomp)
+- [Spyro the Dragon](https://github.com/BenGlut/SpyroRecomp)

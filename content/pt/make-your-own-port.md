@@ -1,5 +1,5 @@
 ---
-source_sha: "e6431b7ca17a"
+source_sha: "7bce33a1cc87"
 title: "Faça o seu próprio port"
 description: "Para quem já programa: como estes projetos são feitos e como começar um para outro jogo."
 weight: 6
@@ -52,3 +52,4 @@ Os projetos são públicos. Cada um tem um arquivo `NOTES.md` que explica como o
 - [Micro Machines V3](https://github.com/BenGlut/MicroMachinesV3Recomp)
 - [Micro Maniacs](https://github.com/BenGlut/MicroManRecomp)
 - [Rayman](https://github.com/BenGlut/RaymanRecomp)
+- [Spyro the Dragon](https://github.com/BenGlut/SpyroRecomp)

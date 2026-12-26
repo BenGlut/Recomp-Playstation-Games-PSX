@@ -34,3 +34,10 @@ repo = "BenGlut/RaymanRecomp"
 branch = "main"
 accent = "#7a2fc0"
 accent_dark = "#cf9bff"
+
+[[game]]
+id = "spyro-the-dragon"
+repo = "BenGlut/SpyroRecomp"
+branch = "main"
+accent = "#0a6c7c"
+accent_dark = "#4fd3e6"

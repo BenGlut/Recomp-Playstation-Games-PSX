@@ -1,5 +1,5 @@
 ---
-source_sha: "e6431b7ca17a"
+source_sha: "7bce33a1cc87"
 title: "Сделать свой порт"
 description: "Для тех, кто уже программирует: как устроены эти проекты и как начать такой же для другой игры."
 weight: 6
@@ -52,3 +52,4 @@ weight: 6
 - [Micro Machines V3](https://github.com/BenGlut/MicroMachinesV3Recomp)
 - [Micro Maniacs](https://github.com/BenGlut/MicroManRecomp)
 - [Rayman](https://github.com/BenGlut/RaymanRecomp)
+- [Spyro the Dragon](https://github.com/BenGlut/SpyroRecomp)

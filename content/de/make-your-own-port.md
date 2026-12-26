@@ -1,5 +1,5 @@
 ---
-source_sha: "e6431b7ca17a"
+source_sha: "7bce33a1cc87"
 title: "Eigene Portierung"
 description: "Für alle, die schon programmieren: wie diese Projekte entstehen und wie man eines für ein anderes Spiel beginnt."
 weight: 6
@@ -52,3 +52,4 @@ Die Projekte sind öffentlich. Jedes hat eine Datei `NOTES.md`, die erklärt, wi
 - [Micro Machines V3](https://github.com/BenGlut/MicroMachinesV3Recomp)
 - [Micro Maniacs](https://github.com/BenGlut/MicroManRecomp)
 - [Rayman](https://github.com/BenGlut/RaymanRecomp)
+- [Spyro the Dragon](https://github.com/BenGlut/SpyroRecomp)

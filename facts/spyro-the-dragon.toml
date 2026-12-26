@@ -1,0 +1,84 @@
+schema = 1
+id = "spyro-the-dragon"
+name = "Spyro the Dragon Recompiled"
+original = "Spyro the Dragon"
+year = 1998
+serial = "SCES-01438"
+region = "Europe (PAL)"
+languages = ["en", "fr", "de", "es", "it"]
+summary = "The first Spyro on your computer, native code built from your own European disc."
+saves = "saves` / `build-release/saves"
+after_build = ["Confirm BIOS and Disc", "PLAY"]
+
+[image]
+cue = 1
+bin = 1
+chd = false
+note = ""
+
+[exe]
+macos = "Spyro_the_Dragon"
+windows = "Spyro_the_Dragon.exe"
+linux = "Spyro_the_Dragon"
+
+[tools]
+macos = ["xcode-select --install", "brew install cmake ninja python"]
+windows = []
+linux = ["cmake", "ninja", "python3 (3.11 or newer)", "gcc/g++ or clang"]
+
+[build]
+time = ""
+memory = ""
+measured_on = ""
+
+[systems]
+macos = "built"
+windows = "untested"
+linux = "untested"
+
+[hd]
+method = "none"
+switch = ""
+command = ""
+ai_pass = false
+time = ""
+size = ""
+needs = []
+
+[[adds]]
+id = "computer"
+text = "Spyro as native code: a program of its own, not an emulator"
+
+[[adds]]
+id = "disc"
+text = "A free BIOS comes with the kit: no PlayStation BIOS is needed"
+
+[[status]]
+area = "Title menu, New Game, intro, Artisans home world"
+state = "Played by a test script on macOS, not by a person"
+
+[[status]]
+area = "Saving and loading on the memory card"
+state = "Run by test scripts on macOS"
+
+[[status]]
+area = "30 minutes without a stop"
+state = "Passed on macOS by script, at full speed"
+
+[[status]]
+area = "Levels and bosses"
+state = "No level finished; a script walked into Stone Hill and left by the pause menu"
+
+[[status]]
+area = "Languages other than English"
+state = "Not tested"
+
+[[status]]
+area = "Controllers and sound, tried by a person"
+state = "Not tested"
+
+[[known_issues]]
+text = "No level was finished in the tests."
+
+[[known_issues]]
+text = "No person has played it yet: only test scripts."

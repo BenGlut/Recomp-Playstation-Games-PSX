@@ -70,3 +70,15 @@ pics = [
 [site]
 credit = "The setup window of Dragon Ball - Final Bout Recompiled 0.1.0, after the disc was chosen"
 pics = [ { name = "setup", w = 960, h = 1214 } ]
+
+[spyro-the-dragon]
+credit = "Captured from Spyro the Dragon Recompiled 0.1.0, internal resolution 4x"
+pic = { name = "main", w = 960, h = 720, alt = "A large red dragon, freed from the crystal, in front of a waterfall" }
+video = { w = 1280, h = 720, s = 8 }
+pics = [
+  { name = "title", w = 960, h = 720, alt = "The title menu: Spyro sits on a stone circle in front of mountains" },
+  { name = "artisans", w = 960, h = 720, alt = "Spyro on the grass of the Artisans home world, near two waterfalls" },
+  { name = "flame", w = 960, h = 720, alt = "Spyro breathes fire" },
+  { name = "stone-hill", w = 960, h = 720, alt = "Spyro and the dragonfly Sparx in Stone Hill" },
+  { name = "fairy", w = 960, h = 720, alt = "The fairy offers to save the game" },
+]
