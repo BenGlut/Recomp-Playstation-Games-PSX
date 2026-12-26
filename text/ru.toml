@@ -106,7 +106,6 @@
 "Three camera distances, changed with Select during a race" = "Три расстояния камеры, переключаются кнопкой Select во время гонки"
 "Three secret groups bring 13 more tracks, once ROCK HARD is won" = "Три секретные группы добавляют 13 трасс, когда вы победите в ROCK HARD"
 "Every Challenge group is raced as a points cup" = "Каждая группа режима Challenge проходит как кубок с подсчётом очков"
-"Menus in English, French, Italian and Spanish are slower for about two minutes on the first start." = "При первом запуске меню на английском, французском, итальянском и испанском около двух минут работают медленнее."
 "High Frame Rate can leave marks around fast edges and add a little delay to the controls." = "High Frame Rate может оставлять следы вокруг быстро движущихся контуров и немного задерживать отклик управления."
 "For more than two players, turn on Multitap in Settings > General > Input." = "Если игроков больше двух, включите Multitap в Settings > General > Input (настройки > общие > ввод)."
 "Intro, menus and races, in five languages" = "Вступление, меню и гонки на пяти языках"
@@ -194,3 +193,4 @@
 "Hop" = "Подпрыгнуть"
 "Pause; skip the opening film" = "Пауза; пропустить вступительный ролик"
 "The menu with its original pictures on the left and in HD on the right" = "Меню: слева исходные изображения, справа в HD"
+"After a new install, the first menus and races can be slower while the game compiles them in the background." = "После новой установки первые меню и гонки могут идти медленнее, пока игра компилирует их в фоне."
