@@ -29,11 +29,22 @@
   }
   // a clip plays only while it is on the screen
   function clip(v, load) {
-    var on = false;
-    function go() { if (on && moving) { load(); var p = v.play(); if (p) p.catch(function () {}); } else v.pause(); }
+    var on = false, held = false;
+    function go() { if (on && moving && !held) { load(); var p = v.play(); if (p) p.catch(function () {}); } else v.pause(); }
     seen(v, function (x) { on = x; go(); });
     onMove.push(go);
+    go.hold = function (x) { held = x; go(); };
     return go;
+  }
+  // tell f when the handle of a line is taken, with the mouse, a finger or the arrow keys, and when it is let go
+  function grip(r, f) {
+    function off() { ['pointerup', 'pointercancel', 'blur'].forEach(function (n) { removeEventListener(n, off); }); f(false); }
+    r.addEventListener('pointerdown', function (e) {
+      if (e.button) return;
+      ['pointerup', 'pointercancel', 'blur'].forEach(function (n) { addEventListener(n, off); }); f(true);
+    });
+    r.addEventListener('keydown', function (e) { if (/^Arrow/.test(e.key)) f(true); });
+    ['keyup', 'blur'].forEach(function (n) { r.addEventListener(n, function () { f(false); }); });
   }
   $('video.clip').forEach(function (v) { clip(v, function () { if (!v.src) v.src = v.dataset.src; }); });
 
@@ -81,6 +92,7 @@
     still(v.poster);
     frames(v, function () { draw(); });
     line(box, innerWidth < 768 ? 22 : 48, 78);
+    grip(box.querySelector('input'), go.hold);
     if (solo) { v.loop = true; return; }
     // the strip of games: wider than the screen, it follows the game on show unless somebody is using it
     var strip = reel[0].closest('.reel'), prev = strip.parentNode.querySelector('.prev'), next = strip.parentNode.querySelector('.next');
@@ -132,11 +144,11 @@
   });
 
   // console or original textures on the left, HD on the right: both halves come from one picture of one slow clip, so they are always at the same
-  // instant. It stops when somebody takes the line; magnified, the picture grows around the point under the pointer
+  // instant. It stops while somebody holds the line; magnified, the picture grows around the point under the pointer
   $('[data-compare]').forEach(function (box) {
     var cv = $('canvas', box), c = cv.map(function (x) { return x.getContext('2d'); }), v = d.createElement('video'), bar = box.parentNode.querySelector('.cbar');
     var low = d.createElement('canvas'), lo = low.getContext('2d'), r = box.querySelector('input'), pp = bar.querySelector('.pp'), cap = box.querySelector('.cap.a');
-    var zoom = 1, y = 50, con = true, play = moving, on = false;
+    var zoom = 1, y = 50, con = true, play = moving, on = false, held = false;
     var lines = +box.dataset.lines, dots = Math.round(lines * 16 / 9);   // of the console's 240 lines, how many this part of the picture covers
     v.muted = v.loop = v.playsInline = true; v.preload = 'none';
     function draw() {
@@ -155,7 +167,7 @@
     function go() {
       var src = innerWidth < 768 ? box.dataset.compare.replace('.mp4', '-s.mp4') : box.dataset.compare;
       if (on && v.dataset.now !== src) { v.dataset.now = src; v.src = src; }
-      if (on && play) { var p = v.play(); if (p) p.catch(function () {}); } else v.pause();
+      if (on && play && !held) { var p = v.play(); if (p) p.catch(function () {}); } else v.pause();
       pp.classList.toggle('off', !play);
       pp.lastElementChild.textContent = play ? pp.dataset.pause : pp.dataset.play;
     }
@@ -167,12 +179,13 @@
     $('[data-zoom]', bar).forEach(function (b, i, all) { b.addEventListener('click', function () { zoom = +b.dataset.zoom; box.classList.toggle('near', zoom > 1); if (zoom > 1) hold(); pick(all, b); }); });
     function at(e) { var q = box.getBoundingClientRect(); y = Math.max(0, Math.min(100, (e.clientY - q.top) / q.height * 100)); put(); }
     r.addEventListener('input', put);
-    r.addEventListener('pointerdown', function (e) { hold(); at(e); });
+    grip(r, function (x) { held = x; go(); });
+    r.addEventListener('pointerdown', at);
     r.addEventListener('pointermove', function (e) { if (e.buttons) at(e); });
     r.addEventListener('keydown', function (e) {
       var s = { ArrowLeft: -4, ArrowRight: 4 }[e.key], t = { ArrowUp: -4, ArrowDown: 4 }[e.key];
       if (!s && !t) return;
-      e.preventDefault(); hold();
+      e.preventDefault();
       if (s) r.value = +r.value + s; else y = Math.max(0, Math.min(100, y + t));
       put();
     });

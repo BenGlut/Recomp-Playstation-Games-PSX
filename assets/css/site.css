@@ -70,7 +70,7 @@ button{font:inherit;color:inherit;background:none;border:1px solid var(--line);c
 .tools .logo{display:inline-flex;text-decoration:none}
 .tools .logo .i{inline-size:21px;block-size:21px}
 /* the moving picture and its line */
-.screen{position:relative;overflow:hidden;background:#000;--x:58%}
+.screen{position:relative;overflow:hidden;overflow:clip;background:#000;--x:58%}
 .screen>video,.screen>canvas,.screen>img{position:absolute;inset:0;inline-size:100%;block-size:100%;object-fit:cover}
 .screen>canvas{image-rendering:pixelated;clip-path:inset(0 calc(100% - var(--x)) 0 0)}
 .cmp>canvas{image-rendering:auto}
@@ -90,10 +90,13 @@ button{font:inherit;color:inherit;background:none;border:1px solid var(--line);c
 .screen.on::after{opacity:1}
 .screen.flat>canvas,.screen.flat>input,.screen.flat>.cap,.screen.flat::after{display:none}
 @media (min-width:48rem){.hero .screen.flat>video{inset-inline-start:28%;mask-image:linear-gradient(to right,transparent,#000 24%)}}   /* the hero runs on the left, where the title is */
-.screen input{position:absolute;inset:0;inline-size:100%;block-size:100%;margin:0;appearance:none;background:none;cursor:ew-resize;touch-action:pan-y;z-index:2}
+/* a range keeps its 44px handle whole inside its box: half a handle more at each side puts the middle of the handle on the line, up to both ends */
+.screen input{position:absolute;inset:0 -22px;inline-size:calc(100% + 44px);max-inline-size:none;block-size:100%;margin:0;appearance:none;background:none;cursor:ew-resize;touch-action:pan-y;z-index:2}
 .screen input::-webkit-slider-thumb{appearance:none;inline-size:44px;block-size:44px;background:#fff url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 11 11'%3E%3Cpath fill='%230b0a0f' d='M4 2v7H3V8H2V7H1V6H0V5h1V4h1V3h1V2zm3 0v7h1V8h1V7h1V6h1V5h-1V4H9V3H8V2z'/%3E%3C/svg%3E") center/24px no-repeat;border:0;border-radius:0}
 .screen input::-moz-range-thumb{inline-size:44px;block-size:44px;background:#fff url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 11 11'%3E%3Cpath fill='%230b0a0f' d='M4 2v7H3V8H2V7H1V6H0V5h1V4h1V3h1V2zm3 0v7h1V8h1V7h1V6h1V5h-1V4H9V3H8V2z'/%3E%3C/svg%3E") center/24px no-repeat;border:0;border-radius:0}
-.screen input:focus-visible{outline-offset:-6px;outline-color:#fff}
+.screen input:focus-visible{outline:none}
+.screen input:focus-visible::-webkit-slider-thumb{outline:3px solid #0b0a0f;box-shadow:0 0 0 6px #fff}
+.screen input:focus-visible::-moz-range-thumb{outline:3px solid #0b0a0f;box-shadow:0 0 0 6px #fff}
 .cap{position:absolute;inset-block-start:1rem;background:#0b0a0f;color:#fff;padding:.25rem .7rem;font-size:.9rem;font-weight:600;pointer-events:none;z-index:3}
 .cap.a{inset-inline-start:1rem}.cap.b{inset-inline-end:1rem}
 @media (max-width:35.99rem){.cmp .cap.b{inset-block:auto 1rem}.cap{font-size:.85rem}.cbar{gap:.5rem}.cbar button{padding:.3rem .65rem;font-size:.92rem}.cbar .pp{min-inline-size:7rem}.cbar .with{order:1}}
@@ -104,7 +107,6 @@ button{font:inherit;color:inherit;background:none;border:1px solid var(--line);c
 .hero .screen{min-block-size:max(34rem,min(46rem,calc(100svh - 14.4rem)))}
 .hero.solo .screen{min-block-size:max(34rem,min(46rem,calc(100svh - 9rem)))}
 .hero .screen::before{content:"";position:absolute;inset:0;z-index:1;pointer-events:none;background:linear-gradient(90deg,#0b0a0fee 0,#0b0a0fd8 calc(var(--in) + 27rem),#0b0a0f00 calc(var(--in) + 46rem)),linear-gradient(0deg,#0b0a0fcc 0,#0b0a0f00 30%)}
-.hero .screen input::-webkit-slider-thumb{translate:0 0}
 .over{position:relative;align-self:end;inline-size:min(100%,calc(var(--in) + 40rem));padding:2rem 1.25rem 2.2rem var(--in);z-index:4;pointer-events:none}
 .over a{pointer-events:auto}
 .over h1{max-inline-size:12ch;font-size:clamp(2.6rem,1rem + 5.2vw,5.4rem);line-height:.95}
