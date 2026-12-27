@@ -4,13 +4,13 @@
   // all the games with HD textures, one comparison: site.js draws it, listens to "swap" and says "done" at the end of a clip. The next game comes by
   // itself until somebody touches the comparison or chooses a game
   $('.hdhero').forEach(function (hero) {
-    var box = hero.querySelector('[data-compare]'), img = box.querySelector('img'), cap = box.querySelector('.cap.b'), list = hero.querySelector('.tabs'), tabs = $('.tabs button', hero), cur = 0, mine = false;
+    var box = hero.querySelector('[data-compare]'), img = box.querySelector('img'), cap = box.querySelector('.cap.b'), list = hero.querySelector('.tabs'), tabs = $('.tabs button', hero), cur = 0, mine = false, name = tabs[0].textContent;
     list.hidden = false;
     function show(n) {
       var b = tabs[n], a = b.parentNode, pad = parseFloat(getComputedStyle(list).paddingLeft); cur = n;
       tabs.forEach(function (x) { x.setAttribute('aria-pressed', x === b); });
       hero.className = 'hdhero g-' + b.dataset.id;
-      img.src = b.dataset.poster; img.alt = b.dataset.alt; cap.textContent = b.dataset.cap;
+      img.alt = img.alt.replace(name, b.textContent); name = b.textContent; img.src = b.dataset.src.replace('/video/', '/img/site/').replace('.mp4', '.jpg'); cap.textContent = b.dataset.cap;
       box.dataset.compare = b.dataset.src; box.dataset.lines = b.dataset.lines;
       if (a.offsetLeft - pad < list.scrollLeft || a.offsetLeft + a.offsetWidth + pad > list.scrollLeft + list.clientWidth) list.scrollLeft = a.offsetLeft - pad;
       box.dispatchEvent(new Event('swap'));
