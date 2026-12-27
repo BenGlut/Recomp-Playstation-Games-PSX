@@ -121,10 +121,11 @@ pics = [
 ]
 
 [myst]
-flat = true
-credit = "Captured from Myst Recompiled 0.1.0, played by a script"
+soon = "0.3.0"
+dots = 213
+credit = "Clip captured from Myst Recompiled 0.3.0 in test, HD views on; pictures from 0.1.0, played by a script"
 pic = { name = "main", w = 960, h = 720, alt = "The dock of Myst island, with the stairs that climb to the great gear" }
-video = { w = 1280, h = 720, s = 8 }
+video = { w = 1280, h = 720, s = 9 }
 pics = [
   { name = "title", w = 960, h = 720, alt = "The first book: the word Myst and a small picture that flies over the island" },
   { name = "front", w = 960, h = 586, alt = "The stone front of the library on Myst island, its wooden door open" },
