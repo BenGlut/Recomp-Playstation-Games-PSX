@@ -388,7 +388,6 @@
 "Works, played by a script on macOS (MacBook Pro M1, internal resolution 4x): about 50 pictures a second, no sound gap" = "動作します（macOS 上でスクリプトがプレイ、MacBook Pro M1、内部解像度 4x）：毎秒約 50 枚、音切れなし"
 "Arcade stage 5 onwards, the endings, Theatre, Tekken Ball, unlocked fighters" = "アーケード第 5 ステージ以降、エンディング、Theatre、鉄拳ボール、隠しキャラクター"
 "The console's own: 49.99 pictures a second in the fights at internal resolution 4x, the default; 49.75 in the opening film (Mac mini M4)" = "ゲーム機と同じ：初期設定の内部解像度 4x で試合は毎秒 49.99 枚、オープニングムービーは 49.75 枚（Mac mini M4）"
-"In one restaurant race, the shadow of the pepper mill is missing with the original textures at an internal resolution above the console's own. It is there with HD textures." = "レストランのあるレースでは、オリジナルのテクスチャで内部解像度を実機より高くすると、ペッパーミルの影が表示されません。HDテクスチャでは表示されます。"
 "The first time High Frame Rate and HD textures are used together, the first race can be slow while the game compiles parts in the background. The next races kept full speed." = "High Frame RateとHDテクスチャを初めて同時に使うと、ゲームがバックグラウンドで一部をコンパイルする間、最初のレースが遅くなることがあります。その後のレースはフルスピードを保ちました。"
 "With the Analog Stick mod on, the first menus can ignore the buttons for about a minute after the start, and START may not pause the game in the city. Until the next version, turn this mod off under Mods if it happens to you. The mod is off by default." = "アナログスティックのModを有効にすると、起動後約1分間、最初のメニューがボタンに反応しないことがあり、街の中でSTARTを押してもポーズできないことがあります。該当する場合は、次のバージョンが出るまでModsでこのModをオフにしてください。初期設定ではオフです。"
 "20 to 25 minutes on a Mac mini M4; about 50 on an M1 (an estimate)" = "Mac mini M4で20〜25分、M1で約50分（推定）"
@@ -401,3 +400,4 @@
 "With HD textures the game uses up to about 860 MB of memory, against 350 MB without them (menus and the four levels of Crate Crush, Mac mini M4)." = "HDテクスチャ使用時のメモリは最大約860 MB、未使用時は350 MBです（メニューとCrate Crushの4つのレベル、Mac mini M4）。"
 "The pause menu over the battle" = "バトルの上に開いたポーズメニュー"
 "The golden cup of the winner and the menu after the match" = "勝者の金のカップと試合後のメニュー"
+"In one restaurant race, the shadow of the pepper mill is missing with the original textures and the OpenGL renderer. It is there with HD textures." = "レストランのあるレースでは、オリジナルのテクスチャとOpenGLレンダラーの組み合わせで、ペッパーミルの影が表示されません。HDテクスチャでは表示されます。"

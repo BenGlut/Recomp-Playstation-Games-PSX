@@ -388,7 +388,6 @@
 "Works, played by a script on macOS (MacBook Pro M1, internal resolution 4x): about 50 pictures a second, no sound gap" = "正常；在 macOS 上由脚本操作游玩（MacBook Pro M1，4x 内部分辨率）：每秒约 50 帧，声音无中断"
 "Arcade stage 5 onwards, the endings, Theatre, Tekken Ball, unlocked fighters" = "街机第 5 关及以后、结局、Theatre、Tekken Ball、解锁角色"
 "The console's own: 49.99 pictures a second in the fights at internal resolution 4x, the default; 49.75 in the opening film (Mac mini M4)" = "与主机一致：默认的 4x 内部分辨率下，战斗中每秒 49.99 帧；开场影片 49.75 帧（Mac mini M4）"
-"In one restaurant race, the shadow of the pepper mill is missing with the original textures at an internal resolution above the console's own. It is there with HD textures." = "在餐厅的一场比赛中，使用原始纹理且内部分辨率高于主机时，胡椒研磨瓶的影子会缺失。使用高清纹理时影子正常。"
 "The first time High Frame Rate and HD textures are used together, the first race can be slow while the game compiles parts in the background. The next races kept full speed." = "首次同时使用 High Frame Rate 和高清纹理时，游戏会在后台编译部分内容，第一场比赛可能较慢。之后的比赛都保持全速。"
 "With the Analog Stick mod on, the first menus can ignore the buttons for about a minute after the start, and START may not pause the game in the city. Until the next version, turn this mod off under Mods if it happens to you. The mod is off by default." = "启用模拟摇杆模组后，启动后约一分钟内，最初的菜单可能不响应按键，并且在城市中按 START 可能无法暂停游戏。在下一版本发布之前，如果遇到此问题，请在 Mods 中关闭该模组。该模组默认关闭。"
 "20 to 25 minutes on a Mac mini M4; about 50 on an M1 (an estimate)" = "Mac mini M4 上约 20 至 25 分钟；M1 上约 50 分钟（估计值）"
@@ -401,3 +400,4 @@
 "With HD textures the game uses up to about 860 MB of memory, against 350 MB without them (menus and the four levels of Crate Crush, Mac mini M4)." = "使用高清纹理时游戏最多占用约 860 MB 内存，不使用时为 350 MB（菜单和 Crate Crush 四个级别，Mac mini M4）。"
 "The pause menu over the battle" = "对战画面上的暂停菜单"
 "The golden cup of the winner and the menu after the match" = "胜利者的金杯和赛后菜单"
+"In one restaurant race, the shadow of the pepper mill is missing with the original textures and the OpenGL renderer. It is there with HD textures." = "在餐厅的一场比赛中，使用原始纹理和 OpenGL 渲染器时，胡椒研磨瓶的影子会缺失。使用高清纹理时影子正常。"
