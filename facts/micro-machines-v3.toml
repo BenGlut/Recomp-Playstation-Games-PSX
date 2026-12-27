@@ -27,9 +27,9 @@ windows = []
 linux = ["cmake", "ninja", "python3 (3.11 or newer)", "gcc/g++ or clang"]
 
 [build]
-time = "about 2 minutes"
-memory = ""
-measured_on = "Apple Silicon Mac"
+time = "about 5 and a half minutes"
+memory = "up to 3.8 GB"
+measured_on = "Apple M1"
 
 [systems]
 macos = "played"
@@ -55,7 +55,7 @@ text = "Up to 8 players with eight controllers on one computer"
 
 [[adds]]
 id = "hfr"
-text = "Every race at full speed, with extra pictures in between for smoother motion"
+text = "Extra pictures in between for smoother motion"
 
 [[adds]]
 id = "hd"
@@ -169,7 +169,16 @@ area = "Netplay between two copies on one Mac"
 state = "Experimental"
 
 [[known_issues]]
-text = "After a new install, the first menus and races can be slower while the game compiles them in the background."
+text = "One Rack 'n Roll race (track 9) was measured too slow on an Apple M1 with HD textures at 4x: about 36 steps a second instead of 50, with gaps in the sound. The other races are being measured."
+
+[[known_issues]]
+text = "After a new install, the first menus can be slower while the game compiles them in the background."
+
+[[known_issues]]
+text = "With HD textures, the films stay original. The shadows of objects on the tables are HD with the OpenGL renderer only."
+
+[[known_issues]]
+text = "A save state made in the middle of a race and loaded after a restart shows the original shadows until the next race loads."
 
 [[known_issues]]
 text = "High Frame Rate can leave marks around fast edges and add a little delay to the controls."

@@ -115,7 +115,6 @@
 "A race on green felt" = "Wyścig po zielonym suknie"
 "Widescreen 16:9: more of the table at the sides, no stretching" = "Obraz panoramiczny 16:9: więcej stołu po bokach, bez rozciągania"
 "Up to 8 players with eight controllers on one computer" = "Do 8 graczy z ośmioma padami na jednym komputerze"
-"Every race at full speed, with extra pictures in between for smoother motion" = "Każdy wyścig z pełną szybkością, z dodatkowymi klatkami pośrednimi dla płynniejszego ruchu"
 "13 tracks that the single-player Challenge never shows" = "13 tras, których tryb Challenge dla jednego gracza nigdy nie pokazuje"
 "Makes HD textures from your own disc, once, then uses them" = "Jeden raz robi tekstury HD z twojej własnej płyty, a potem ich używa"
 "Races show more of the table at the sides, in multiplayer too; menus stay 4:3. Online, the host's choice applies to everyone" = "Wyścigi pokazują więcej stołu po bokach, także w trybie wieloosobowym; menu pozostają w 4:3. Online wybór hosta obowiązuje wszystkich"
@@ -368,3 +367,5 @@
 "In each one a script held Atrus's note, opened the options book, saved, and loaded the save after a restart (macOS, Apple Silicon)" = "W każdym z nich skrypt wziął notatkę Atrusa, otworzył księgę opcji, zapisał grę i wczytał zapis po ponownym uruchomieniu (macOS, Apple Silicon)"
 "The rest of the game, mouse, real controller, play on Windows and Linux" = "Reszta gry, mysz, prawdziwy kontroler, gra na Windows i Linuksie"
 "The books and the Ages beyond the island were not tried in French, German, Spanish or Italian." = "Książek i Epok poza wyspą nie sprawdzono po francusku, niemiecku, hiszpańsku ani włosku."
+"Extra pictures in between for smoother motion" = "Dodatkowe klatki pośrednie dla płynniejszego ruchu"
+"One Rack 'n Roll race (track 9) was measured too slow on an Apple M1 with HD textures at 4x: about 36 steps a second instead of 50, with gaps in the sound. The other races are being measured." = "Jeden wyścig Rack 'n Roll (trasa 9) okazał się za wolny na Apple M1 z teksturami HD przy 4x: około 36 kroków na sekundę zamiast 50, z przerwami w dźwięku. Pozostałe wyścigi są w trakcie pomiarów."

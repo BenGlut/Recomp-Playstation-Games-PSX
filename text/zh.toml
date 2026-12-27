@@ -115,7 +115,6 @@
 "A race on green felt" = "在绿色台呢上比赛"
 "Widescreen 16:9: more of the table at the sides, no stretching" = "16:9 宽屏：两侧能看到更多桌面，画面不拉伸"
 "Up to 8 players with eight controllers on one computer" = "一台电脑接八个手柄，最多 8 名玩家"
-"Every race at full speed, with extra pictures in between for smoother motion" = "每场比赛都全速运行，并在中间插入额外的帧，动作更流畅"
 "13 tracks that the single-player Challenge never shows" = "13 条在单人 Challenge（挑战）模式中从不出现的赛道"
 "Makes HD textures from your own disc, once, then uses them" = "用你自己的光盘制作高清纹理，只需一次，之后直接使用"
 "Races show more of the table at the sides, in multiplayer too; menus stay 4:3. Online, the host's choice applies to everyone" = "比赛时两侧能看到更多桌面，多人游戏也一样；菜单保持 4:3。联机时，所有人都使用房主的设置"
@@ -368,3 +367,5 @@
 "In each one a script held Atrus's note, opened the options book, saved, and loaded the save after a restart (macOS, Apple Silicon)" = "在每种语言中，脚本都拿起了 Atrus 的便条、打开选项之书、存档，并在重启后读取存档（macOS，Apple Silicon）"
 "The rest of the game, mouse, real controller, play on Windows and Linux" = "游戏其余部分、鼠标、真实手柄、在 Windows 和 Linux 上游玩"
 "The books and the Ages beyond the island were not tried in French, German, Spanish or Italian." = "岛屿之外的书籍与时代尚未用法语、德语、西班牙语或意大利语测试。"
+"Extra pictures in between for smoother motion" = "插入额外的中间帧，动作更流畅"
+"One Rack 'n Roll race (track 9) was measured too slow on an Apple M1 with HD textures at 4x: about 36 steps a second instead of 50, with gaps in the sound. The other races are being measured." = "在 Apple M1 上以 4x 开启高清纹理时，一场 Rack 'n Roll 比赛（第 9 赛道）测得速度过慢：每秒约 36 步而非 50 步，且声音有中断。其他比赛正在测量中。"

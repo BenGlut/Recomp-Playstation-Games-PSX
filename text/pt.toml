@@ -115,7 +115,6 @@
 "A race on green felt" = "Uma corrida sobre feltro verde"
 "Widescreen 16:9: more of the table at the sides, no stretching" = "Widescreen 16:9: mais da mesa nas laterais, sem esticar"
 "Up to 8 players with eight controllers on one computer" = "Até 8 jogadores com oito controles em um só computador"
-"Every race at full speed, with extra pictures in between for smoother motion" = "Todas as corridas em velocidade total, com quadros intermediários para um movimento mais fluido"
 "13 tracks that the single-player Challenge never shows" = "13 pistas que o modo Challenge para um jogador nunca mostra"
 "Makes HD textures from your own disc, once, then uses them" = "Faz texturas HD a partir do seu próprio disco, uma única vez, e depois as usa"
 "Races show more of the table at the sides, in multiplayer too; menus stay 4:3. Online, the host's choice applies to everyone" = "As corridas mostram mais da mesa nas laterais, no multiplayer também; os menus continuam em 4:3. Online, a escolha do anfitrião vale para todos"
@@ -368,3 +367,5 @@
 "In each one a script held Atrus's note, opened the options book, saved, and loaded the save after a restart (macOS, Apple Silicon)" = "Em cada um, um script pegou no bilhete de Atrus, abriu o livro de opções, gravou e carregou o jogo gravado após reiniciar (macOS, Apple Silicon)"
 "The rest of the game, mouse, real controller, play on Windows and Linux" = "O resto do jogo, rato, comando real, jogar em Windows e Linux"
 "The books and the Ages beyond the island were not tried in French, German, Spanish or Italian." = "Os livros e as Eras para além da ilha não foram experimentados em francês, alemão, espanhol nem italiano."
+"Extra pictures in between for smoother motion" = "Imagens intermédias para um movimento mais fluido"
+"One Rack 'n Roll race (track 9) was measured too slow on an Apple M1 with HD textures at 4x: about 36 steps a second instead of 50, with gaps in the sound. The other races are being measured." = "Uma corrida Rack 'n Roll (circuito 9) foi medida demasiado lenta num Apple M1 com texturas HD a 4x: cerca de 36 passos por segundo em vez de 50, com falhas no som. As outras corridas estão a ser medidas."

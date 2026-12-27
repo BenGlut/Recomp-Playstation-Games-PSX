@@ -115,7 +115,6 @@
 "A race on green felt" = "Гонка по зелёному сукну"
 "Widescreen 16:9: more of the table at the sides, no stretching" = "Широкоформатный режим 16:9: по бокам видно больше стола, без растягивания"
 "Up to 8 players with eight controllers on one computer" = "До 8 игроков с восемью геймпадами на одном компьютере"
-"Every race at full speed, with extra pictures in between for smoother motion" = "Все гонки на полной скорости, с промежуточными кадрами для более плавного движения"
 "13 tracks that the single-player Challenge never shows" = "13 трасс, которых не увидеть в одиночном режиме Challenge"
 "Makes HD textures from your own disc, once, then uses them" = "Один раз делает HD-текстуры с вашего собственного диска, а затем использует их"
 "Races show more of the table at the sides, in multiplayer too; menus stay 4:3. Online, the host's choice applies to everyone" = "В гонках по бокам видно больше стола, в мультиплеере тоже; меню остаются в 4:3. По сети выбор хоста действует для всех"
@@ -368,3 +367,5 @@
 "In each one a script held Atrus's note, opened the options book, saved, and loaded the save after a restart (macOS, Apple Silicon)" = "На каждом скрипт взял записку Атруса, открыл книгу настроек, сохранился и загрузил сохранение после перезапуска (macOS, Apple Silicon)"
 "The rest of the game, mouse, real controller, play on Windows and Linux" = "Остальная часть игры, мышь, настоящий геймпад, игра на Windows и Linux"
 "The books and the Ages beyond the island were not tried in French, German, Spanish or Italian." = "Книги и Эпохи за пределами острова не проверялись на французском, немецком, испанском и итальянском."
+"Extra pictures in between for smoother motion" = "Промежуточные кадры для более плавного движения"
+"One Rack 'n Roll race (track 9) was measured too slow on an Apple M1 with HD textures at 4x: about 36 steps a second instead of 50, with gaps in the sound. The other races are being measured." = "Одна гонка Rack 'n Roll (трасса 9) шла слишком медленно на Apple M1 с HD-текстурами при 4x: около 36 шагов в секунду вместо 50, с провалами звука. Остальные гонки сейчас измеряются."

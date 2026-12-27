@@ -115,7 +115,6 @@
 "A race on green felt" = "緑のラシャの上でのレース"
 "Widescreen 16:9: more of the table at the sides, no stretching" = "16:9のワイド画面：引き伸ばさずに、テーブルを左右により広く表示"
 "Up to 8 players with eight controllers on one computer" = "1台のパソコンで、8個のコントローラーを使って最大8人プレイ"
-"Every race at full speed, with extra pictures in between for smoother motion" = "すべてのレースがフルスピード。中間フレームを加えて、動きをよりなめらかに"
 "13 tracks that the single-player Challenge never shows" = "1人用のChallenge（チャレンジ）では決して出てこない13コース"
 "Makes HD textures from your own disc, once, then uses them" = "自分のディスクからHDテクスチャを一度だけ作り、以後はそれを使う"
 "Races show more of the table at the sides, in multiplayer too; menus stay 4:3. Online, the host's choice applies to everyone" = "レース中、テーブルを左右により広く表示。マルチプレイにも対応。メニューは4:3のまま。オンラインでは、ホストの設定が全員に適用される"
@@ -368,3 +367,5 @@
 "In each one a script held Atrus's note, opened the options book, saved, and loaded the save after a restart (macOS, Apple Silicon)" = "それぞれの言語でスクリプトがアトラスのメモを手に取り、オプションの本を開き、セーブし、再起動後にそのセーブを読み込んだ（macOS、Apple Silicon）"
 "The rest of the game, mouse, real controller, play on Windows and Linux" = "ゲームの残りの部分、マウス、実物のコントローラー、Windows と Linux でのプレイ"
 "The books and the Ages beyond the island were not tried in French, German, Spanish or Italian." = "本と、島の外の時代は、フランス語、ドイツ語、スペイン語、イタリア語では試していません。"
+"Extra pictures in between for smoother motion" = "中間フレームを加えて、動きをよりなめらかに"
+"One Rack 'n Roll race (track 9) was measured too slow on an Apple M1 with HD textures at 4x: about 36 steps a second instead of 50, with gaps in the sound. The other races are being measured." = "Apple M1 で HD テクスチャを 4x で使ったとき、Rack 'n Roll のレースの 1 つ（コース 9）が遅いことを確認しました：毎秒 50 ステップのところ約 36 で、音切れもあります。ほかのレースは測定中です。"

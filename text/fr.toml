@@ -99,7 +99,6 @@
 "A race on green felt" = "Une course sur un tapis vert"
 "Widescreen 16:9: more of the table at the sides, no stretching" = "Écran large 16:9 : plus de table sur les côtés, sans étirement"
 "Up to 8 players with eight controllers on one computer" = "Jusqu'à 8 joueurs avec huit manettes sur un seul ordinateur"
-"Every race at full speed, with extra pictures in between for smoother motion" = "Toutes les courses à pleine vitesse, avec des images intermédiaires pour un mouvement plus fluide"
 "13 tracks that the single-player Challenge never shows" = "13 circuits que le mode Challenge en solo ne montre jamais"
 "Races show more of the table at the sides, in multiplayer too; menus stay 4:3. Online, the host's choice applies to everyone" = "Les courses montrent plus de table sur les côtés, à plusieurs aussi ; les menus restent en 4:3. En ligne, le choix de l'hôte s'applique à tous"
 "Keeps every race at 50 steps per second and can draw pictures in between (needs OpenGL). Made by Gregware-p" = "Garde toutes les courses à 50 pas par seconde et peut dessiner des images intermédiaires (avec OpenGL). Créé par Gregware-p"
@@ -368,3 +367,5 @@
 "In each one a script held Atrus's note, opened the options book, saved, and loaded the save after a restart (macOS, Apple Silicon)" = "Dans chacune, un script a pris le mot d'Atrus, ouvert le livre des options, sauvegardé, puis rechargé la sauvegarde après un redémarrage (macOS, Apple Silicon)"
 "The rest of the game, mouse, real controller, play on Windows and Linux" = "Le reste du jeu, la souris, une vraie manette, le jeu sous Windows et Linux"
 "The books and the Ages beyond the island were not tried in French, German, Spanish or Italian." = "Les livres et les Âges au-delà de l'île n'ont pas été essayés en français, en allemand, en espagnol ni en italien."
+"Extra pictures in between for smoother motion" = "Des images intermédiaires pour un mouvement plus fluide"
+"One Rack 'n Roll race (track 9) was measured too slow on an Apple M1 with HD textures at 4x: about 36 steps a second instead of 50, with gaps in the sound. The other races are being measured." = "Une course Rack 'n Roll (circuit 9) a été mesurée trop lente sur un Apple M1 avec les textures HD en 4x : environ 36 pas par seconde au lieu de 50, avec des coupures de son. Les autres courses sont en cours de mesure."
