@@ -1,5 +1,5 @@
 ---
-source_sha: "79e1d444eaa0"
+source_sha: "68802d07fc09"
 title: "自分で移植版を作る"
 description: "プログラミング経験者向け：これらのプロジェクトの作り方と、別のゲームで始める方法。"
 weight: 6
@@ -56,3 +56,4 @@ weight: 6
 - [Micro Maniacs](https://github.com/BenGlut/MicroManRecomp)
 - [Rayman](https://github.com/BenGlut/RaymanRecomp)
 - [Spyro the Dragon](https://github.com/BenGlut/SpyroRecomp)
+- [Myst](https://github.com/BenGlut/MystRecomp)

@@ -117,3 +117,15 @@ pics = [
   { name = "hill", w = 960, h = 720, alt = "The race goes up the hill" },
   { name = "replay", w = 960, h = 720, alt = "The replay of a Sunday Cup race" },
 ]
+
+[myst]
+credit = "Captured from Myst Recompiled 0.1.0, played by a script"
+pic = { name = "main", w = 960, h = 720, alt = "The dock of Myst island, with the stairs that climb to the great gear" }
+video = { w = 1280, h = 720, s = 8 }
+pics = [
+  { name = "title", w = 960, h = 720, alt = "The first book: the word Myst and a small picture that flies over the island" },
+  { name = "front", w = 960, h = 586, alt = "The stone front of the library on Myst island, its wooden door open" },
+  { name = "library", w = 960, h = 586, alt = "Inside the library: wooden walls, a bookcase and two paintings" },
+  { name = "shelves", w = 960, h = 586, alt = "The bookcase of the library, seen up close" },
+  { name = "journal", w = 960, h = 586, alt = "A journal of the library, open and written by hand" },
+]

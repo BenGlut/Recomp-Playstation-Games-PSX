@@ -1,0 +1,84 @@
+schema = 1
+id = "myst"
+name = "Myst Recompiled"
+original = "Myst"
+year = 1996
+serial = "SLES-00218"
+region = "Europe (PAL)"
+languages = ["en", "fr", "de", "es", "it"]
+summary = "Myst, the PlayStation version with its five languages, built from your own disc."
+saves = "saves` / `build-release/saves"
+after_build = ["Confirm BIOS and Disc", "PLAY"]
+
+[image]
+cue = 1
+bin = 1
+chd = false
+note = ""
+
+[exe]
+macos = "Myst"
+windows = "Myst.exe"
+linux = "Myst"
+
+[tools]
+macos = ["xcode-select --install", "brew install cmake ninja python"]
+windows = []
+linux = ["cmake", "ninja", "python3 (3.11 or newer)", "gcc/g++ or clang"]
+
+[build]
+time = "2 to 4 minutes"
+memory = "up to 0.7 GB"
+measured_on = "Mac mini M4 (time), MacBook M1 (memory), 16 GB"
+
+[systems]
+macos = "built"
+windows = "built"
+linux = "built"
+
+[hd]
+method = "none"
+switch = ""
+command = ""
+ai_pass = false
+time = ""
+size = ""
+needs = []
+
+[[adds]]
+id = "computer"
+text = "Myst as native code: a program of its own, not an emulator"
+
+[[adds]]
+id = "disc"
+text = "A free BIOS comes with the kit: no PlayStation BIOS is needed"
+
+[[status]]
+area = "Start, language menu, island, library"
+state = "Driven by a script on the macOS kit (Apple Silicon): English, the linking book, the dock and its switch, the path to the library, Atrus's note, inside the library a journal opened and two pages turned, save and reload. 30 minutes at 49.75 pictures a second without a sound gap (Mac mini M4)"
+
+[[status]]
+area = "Films and sound"
+state = "Opening film played to its end by a script; its sound matches the disc's track. Not listened to by a person"
+
+[[status]]
+area = "The rest of the game, other languages, mouse, real controller, play on Windows and Linux"
+state = "Not tested yet"
+
+[[known_issues]]
+text = "Only a script has played it: no person has played it yet."
+
+[[known_issues]]
+text = "French, German, Spanish and Italian are in the first menu but not tested."
+
+[[known_issues]]
+text = "The Ages beyond the island have not been played."
+
+[[known_issues]]
+text = "No HD textures yet."
+
+[[known_issues]]
+text = "On the save screen, some letters of \"No Memory Card\" stay behind the blocks on the left, as in the original."
+
+[[known_issues]]
+text = "The mouse and a real controller are not tested."

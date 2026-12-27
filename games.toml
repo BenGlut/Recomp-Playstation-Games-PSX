@@ -62,3 +62,10 @@ repo = "BenGlut/SpyroRecomp"
 branch = "main"
 accent = "#0a6c7c"
 accent_dark = "#4fd3e6"
+
+[[game]]
+id = "myst"
+repo = "BenGlut/MystRecomp"
+branch = "main"
+accent = "#55701f"
+accent_dark = "#b5d27a"
