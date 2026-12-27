@@ -305,6 +305,7 @@
 "about 460 MB" = "約460MB"
 "HD pictures 4 times larger, made on your computer from your own disc; the far backdrops and the full-screen pictures stay original" = "自分のディスクから自分のパソコンで作る、4倍の大きさのHD画像。遠くの背景と全画面の画像は元のまま"
 "HD pictures need about 2.2 GB of memory (0.8 GB without them); 261 of the 1001 pictures load late, so the original may show for a moment." = "HD画像には約2.2GBのメモリが必要です（なしの場合は0.8GB）。1001枚のうち261枚は読み込みが遅れるため、元の画像が一瞬表示されることがあります。"
+"With HD on, rain looks like small dots: a drop loses the light line in its middle." = "HDをオンにすると、雨が小さな点のように見えます。雨粒の中央の明るい線が消えるためです。"
 "With HD on, heavy work beside the game (a large build, for example) can cause short sound gaps." = "HDをオンにすると、ゲームと同時に重い作業（大きなビルドなど）を行ったときに、音が短く途切れることがあります。"
 "about 2 minutes on an M4 Mac, 4 on an M1" = "M4のMacで約2分、M1で約4分"
 "Optional 16:9, off by default: more of the arena at both sides; faces, timer and texts keep their shape" = "16:9表示を選択可能（初期設定はオフ）。アリーナの左右がより広く見え、顔、タイマー、文字の形はそのまま"

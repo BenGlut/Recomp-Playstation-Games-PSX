@@ -305,6 +305,7 @@
 "about 460 MB" = "约 460 MB"
 "HD pictures 4 times larger, made on your computer from your own disc; the far backdrops and the full-screen pictures stay original" = "高清图像放大 4 倍，在你的电脑上用你自己的光盘制作；远处的背景和全屏图片保持原样"
 "HD pictures need about 2.2 GB of memory (0.8 GB without them); 261 of the 1001 pictures load late, so the original may show for a moment." = "高清图像需要约 2.2 GB 内存（不使用时为 0.8 GB）；1001 张图像中有 261 张加载较晚，因此可能会短暂看到原图。"
+"With HD on, rain looks like small dots: a drop loses the light line in its middle." = "开启高清时，雨看起来像小点：雨滴失去了中间的亮线。"
 "With HD on, heavy work beside the game (a large build, for example) can cause short sound gaps." = "开启高清时，如果同时进行繁重的工作（例如大型编译），声音可能会短暂中断。"
 "about 2 minutes on an M4 Mac, 4 on an M1" = "M4 Mac 上约 2 分钟，M1 上约 4 分钟"
 "Optional 16:9, off by default: more of the arena at both sides; faces, timer and texts keep their shape" = "可选 16:9，默认关闭：竞技场两侧能看到更多内容；头像、计时器和文字保持原有比例"
