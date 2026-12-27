@@ -83,6 +83,7 @@ for p, g in pages.items():
         t = t / 'index.html' if path.endswith('/') else t
         if not t.is_file(): err('dead link: %s' % l)
         elif q.fragment and t in pages and urllib.parse.unquote(q.fragment) not in pages[t].ids: err('dead anchor: %s' % l)
+    if 'data-stage' in raw and not re.search(r'<canvas width="?1280"? height="?720"? data-dots', raw): err('the console side has not the shape of the clip: the two sides would not line up')
     if len(raw.encode()) > BUD['html_kb'] * 1000: err('page of %d KB' % (len(raw) / 1000))
 for what, d in (('title', titles), ('description', descs)):
     bad += ['same %s: %s' % (what, ', '.join(v)) for k, v in d.items() if len(v) > 1]
