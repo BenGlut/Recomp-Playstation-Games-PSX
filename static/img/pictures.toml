@@ -14,7 +14,7 @@ pics = [
 [final-bout]
 wall = "goku-cell"
 compare = true
-credit = "Clips captured from Dragon Ball - Final Bout Recompiled 0.3.1, HD textures on, 60 pictures a second; other pictures from 0.1.0"
+credit = "Clips captured from Dragon Ball - Final Bout Recompiled 0.3.2, HD textures on, 60 pictures a second; other pictures from 0.1.0"
 pic = { name = "main", w = 960, h = 720, alt = "Super Vegeta charges up energy in front of Cell on a green plain" }
 video = { w = 1280, h = 720, s = 8 }
 pics = [
