@@ -1,0 +1,3 @@
+{{- /* the languages the game itself can be played in, written out: not the languages of this site */ -}}
+{{- $l := slice -}}{{- range .languages -}}{{- $l = $l | append (T (printf "in_%s" .)) -}}{{- end -}}
+<p class="tongue" data-n="{{ len $l }}">{{ partial "icon.html" "language" }}<span><b>{{ T "g_langs" }}</b> {{ delimit $l ", " }}</span></p>

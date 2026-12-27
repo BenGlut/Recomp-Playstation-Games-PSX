@@ -8,10 +8,15 @@
 .hdhero .lead{margin:0;color:var(--fg);font-weight:600;line-height:1.35;max-inline-size:32rem}
 /* the comparison takes the whole width of the window: the difference has to be seen */
 .hh-cmp .screen{margin-inline:calc(var(--in)*-1);aspect-ratio:auto;block-size:min(56.25vw,100svh - 5rem);min-block-size:min(56.25vw,20rem)}
-.tabs{list-style:none;margin:0;padding:0;display:grid;grid-template-columns:repeat(3,1fr)}
-.tabs button{inline-size:100%;block-size:100%;min-block-size:48px;border:0;border-block-start:4px solid var(--line);text-align:start;padding:.6rem .6rem .5rem 0;font-weight:650;color:var(--mut);line-height:1.25}
+.tabs{list-style:none;margin:0 calc(var(--in)*-1);padding:0 var(--in) .9rem;display:flex;gap:.8rem;overflow-x:auto;overscroll-behavior-x:contain;scrollbar-width:none}
+.tabs::-webkit-scrollbar{display:none}
+.tabs li{flex:1 0 7.6rem}
+.tabs button{display:flex;flex-direction:column;inline-size:100%;block-size:100%;border:0;padding:0;text-align:start;font-weight:650;font-size:.92rem;color:var(--mut);line-height:1.25}
+.tabs img{display:block;inline-size:100%;block-size:auto;aspect-ratio:16/9;object-fit:cover;opacity:.62}
+.tabs b{border-block-start:4px solid var(--line);padding-block-start:.45rem;font-weight:650}
 .tabs button:hover,.tabs [aria-pressed=true]{color:var(--fg)}
-.tabs [aria-pressed=true]{border-color:var(--acc)}
+.tabs button:hover img,.tabs [aria-pressed=true] img{opacity:1}
+.tabs [aria-pressed=true] b{border-color:var(--acc)}
 .hh-cmp .note{color:var(--mut);margin-block-start:.9rem}
 .note p{margin:0;max-inline-size:60rem}.note p:first-child{color:var(--fg);font-weight:650}
 .nums{display:grid;grid-template-columns:1fr 1fr;gap:1px;background:var(--line);border:1px solid var(--line);margin:0;align-self:end}

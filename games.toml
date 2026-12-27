@@ -1,4 +1,4 @@
-# The games of the site, in the order they are shown. To add a game: one block here, facts/<id>.toml (or
+# The games of the site; the pages show the most downloaded first (tools/fetch.py). To add a game: one block here, facts/<id>.toml (or
 # site/game.toml in the game's repository), pictures in static/img/<id>/, translations in text/<lang>.toml.
 [[game]]
 id = "final-bout"

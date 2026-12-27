@@ -115,8 +115,9 @@ def main():
         print('::warning::search API failed (%s), using the count of the live site' % e)
         previous = previous or get(SITE + '/data/games.json')
         up = previous.get('upstream', {})
+    order = sorted(games, key=lambda i: -(games[i]['live'].get('downloads') or 0))   # the most downloaded first, counted again at each build (every 6 hours)
     write(ROOT / 'data/games.json', games)
-    write(ROOT / 'data/site.json', {'order': [c['id'] for c in conf], 'checked': now, 'releases': rel, 'upstream': up})
+    write(ROOT / 'data/site.json', {'order': order, 'checked': now, 'releases': rel, 'upstream': up})
     write(ROOT / 'static/data/games.json', {'schema': 1, 'checked': now, 'site': SITE + '/', 'upstream': up, 'games': games})
     langs = list(tomllib.loads((ROOT / 'hugo.toml').read_text())['languages'])
     offers, text = {}, {}

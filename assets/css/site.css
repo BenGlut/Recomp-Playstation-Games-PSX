@@ -198,6 +198,9 @@ main>section.wrap{padding-block:clamp(4rem,8vw,7.5rem)}
 .shot:hover .clip{transform:scale(1.04)}
 .game h3{font-size:1.75rem}
 .lbl{color:var(--mut);margin-block-end:.5rem}
+.tongue{display:flex;gap:.6rem;align-items:flex-start;margin-block:.7rem;line-height:1.45}
+.tongue .i{flex:none;margin-block-start:.12em;color:var(--acc)}
+.over .tongue{max-inline-size:32rem}
 .px-in{position:relative}
 .px-in>.grain{position:absolute;inset:0;inline-size:100%;block-size:100%;image-rendering:pixelated;object-fit:cover}
 .faq{border-block-start:1px solid var(--line)}

@@ -49,7 +49,11 @@ jobs:
         run: hugo --minify --panicOnWarning
       - name: Check the pages
         run: python3 tools/check_site.py public
+      - name: Look at the pages in Chrome (both sides of each line, languages, order)
+        timeout-minutes: 5
+        run: node tools/check_look.mjs public
       - uses: actions/upload-pages-artifact@v3
+        if: ${{ !cancelled() }}   # also after a failed look, to see it; the deploy below needs every check
         with:
           path: public
 

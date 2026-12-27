@@ -150,7 +150,8 @@
     var low = d.createElement('canvas'), lo = low.getContext('2d'), r = box.querySelector('input'), pp = bar.querySelector('.pp'), cap = box.querySelector('.cap.a');
     var zoom = 1, y = 50, con = true, play = moving, on = false, held = false;
     var lines = +box.dataset.lines, dots = Math.round(lines * 16 / 9);   // of the console's 240 lines, how many this part of the picture covers
-    v.muted = v.loop = v.playsInline = true; v.preload = 'none';
+    v.muted = v.playsInline = true; v.preload = 'none';
+    v.addEventListener('ended', function () { if (box.dispatchEvent(new Event('done', { cancelable: true }))) { v.currentTime = 0; go(); } });
     function draw() {
       var w = v.videoWidth, h = v.videoHeight / 2, sw = w / zoom, sh = h / zoom, x = (w - sw) * r.value / 100, t = (h - sh) * y / 100;
       if (!w || v.readyState < 2) return;

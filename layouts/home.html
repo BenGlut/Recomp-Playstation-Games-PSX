@@ -47,7 +47,7 @@
 <article class="game g-{{ $g.id }}">
   <a class="shot" href="{{ $page.RelPermalink }}" tabindex="-1" aria-hidden="true">{{ partial "clip.html" $g }}</a>
   <h3><a href="{{ $page.RelPermalink }}">{{ $g.original }}</a> <small>{{ $g.year }}</small></h3>
-  <p>{{ partial "gt.html" $g.summary }}</p>
+  <p>{{ partial "gt.html" $g.summary }}</p>{{ partial "tongue.html" $g }}
   <p class="lbl">{{ T "cta_install" }}{{ with $g.live.version }} · {{ T "col_version" }} <bdi>{{ . }}</bdi>{{ else }} · {{ T "plate_soon" }}{{ end }}</p>{{ partial "osbuttons.html" (merge $g (dict "short" true)) }}
 </article>
 {{ end }}</div></section>
