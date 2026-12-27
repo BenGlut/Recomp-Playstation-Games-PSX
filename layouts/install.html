@@ -15,6 +15,7 @@
   <p class="see"><strong>{{ T "i_see" }}</strong> {{ T "i_s1_see" (dict "exe" $exe) | markdownify }}</p></li>
 <li id="disc"><h2 class="ic">{{ partial "icon.html" "disc" }}{{ T "i_s2" }}</h2>
   {{ with $g.image.warning }}<p class="warn">{{ partial "gt.html" . }}</p>{{ end }}
+  {{ partial "need.html" $g }}
   <p>{{ T "i_s2_text" (dict "serial" $g.serial "image" (partial "image.html" $g)) | markdownify }}{{ with $g.image.note }} {{ partial "gt.html" . }}{{ end }}</p>
   <p>{{ T "i_s2_how" | markdownify }}</p>
   <p class="see"><strong>{{ T "i_see" }}</strong> {{ T "i_s2_see" | markdownify }}</p></li>

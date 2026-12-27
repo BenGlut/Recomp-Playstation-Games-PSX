@@ -5,6 +5,7 @@
 
 - {{ T "plate_serial" }}: {{ $g.serial }}, {{ partial "gt.html" $g.region | plainify }}, {{ partial "image.html" $g }}
 {{ $l := slice }}{{ range $g.languages }}{{ $l = $l | append (T (printf "in_%s" .)) }}{{ end }}- {{ T "g_langs" }} {{ delimit $l ", " }}
+- {{ T "g_disc" }} {{ delimit (partial "discs.html" $g) ", " }}
 - {{ T "plate_version" }}: {{ or $g.live.version (T "plate_soon") }}{{ with $g.live.date }} ({{ . }}){{ end }}
 {{ range slice "macos" "windows" "linux" }}{{ $os := . }}- {{ partial "osname.html" . }}: {{ T (printf "sys_%s" (index $g.systems .)) }}{{ with site.GetPage (printf "/games/%s/install/%s" $g.id .) }}, [{{ T "cta_install" }}]({{ .Permalink }}){{ end }}
 {{ end }}- {{ T "g_repo" }}: https://github.com/{{ $g.repo }}

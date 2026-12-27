@@ -1,0 +1,15 @@
+{{- /* the exact edition of the disc each game was made from, as disc catalogues name it. A name only: this site never links to a copy of a game */ -}}
+{{- $d := dict
+  "crash-bandicoot-3-warped" (slice "Crash Bandicoot 3 - Warped (Europe, Australia) (En,Fr,De,Es,It)")
+  "crash-bash" (slice "Crash Bash (Europe) (En,Fr,De,Es,It)")
+  "final-bout" (slice "Dragon Ball - Final Bout (Europe)")
+  "gran-turismo-2" (slice "Gran Turismo 2 (Europe) (En,Fr,De,Es,It) (Disc 1) (Arcade Mode)" "Gran Turismo 2 (Europe) (En,Fr,De,Es,It) (Disc 2) (Gran Turismo Mode)")
+  "gta" (slice "Grand Theft Auto (Europe) (En,Fr,De,It) (EDC)")
+  "micro-machines-v3" (slice "Micro Machines V3 (Europe) (En,Fr,De,Es,It) (EDC)")
+  "micro-maniacs" (slice "Micro Maniacs (Europe) (En,Fr,De,Es,It)")
+  "myst" (slice "Myst (Europe) (En,Fr,De,Es,It)")
+  "rayman" (slice "Rayman (Europe) (En,Fr,De)")
+  "spyro-the-dragon" (slice "Spyro the Dragon (Europe, Australia) (En,Fr,De,Es,It)")
+  "tekken-3" (slice "Tekken 3 (Europe, Australia)")
+-}}
+{{- $n := index $d .id -}}{{- if not $n -}}{{- errorf "layouts/_partials/discs.html: no disc name for %s" .id -}}{{- end -}}{{- return $n -}}

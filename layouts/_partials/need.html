@@ -1,0 +1,1 @@
+<p class="tongue need">{{ partial "icon.html" "disc" }}<span><b>{{ T "g_disc" }}</b> {{ range $i, $n := partial "discs.html" . }}{{ if $i }}, {{ end }}<bdi>{{ $n }}</bdi>{{ end }} (<bdi>{{ .serial }}</bdi>). {{ T "g_disc_ref" }}</span></p>
