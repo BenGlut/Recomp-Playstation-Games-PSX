@@ -359,7 +359,6 @@
 "On the save screen, some letters of \"No Memory Card\" stay behind the blocks on the left, as in the original." = "在存档界面，“No Memory Card”的部分字母会留在左侧方块后面，与原版相同。"
 "The mouse and a real controller are not tested." = "鼠标和真实手柄未经测试。"
 "With HD textures, the films stay original. The shadows of objects on the tables are HD with the OpenGL renderer only." = "启用高清纹理时，影片保持原样。桌上物体的阴影仅在使用 OpenGL 渲染器时为高清。"
-"A save state made in the middle of a race and loaded after a restart shows the original shadows until the next race loads." = "在比赛中途创建的即时存档，重启后读取时会显示原版阴影，直到下一场比赛载入。"
 "up to 1.8 GB, measured on an Apple Silicon Mac over 14 circuits in one session" = "最高 1.8 GB，在 Apple Silicon Mac 上连续跑 14 条赛道测得"
 "Save states made before 0.5.0 do not load. Save on the memory card before you update." = "0.5.0 之前创建的即时存档无法读取。更新前请先保存到记忆卡。"
 "Runs the 1492 game functions that are rewritten in C instead of the original code. No visible change; for modders. Not tested online" = "运行 1492 个用 C 重写的游戏函数，代替原始代码。没有可见变化；面向模组作者。未经联机测试"
@@ -369,3 +368,4 @@
 "The books and the Ages beyond the island were not tried in French, German, Spanish or Italian." = "岛屿之外的书籍与时代尚未用法语、德语、西班牙语或意大利语测试。"
 "Extra pictures in between for smoother motion" = "插入额外的中间帧，动作更流畅"
 "One Rack 'n Roll race (track 9) was measured too slow on an Apple M1 with HD textures at 4x: about 36 steps a second instead of 50, with gaps in the sound. The other races are being measured." = "在 Apple M1 上以 4x 开启高清纹理时，一场 Rack 'n Roll 比赛（第 9 赛道）测得速度过慢：每秒约 36 步而非 50 步，且声音有中断。其他比赛正在测量中。"
+"Loading a save state during a race brings back the original shadows until the next race loads." = "在比赛中读取即时存档后，会恢复为原始阴影，直到载入下一场比赛。"

@@ -359,7 +359,6 @@
 "On the save screen, some letters of \"No Memory Card\" stay behind the blocks on the left, as in the original." = "Na ekranie zapisu niektóre litery napisu „No Memory Card” pozostają za blokami po lewej, jak w oryginale."
 "The mouse and a real controller are not tested." = "Mysz i prawdziwy kontroler nie były testowane."
 "With HD textures, the films stay original. The shadows of objects on the tables are HD with the OpenGL renderer only." = "Z teksturami HD filmy pozostają oryginalne. Cienie przedmiotów na stołach są w HD tylko z rendererem OpenGL."
-"A save state made in the middle of a race and loaded after a restart shows the original shadows until the next race loads." = "Stan zapisany w środku wyścigu i wczytany po ponownym uruchomieniu pokazuje oryginalne cienie do wczytania następnego wyścigu."
 "up to 1.8 GB, measured on an Apple Silicon Mac over 14 circuits in one session" = "do 1,8 GB, zmierzone na Macu z Apple Silicon podczas 14 torów z rzędu"
 "Save states made before 0.5.0 do not load. Save on the memory card before you update." = "Szybkie zapisy sprzed wersji 0.5.0 nie wczytują się. Przed aktualizacją zapisz grę na karcie pamięci."
 "Runs the 1492 game functions that are rewritten in C instead of the original code. No visible change; for modders. Not tested online" = "Uruchamia 1492 funkcje gry przepisane na C zamiast oryginalnego kodu. Brak widocznych zmian; dla moderów. Nietestowane online"
@@ -369,3 +368,4 @@
 "The books and the Ages beyond the island were not tried in French, German, Spanish or Italian." = "Książek i Epok poza wyspą nie sprawdzono po francusku, niemiecku, hiszpańsku ani włosku."
 "Extra pictures in between for smoother motion" = "Dodatkowe klatki pośrednie dla płynniejszego ruchu"
 "One Rack 'n Roll race (track 9) was measured too slow on an Apple M1 with HD textures at 4x: about 36 steps a second instead of 50, with gaps in the sound. The other races are being measured." = "Jeden wyścig Rack 'n Roll (trasa 9) okazał się za wolny na Apple M1 z teksturami HD przy 4x: około 36 kroków na sekundę zamiast 50, z przerwami w dźwięku. Pozostałe wyścigi są w trakcie pomiarów."
+"Loading a save state during a race brings back the original shadows until the next race loads." = "Wczytanie zapisu stanu podczas wyścigu przywraca oryginalne cienie do czasu wczytania następnego wyścigu."

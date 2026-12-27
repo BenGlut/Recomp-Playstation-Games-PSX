@@ -359,7 +359,6 @@
 "On the save screen, some letters of \"No Memory Card\" stay behind the blocks on the left, as in the original." = "セーブ画面では、「No Memory Card」の一部の文字が左側のブロックの後ろに残ります。オリジナルと同じです。"
 "The mouse and a real controller are not tested." = "マウスと実物のコントローラーは未テストです。"
 "With HD textures, the films stay original. The shadows of objects on the tables are HD with the OpenGL renderer only." = "HD テクスチャを使っても、ムービーは元のままです。テーブル上の物の影が HD になるのは OpenGL レンダラーのときだけです。"
-"A save state made in the middle of a race and loaded after a restart shows the original shadows until the next race loads." = "レース途中のステートセーブを再起動後に読み込むと、次のレースが読み込まれるまで元の影が表示されます。"
 "up to 1.8 GB, measured on an Apple Silicon Mac over 14 circuits in one session" = "最大 1.8 GB（Apple Silicon Mac で 14 コースを続けて走って測定）"
 "Save states made before 0.5.0 do not load. Save on the memory card before you update." = "0.5.0 より前に作ったステートセーブは読み込めません。更新する前にメモリーカードへセーブしてください。"
 "Runs the 1492 game functions that are rewritten in C instead of the original code. No visible change; for modders. Not tested online" = "元のコードの代わりに、C で書き直した 1492 個のゲーム関数を実行します。見た目は変わりません。MOD 制作者向け。オンラインでは未検証"
@@ -369,3 +368,4 @@
 "The books and the Ages beyond the island were not tried in French, German, Spanish or Italian." = "本と、島の外の時代は、フランス語、ドイツ語、スペイン語、イタリア語では試していません。"
 "Extra pictures in between for smoother motion" = "中間フレームを加えて、動きをよりなめらかに"
 "One Rack 'n Roll race (track 9) was measured too slow on an Apple M1 with HD textures at 4x: about 36 steps a second instead of 50, with gaps in the sound. The other races are being measured." = "Apple M1 で HD テクスチャを 4x で使ったとき、Rack 'n Roll のレースの 1 つ（コース 9）が遅いことを確認しました：毎秒 50 ステップのところ約 36 で、音切れもあります。ほかのレースは測定中です。"
+"Loading a save state during a race brings back the original shadows until the next race loads." = "レース中にステートセーブを読み込むと、次のレースが読み込まれるまで元の影に戻ります。"

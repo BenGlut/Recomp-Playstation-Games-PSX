@@ -359,7 +359,6 @@
 "On the save screen, some letters of \"No Memory Card\" stay behind the blocks on the left, as in the original." = "На экране сохранения некоторые буквы надписи «No Memory Card» остаются за блоками слева, как в оригинале."
 "The mouse and a real controller are not tested." = "Мышь и настоящий контроллер не проверены."
 "With HD textures, the films stay original. The shadows of objects on the tables are HD with the OpenGL renderer only." = "С HD-текстурами ролики остаются оригинальными. Тени предметов на столах показываются в HD только с рендерером OpenGL."
-"A save state made in the middle of a race and loaded after a restart shows the original shadows until the next race loads." = "Быстрое сохранение, сделанное посреди гонки и загруженное после перезапуска, показывает оригинальные тени до загрузки следующей гонки."
 "up to 1.8 GB, measured on an Apple Silicon Mac over 14 circuits in one session" = "до 1,8 ГБ, измерено на Mac с Apple Silicon за 14 трасс подряд"
 "Save states made before 0.5.0 do not load. Save on the memory card before you update." = "Быстрые сохранения, сделанные до версии 0.5.0, не загружаются. Перед обновлением сохранитесь на карту памяти."
 "Runs the 1492 game functions that are rewritten in C instead of the original code. No visible change; for modders. Not tested online" = "Выполняет 1492 функции игры, переписанные на C, вместо оригинального кода. Видимых изменений нет; для мододелов. По сети не проверено"
@@ -369,3 +368,4 @@
 "The books and the Ages beyond the island were not tried in French, German, Spanish or Italian." = "Книги и Эпохи за пределами острова не проверялись на французском, немецком, испанском и итальянском."
 "Extra pictures in between for smoother motion" = "Промежуточные кадры для более плавного движения"
 "One Rack 'n Roll race (track 9) was measured too slow on an Apple M1 with HD textures at 4x: about 36 steps a second instead of 50, with gaps in the sound. The other races are being measured." = "Одна гонка Rack 'n Roll (трасса 9) шла слишком медленно на Apple M1 с HD-текстурами при 4x: около 36 шагов в секунду вместо 50, с провалами звука. Остальные гонки сейчас измеряются."
+"Loading a save state during a race brings back the original shadows until the next race loads." = "При загрузке сохранения состояния во время гонки возвращаются исходные тени, пока не загрузится следующая гонка."

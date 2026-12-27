@@ -359,7 +359,6 @@
 "On the save screen, some letters of \"No Memory Card\" stay behind the blocks on the left, as in the original." = "No ecrã de gravação, algumas letras de “No Memory Card” ficam atrás dos blocos à esquerda, como no original."
 "The mouse and a real controller are not tested." = "O rato e um comando real não foram testados."
 "With HD textures, the films stay original. The shadows of objects on the tables are HD with the OpenGL renderer only." = "Com texturas HD, os filmes continuam originais. As sombras dos objetos nas mesas só ficam em HD com o renderizador OpenGL."
-"A save state made in the middle of a race and loaded after a restart shows the original shadows until the next race loads." = "Um estado gravado a meio de uma corrida e carregado depois de reiniciar mostra as sombras originais até a corrida seguinte ser carregada."
 "up to 1.8 GB, measured on an Apple Silicon Mac over 14 circuits in one session" = "até 1,8 GB, medido num Mac Apple Silicon em 14 circuitos seguidos"
 "Save states made before 0.5.0 do not load. Save on the memory card before you update." = "Os estados gravados antes da 0.5.0 não carregam. Grave no cartão de memória antes de atualizar."
 "Runs the 1492 game functions that are rewritten in C instead of the original code. No visible change; for modders. Not tested online" = "Executa as 1492 funções do jogo reescritas em C em vez do código original. Sem mudança visível; para modders. Não testado online"
@@ -369,3 +368,4 @@
 "The books and the Ages beyond the island were not tried in French, German, Spanish or Italian." = "Os livros e as Eras para além da ilha não foram experimentados em francês, alemão, espanhol nem italiano."
 "Extra pictures in between for smoother motion" = "Imagens intermédias para um movimento mais fluido"
 "One Rack 'n Roll race (track 9) was measured too slow on an Apple M1 with HD textures at 4x: about 36 steps a second instead of 50, with gaps in the sound. The other races are being measured." = "Uma corrida Rack 'n Roll (circuito 9) foi medida demasiado lenta num Apple M1 com texturas HD a 4x: cerca de 36 passos por segundo em vez de 50, com falhas no som. As outras corridas estão a ser medidas."
+"Loading a save state during a race brings back the original shadows until the next race loads." = "Carregar um estado guardado durante uma corrida traz de volta as sombras originais até ser carregada a corrida seguinte."
