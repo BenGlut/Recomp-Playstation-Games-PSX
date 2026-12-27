@@ -1,5 +1,5 @@
 ---
-source_sha: "68802d07fc09"
+source_sha: "c778ede0a085"
 title: "自分で移植版を作る"
 description: "プログラミング経験者向け：これらのプロジェクトの作り方と、別のゲームで始める方法。"
 weight: 6
@@ -57,3 +57,4 @@ weight: 6
 - [Rayman](https://github.com/BenGlut/RaymanRecomp)
 - [Spyro the Dragon](https://github.com/BenGlut/SpyroRecomp)
 - [Myst](https://github.com/BenGlut/MystRecomp)
+- [Tekken 3](https://github.com/BenGlut/Tekken3Recomp)

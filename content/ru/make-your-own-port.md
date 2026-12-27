@@ -1,5 +1,5 @@
 ---
-source_sha: "68802d07fc09"
+source_sha: "c778ede0a085"
 title: "Сделать свой порт"
 description: "Для тех, кто уже программирует: как устроены эти проекты и как начать такой же для другой игры."
 weight: 6
@@ -57,3 +57,4 @@ weight: 6
 - [Rayman](https://github.com/BenGlut/RaymanRecomp)
 - [Spyro the Dragon](https://github.com/BenGlut/SpyroRecomp)
 - [Myst](https://github.com/BenGlut/MystRecomp)
+- [Tekken 3](https://github.com/BenGlut/Tekken3Recomp)

@@ -1,5 +1,5 @@
 ---
-source_sha: "68802d07fc09"
+source_sha: "c778ede0a085"
 title: "Zrób własny port"
 description: "Dla osób, które już programują: jak powstają te projekty i jak zacząć własny dla innej gry."
 weight: 6
@@ -57,3 +57,4 @@ Wszystkie projekty są publiczne. Każdy ma plik `NOTES.md`, który wyjaśnia, j
 - [Rayman](https://github.com/BenGlut/RaymanRecomp)
 - [Spyro the Dragon](https://github.com/BenGlut/SpyroRecomp)
 - [Myst](https://github.com/BenGlut/MystRecomp)
+- [Tekken 3](https://github.com/BenGlut/Tekken3Recomp)

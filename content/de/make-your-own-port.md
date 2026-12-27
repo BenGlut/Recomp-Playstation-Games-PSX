@@ -1,5 +1,5 @@
 ---
-source_sha: "68802d07fc09"
+source_sha: "c778ede0a085"
 title: "Eigene Portierung"
 description: "Für alle, die schon programmieren: wie diese Projekte entstehen und wie man eines für ein anderes Spiel beginnt."
 weight: 6
@@ -57,3 +57,4 @@ Die Projekte sind öffentlich. Jedes hat eine Datei `NOTES.md`, die erklärt, wi
 - [Rayman](https://github.com/BenGlut/RaymanRecomp)
 - [Spyro the Dragon](https://github.com/BenGlut/SpyroRecomp)
 - [Myst](https://github.com/BenGlut/MystRecomp)
+- [Tekken 3](https://github.com/BenGlut/Tekken3Recomp)

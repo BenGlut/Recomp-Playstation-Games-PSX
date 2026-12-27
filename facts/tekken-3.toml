@@ -1,0 +1,113 @@
+# Facts for the public site. "played" = the game was played on that system; "built" = a kit was built and checked there; "untested" = neither.
+schema = 1
+id = "tekken-3"
+name = "Tekken 3 Recompiled"
+original = "Tekken 3"
+year = 1998
+serial = "SCES-01237"
+region = "Europe (PAL)"
+languages = ["en"]
+summary = "The 3D fighting game, built on your computer from your own disc."
+saves = "saves` / `build-release/saves"
+after_build = ["Confirm BIOS and Disc", "PLAY"]
+
+[image]
+cue = 1
+bin = 3
+chd = false
+note = "Keep all 3 .bin files beside the .cue: tracks 2 and 3 are audio."
+
+[exe]
+macos = "Tekken_3"
+windows = "Tekken_3.exe"
+linux = "Tekken_3"
+
+[tools]
+macos = ["xcode-select --install", "brew install cmake ninja python"]
+windows = []
+linux = ["cmake", "ninja", "python3 (3.11 or newer)", "gcc/g++ or clang"]
+
+[build]
+time = "a little over 2 minutes"
+memory = ""
+measured_on = "Mac mini M4, 2026-12-27"
+
+[systems]
+macos = "played"
+windows = "built"
+linux = "built"
+
+[hd]
+method = "none"
+switch = ""
+command = ""
+ai_pass = false
+time = ""
+size = ""
+needs = []
+
+[[adds]]
+id = "computer"
+text = "Tekken 3 as native code: a program of its own, not an emulator"
+
+[[adds]]
+id = "disc"
+text = "A free BIOS comes with the kit: no PlayStation BIOS is needed"
+
+[[controls]]
+pad = "D-pad"
+action = "Move, jump, crouch"
+
+[[controls]]
+pad = "Square"
+action = "Left punch"
+
+[[controls]]
+pad = "Triangle"
+action = "Right punch"
+
+[[controls]]
+pad = "Cross"
+action = "Left kick; choose your fighter and in the option menus"
+
+[[controls]]
+pad = "Circle"
+action = "Right kick"
+
+[[controls]]
+pad = "Start"
+action = "Open the title menu and choose a mode, pause"
+
+[[status]]
+area = "Title, menus, and a fight in arcade, VS, team battle, time attack, survival, Tekken Force and practice"
+state = "Works, played by a script on macOS"
+
+[[status]]
+area = "30 minutes of arcade fights without a stop, up to arcade stage 4"
+state = "Works, played by a script on macOS at internal resolution 4x: no sound gap, no crash"
+
+[[status]]
+area = "The ten arenas of the starting fighters, each fought in practice"
+state = "Works, played by a script on macOS (MacBook Pro M1, internal resolution 4x): about 50 pictures a second, no sound gap"
+
+[[status]]
+area = "Arcade stage 5 onwards, the endings, Theatre, Tekken Ball, unlocked fighters"
+state = "Not tested yet"
+
+[[status]]
+area = "Memory card: options saved, found again after a restart"
+state = "Works, played by a script on macOS"
+
+[[status]]
+area = "Speed"
+state = "The console's own: 49.99 pictures a second in the fights at internal resolution 4x, the default; 49.75 in the opening film (Mac mini M4)"
+
+[[status]]
+area = "Two players on one computer, a real controller"
+state = "A script reached a VS fight with two pads; a person has not played it, a real controller is not tested"
+
+[[known_issues]]
+text = "So far the game has only been played by a script on macOS, not by a person."
+
+[[known_issues]]
+text = "Windows and Linux kits are built but not played."

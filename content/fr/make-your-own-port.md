@@ -1,5 +1,5 @@
 ---
-source_sha: "68802d07fc09"
+source_sha: "c778ede0a085"
 title: "Créer votre propre portage"
 description: "Pour celles et ceux qui programment déjà : comment ces projets sont faits, et comment en commencer un pour un autre jeu."
 weight: 6
@@ -57,3 +57,4 @@ Les projets sont publics. Chacun a un fichier `NOTES.md` qui explique le fonctio
 - [Rayman](https://github.com/BenGlut/RaymanRecomp)
 - [Spyro the Dragon](https://github.com/BenGlut/SpyroRecomp)
 - [Myst](https://github.com/BenGlut/MystRecomp)
+- [Tekken 3](https://github.com/BenGlut/Tekken3Recomp)

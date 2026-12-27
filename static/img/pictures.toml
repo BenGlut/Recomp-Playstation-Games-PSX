@@ -130,3 +130,14 @@ pics = [
   { name = "shelves", w = 960, h = 586, alt = "The bookcase of the library, seen up close" },
   { name = "journal", w = 960, h = 586, alt = "A journal of the library, open and written by hand" },
 ]
+
+[tekken-3]
+credit = "Captured from Tekken 3 Recompiled 0.1.0 at 4x, played by a script"
+pic = { name = "main", w = 960, h = 720, alt = "Ling Xiaoyu kicks Hwoarang in the courtyard of a temple" }
+video = { w = 1280, h = 720, s = 8 }
+pics = [
+  { name = "title", w = 960, h = 720, alt = "The title menu of Tekken 3, on Arcade Mode" },
+  { name = "select", w = 960, h = 720, alt = "The character choice: Ling Xiaoyu, first of the ten fighters in the row" },
+  { name = "street", w = 960, h = 720, alt = "Ling Xiaoyu jumps over Lei Wulong in a street of shop signs" },
+  { name = "platform", w = 960, h = 720, alt = "Nina Williams kicks high at Ling Xiaoyu on a metal platform at night" },
+]
