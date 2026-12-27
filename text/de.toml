@@ -318,7 +318,6 @@
 "about 5 and a half minutes" = "etwa 5 ½ Minuten"
 "up to 3.8 GB" = "bis zu 3,8 GB"
 "After a new install, the first menus can be slower while the game compiles them in the background." = "Nach einer Neuinstallation können die ersten Menüs langsamer sein, während das Spiel sie im Hintergrund kompiliert."
-"With HD textures, the films and the shadows of objects on the tables stay original." = "Mit HD-Texturen bleiben die Filme und die Schatten der Gegenstände auf den Tischen original."
 "2 to 3 minutes" = "2 bis 3 Minuten"
 "Shows more of the arenas on a 16:9 screen; seen in the menus and in Crate Crush only" = "Zeigt auf einem 16:9-Bildschirm mehr von den Arenen; nur in den Menüs und in Crate Crush angesehen"
 "60 new pictures a second in fights, instead of 25" = "60 neue Bilder pro Sekunde in Kämpfen statt 25"
@@ -363,3 +362,5 @@
 "No HD textures yet." = "Noch keine HD-Texturen."
 "On the save screen, some letters of \"No Memory Card\" stay behind the blocks on the left, as in the original." = "Auf dem Speicherbildschirm bleiben einige Buchstaben von „No Memory Card“ hinter den Blöcken links, wie im Original."
 "The mouse and a real controller are not tested." = "Die Maus und ein echter Controller sind nicht getestet."
+"With HD textures, the films stay original. The shadows of objects on the tables are HD with the OpenGL renderer only." = "Mit HD-Texturen bleiben die Filme original. Die Schatten der Gegenstände auf den Tischen sind nur mit dem OpenGL-Renderer in HD."
+"A save state made in the middle of a race and loaded after a restart shows the original shadows until the next race loads." = "Ein Spielstand (Save State) mitten aus einem Rennen zeigt nach einem Neustart die Originalschatten, bis das nächste Rennen geladen wird."

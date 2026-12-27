@@ -318,7 +318,6 @@
 "about 5 and a half minutes" = "約5分半"
 "up to 3.8 GB" = "最大3.8GB"
 "After a new install, the first menus can be slower while the game compiles them in the background." = "新しくインストールした後は、ゲームがバックグラウンドでコンパイルする間、最初のメニューが遅くなることがあります。"
-"With HD textures, the films and the shadows of objects on the tables stay original." = "HDテクスチャを使っても、ムービーとテーブルの上の物の影は元のままです。"
 "2 to 3 minutes" = "2～3分"
 "Shows more of the arenas on a 16:9 screen; seen in the menus and in Crate Crush only" = "16:9の画面でアリーナをより広く表示します。確認したのはメニューとCrate Crushだけです"
 "60 new pictures a second in fights, instead of 25" = "戦い中は毎秒25枚ではなく60枚の新しい画像"
@@ -363,3 +362,5 @@
 "No HD textures yet." = "HD テクスチャはまだありません。"
 "On the save screen, some letters of \"No Memory Card\" stay behind the blocks on the left, as in the original." = "セーブ画面では、「No Memory Card」の一部の文字が左側のブロックの後ろに残ります。オリジナルと同じです。"
 "The mouse and a real controller are not tested." = "マウスと実物のコントローラーは未テストです。"
+"With HD textures, the films stay original. The shadows of objects on the tables are HD with the OpenGL renderer only." = "HD テクスチャを使っても、ムービーは元のままです。テーブル上の物の影が HD になるのは OpenGL レンダラーのときだけです。"
+"A save state made in the middle of a race and loaded after a restart shows the original shadows until the next race loads." = "レース途中のステートセーブを再起動後に読み込むと、次のレースが読み込まれるまで元の影が表示されます。"
