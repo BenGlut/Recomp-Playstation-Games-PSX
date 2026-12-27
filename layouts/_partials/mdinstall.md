@@ -24,6 +24,12 @@
 ```
 {{ end }}{{ else if eq $os "windows" }}{{ T "i_s3_win" }}
 {{ else }}{{ T "i_s3_linux" }} {{ delimit $g.tools.linux ", " }}
+
+Ubuntu 24.04:
+
+```bash
+{{ partial "ubuntu.html" . }}
+```
 {{ end }}
 ## 4. {{ T "i_s4" }}
 

@@ -22,7 +22,7 @@
 <li id="tools"><h2 class="ic">{{ partial "icon.html" "tools" }}{{ T "i_s3" }}</h2>
   {{ if eq $os "macos" }}<p>{{ T "i_s3_mac" | markdownify }}</p>{{ range $g.tools.macos }}{{ partial "cmd.html" . }}{{ end }}{{ if gt (len $g.tools.macos) 1 }}<p>{{ T "i_s3_brew" | markdownify }}</p>{{ end }}<p class="see"><strong>{{ T "i_see" }}</strong> {{ T "i_s3_see_mac" }}</p>
   {{ else if eq $os "windows" }}<p>{{ T "i_s3_win" }}</p>
-  {{ else }}<p>{{ T "i_s3_linux" }}</p><ul>{{ range $g.tools.linux }}<li>{{ partial "gt.html" . }}</li>{{ end }}</ul>{{ end }}</li>
+  {{ else }}<p>{{ T "i_s3_linux" }}</p><ul>{{ range $g.tools.linux }}<li>{{ partial "gt.html" . }}</li>{{ end }}</ul><p><b>Ubuntu 24.04</b></p>{{ partial "cmd.html" (partial "ubuntu.html" .) }}{{ end }}</li>
 <li id="build"><h2 class="ic">{{ partial "icon.html" "build" }}{{ T "i_s4" }}</h2>
   <ol><li>{{ T "i_s4_open" (dict "exe" $exe) | markdownify }}</li><li>{{ T "i_s4_bios" | markdownify }}</li><li>{{ T "i_s4_disc" | markdownify }}</li>
   <li>{{ if $g.build.time }}{{ T "i_s4_go" (dict "time" (partial "gt.html" $g.build.time | plainify)) | markdownify }}{{ else }}{{ T "i_s4_go_nt" | markdownify }}{{ end }}{{ with $g.build.memory }} {{ T "i_s4_mem" (dict "memory" (partial "gt.html" . | plainify)) }}{{ end }}</li>
