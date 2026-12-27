@@ -52,9 +52,9 @@ const HD = `(async () => { const L = __look, o = { layout: L.layout(), games: {}
   const a = on(); box.scrollIntoView({ block: 'center' }); for (let i = 0; i < 160 && on() === a; i++) await L.zz(100); o.turns = on() !== a;
   for (const b of t) { b.click(); await L.zz(1600); o.games[b.dataset.id] = L.same(k[0], k[1]); } o.layout.push(...L.layout()); return o; })()`;
 
-async function visit(p, w, h, js) {
+async function visit(p, w, h, js, still) {
   const { targetId } = await cdp('Target.createTarget', { url: 'about:blank' }), { sessionId: s } = await cdp('Target.attachToTarget', { targetId, flatten: true });
-  await cdp('Emulation.setDeviceMetricsOverride', { width: w, height: h, deviceScaleFactor: 1, mobile: w < 600 }, s); await cdp('Page.enable', {}, s); await cdp('Page.navigate', { url: site + p }, s);
+  await cdp('Emulation.setDeviceMetricsOverride', { width: w, height: h, deviceScaleFactor: 1, mobile: w < 600 }, s); await cdp('Page.enable', {}, s); if (still) { await cdp('Network.enable', {}, s); await cdp('Network.setBlockedURLs', { urls: ['*.mp4'] }, s); } await cdp('Page.navigate', { url: site + p }, s);
   const run = async x => { const r = await cdp('Runtime.evaluate', { expression: x, awaitPromise: true, returnByValue: true }, s); if (r.exceptionDetails) throw new Error(p + ': ' + (r.exceptionDetails.exception?.description || r.exceptionDetails.text)); return r.result.value; };
   for (let i = 0; i < 100; i++) { await sleep(100); if (await run(`location.href !== 'about:blank' && document.readyState === 'complete'`).catch(() => 0)) break; }
   await run(LIB); const r = await run(js); await cdp('Target.closeTarget', { targetId }); return r;
@@ -62,19 +62,19 @@ async function visit(p, w, h, js) {
 const judge = (bad, where, r) => { if (!r) return; if (r.err) bad.push(`${where}: ${r.err}`); else if (!r.flat && (r.best !== 'in place' || r.here > 20)) bad.push(`${where}: the two sides are not on each other (difference ${r.here}, better ${r.best})`); };
 const WIDTHS = [[390, 844], [820, 1100], [1728, 940]], seen = new Set(), say = (...x) => console.log(x[0].padEnd(8), x[1].padEnd(26), ...x.slice(2).map(y => JSON.stringify(y)));
 try {
-  const G = (await (await fetch(site + 'data/games.json')).json()).games, jobs = [];
+  const G = (await (await fetch(site + 'data/games.json')).json()).games, jobs = [], quick = [];   // quick: the layout alone, without the clips
   jobs.push(async bad => { const r = await visit('', 1440, 900, HOME); r.layout.forEach(x => bad.push('home: ' + x)); for (const [i, x] of Object.entries(r.games)) { judge(bad, 'home, ' + i, x); seen.add('home ' + i); say('home', i, x); }
     const d = r.ids.map(i => G[i].live.downloads || 0); if (d.some((x, i) => i && x > d[i - 1])) bad.push('home: the games are not in the order of their downloads: ' + d); });
-  for (const [w, h] of WIDTHS) jobs.push(async bad => (await visit('', w, h, '({ layout: __look.layout() })')).layout.forEach(x => bad.push(`home at ${w}: ${x}`)));
+  for (const [w, h] of WIDTHS) quick.push(async bad => (await visit('', w, h, '({ layout: __look.layout() })', true)).layout.forEach(x => bad.push(`home at ${w}: ${x}`)));
   for (const [w, h] of [WIDTHS[0], WIDTHS[2]]) jobs.push(async bad => { const r = await visit('hd-textures/', w, h, HD), want = Object.values(G).filter(g => g.compare || g.soon).map(g => g.id); r.layout.forEach(x => bad.push(`HD page at ${w}: ${x}`));
     for (const i of want) { r.games[i] ? judge(bad, `HD page at ${w}, ${i}`, r.games[i]) : bad.push(`HD page: ${i} is missing`); seen.add('hd ' + i); if (w > 1000) say('HD page', i, r.games[i]); } if (!r.turns) bad.push(`HD page at ${w}: the next game does not come by itself`); });
   const LANGS = ['fr', 'de', 'es', 'it', 'pt', 'ru', 'zh', 'ja', 'pl'], soon = (Object.values(G).find(g => g.soon) || { id: 'gta' }).id;
-  for (const l of LANGS) for (const u of [`${l}/`, `${l}/games/${soon}/`, `${l}/hd-textures/`]) jobs.push(async bad => (await visit(u, 390, 844, '({ layout: __look.layout() })')).layout.forEach(x => bad.push(`${u} at 390: ${x}`)));
+  for (const l of LANGS) for (const u of [`${l}/`, `${l}/games/${soon}/`, `${l}/hd-textures/`]) quick.push(async bad => (await visit(u, 390, 844, '({ layout: __look.layout() })', true)).layout.forEach(x => bad.push(`${u} at 390: ${x}`)));
   for (const i of Object.keys(G)) for (const [w, h] of [WIDTHS[0], WIDTHS[2]]) jobs.push(async bad => {
     const r = await visit(`games/${i}/`, w, h, GAME), at = `${i} at ${w}`; r.layout.forEach(x => bad.push(`${at}: ${x}`)); judge(bad, at, r.top); judge(bad, at + ', comparison', r.cmp); seen.add(at);
     if (r.langs !== G[i].languages.length) bad.push(`${at}: ${r.langs} languages written, the game has ${G[i].languages.length}`);
     if (w > 1000) say('page', i, r.top, r.cmp || null); });
-  const again = [], one = async () => { for (let j; (j = jobs.shift());) { const b = []; await j(b).catch(e => b.push(String(e))); if (b.length) again.push(j); } }; await Promise.all([one(), one()]);
+  const again = [], one = async l => { for (let j; (j = l.shift());) { const b = []; await j(b).catch(e => b.push(String(e))); if (b.length) again.push(j); } }; await Promise.all([one(quick), one(quick), one(quick)]); await Promise.all([one(jobs), one(jobs)]);
   if (again.length > 12) again.length = 12;   // all of it is bad: twelve are enough to say so
   for (const j of again) await j(bad).catch(e => bad.push(String(e)));   // a second look, alone: a busy computer is not a fault of the page
   if (seen.size < 3 * Object.keys(G).length) bad.push(`only ${seen.size} views were measured`);

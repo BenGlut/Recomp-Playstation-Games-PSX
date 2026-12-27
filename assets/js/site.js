@@ -144,11 +144,11 @@
   });
 
   // console or original textures on the left, HD on the right: both halves come from one picture of one slow clip, so they are always at the same
-  // instant. It stops while somebody holds the line; magnified, the picture grows around the point under the pointer
+  // instant, at the speed of the game or slowly. It stops while somebody holds the line; magnified, the picture grows around the point under the pointer
   $('[data-compare]').forEach(function (box) {
     var cv = $('canvas', box), c = cv.map(function (x) { return x.getContext('2d'); }), v = d.createElement('video'), bar = box.parentNode.querySelector('.cbar');
     var low = d.createElement('canvas'), lo = low.getContext('2d'), r = box.querySelector('input'), pp = bar.querySelector('.pp'), cap = box.querySelector('.cap.a');
-    var zoom = 1, y = 50, con = true, play = moving, on = false, held = false;
+    var zoom = 1, y = 50, con = true, play = moving, on = false, held = false, slow = bar.querySelector('.slow'), slowly = false;
     var lines = +box.dataset.lines, dots = Math.round(lines * 16 / 9);   // of the console's 240 lines, how many this part of the picture covers
     v.muted = v.playsInline = true; v.preload = 'none';
     v.addEventListener('ended', function () { if (box.dispatchEvent(new Event('done', { cancelable: true }))) { v.currentTime = 0; go(); } });
@@ -168,6 +168,7 @@
     function go() {
       var src = innerWidth < 768 ? box.dataset.compare.replace('.mp4', '-s.mp4') : box.dataset.compare;
       if (on && v.dataset.now !== src) { v.dataset.now = src; v.src = src; }
+      v.defaultPlaybackRate = v.playbackRate = slowly ? 1 : +box.dataset.speed || 1;
       if (on && play && !held) { var p = v.play(); if (p) p.catch(function () {}); } else v.pause();
       pp.classList.toggle('off', !play);
       pp.lastElementChild.textContent = play ? pp.dataset.pause : pp.dataset.play;
@@ -176,6 +177,7 @@
     function pick(all, b) { all.forEach(function (e) { e.setAttribute('aria-pressed', e === b); }); draw(); }
     bar.hidden = r.hidden = false; box.classList.add('on');
     pp.addEventListener('click', function () { play = !play; go(); });
+    slow.addEventListener('click', function () { slowly = !slowly; slow.setAttribute('aria-pressed', slowly); play = true; go(); });
     $('[data-left]', bar).forEach(function (b, i, all) { b.addEventListener('click', function () { con = b.dataset.left === 'console'; cap.textContent = b.textContent; pick(all, b); }); });
     $('[data-zoom]', bar).forEach(function (b, i, all) { b.addEventListener('click', function () { zoom = +b.dataset.zoom; box.classList.toggle('near', zoom > 1); if (zoom > 1) hold(); pick(all, b); }); });
     function at(e) { var q = box.getBoundingClientRect(); y = Math.max(0, Math.min(100, (e.clientY - q.top) / q.height * 100)); put(); }
