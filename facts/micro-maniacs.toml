@@ -43,6 +43,7 @@ command = "python3 tools/assets/mmr_hdpack.py \"path/to/your disc.cue\" --out bu
 ai_pass = true
 time = "6 to 8 minutes"
 size = "about 410 MB"
+memory = "up to 1.8 GB, measured on an Apple Silicon Mac over 14 circuits in one session"
 needs = ["OpenGL", "a graphics card with Vulkan or Metal for the second pass"]
 
 [[adds]]
@@ -116,9 +117,18 @@ tested = ""
 experimental = false
 offline_only = false
 
+[[mods]]
+id = "mmr.decomp"
+name = "Game functions in C"
+text = "Runs the 1492 game functions that are rewritten in C instead of the original code. No visible change; for modders. Not tested online"
+since = "0.2.0"
+tested = "macOS"
+experimental = true
+offline_only = false
+
 [[status]]
 area = "HD textures"
-state = "Races on macOS. On Windows and Linux only the tool was checked, on made-up files"
+state = "At least 99.76 % of the textured pieces on each of the 41 circuits, counted on macOS. On Windows and Linux only the tool was checked, on made-up files"
 
 [[status]]
 area = "Boot, menus, races, Vs, movies, sound"
@@ -141,10 +151,13 @@ area = "Eight players"
 state = "One button of each of the eight seats reaches the game, in the installed macOS kit; a race with 6 to 8 players is not tested"
 
 [[known_issues]]
+text = "Just after the HD pack is made, the launcher can refuse to play (\"Mod catalog or saved selections changed\"). Close it and open it again: the pack is ready."
+
+[[known_issues]]
 text = "On macOS and Linux, a Python older than 3.11 stops the setup with \"No module named 'tomli'\"."
 
 [[known_issues]]
 text = "Player 1 starts on the keyboard. Choose your controller in the launcher's PLAYER 1 tab."
 
 [[known_issues]]
-text = "Save states of an earlier version do not load in a new one. Save on the memory card before you update."
+text = "Save states made before 0.5.0 do not load. Save on the memory card before you update."

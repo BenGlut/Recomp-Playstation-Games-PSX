@@ -28,23 +28,23 @@ windows = []
 linux = ["cmake", "ninja", "python3 (3.11 or newer)", "gcc/g++ or clang"]
 
 [build]
-time = "a few minutes"
+time = "2 to 3 minutes"
 memory = ""
-measured_on = "MacBook (Apple M1): generate and build from the macOS kit in 2 min 24 s, with internet for two libraries"
+measured_on = "Mac mini (M4): the 0.2.0 macOS kit, from unpacking to the built program through its setup window in 2 min 51 s, build tools already installed; MacBook (Apple M1), 0.1.0 kit: 2 min 24 s, with internet for two libraries"
 
 [systems]
 macos = "played"
-windows = "untested"
-linux = "untested"
+windows = "built"
+linux = "built"
 
 [hd]
-method = "none"
-switch = ""
-command = ""
-ai_pass = false
-time = ""
-size = ""
-needs = []
+method = "switch"
+switch = "HD Textures (from your disc)"
+command = "python3 tools/assets/crash3_hdpack.py \"path/to/your disc.cue\" --out build-release/mods/texture-packs/SCES-01420-dualpass --ai"
+ai_pass = true
+time = "about 5 minutes on a Mac mini (M4), 7 minutes on a MacBook (M1)"
+size = "about 400 MB"
+needs = ["OpenGL", "a graphics card with Vulkan or Metal for the second pass"]
 
 [[adds]]
 id = "computer"
@@ -53,6 +53,34 @@ text = "Warped as native code: a program of its own, not an emulator"
 [[adds]]
 id = "disc"
 text = "A free BIOS comes with the kit: no PlayStation BIOS is needed"
+
+[[adds]]
+id = "hd"
+text = "HD textures 4 times larger, made on your computer from your own disc (off by default)"
+
+[[adds]]
+id = "widescreen"
+text = "A 16:9 picture with more of the scene on both sides (off by default)"
+
+[[controls]]
+pad = "D-pad"
+action = "Move; choose in the menus"
+
+[[controls]]
+pad = "Cross"
+action = "Jump; confirm in the menus"
+
+[[controls]]
+pad = "Square"
+action = "Spin"
+
+[[controls]]
+pad = "Circle"
+action = "Crouch, slide"
+
+[[controls]]
+pad = "Start"
+action = "Pause"
 
 [[status]]
 area = "Title menu, New Game, intro, warp room"
@@ -64,7 +92,11 @@ state = "Run by test scripts on macOS, also with the macOS kit"
 
 [[status]]
 area = "Levels and bosses"
-state = "Toad Village finished by a script with save states and retries, not in one go; the others not finished"
+state = "Toad Village finished by a script with save states and retries, not in one go; 38 levels and boss arenas loaded and drawn by script, not finished"
+
+[[status]]
+area = "HD textures"
+state = "99 % of the textured shapes use the new textures over menus, warp room, 38 levels and boss arenas (level 18: 81 %), counted by script on a Mac mini (M4) at 4x; 30 minutes without a stop; not looked at by a person"
 
 [[status]]
 area = "Speed"
@@ -72,14 +104,23 @@ state = "As on the console: 25 pictures a second"
 
 [[status]]
 area = "Languages other than English"
-state = "Not tested"
+state = "French, German, Spanish and Italian: title menu and a new game up to the warp room, run by a script on macOS; their levels not run"
 
 [[status]]
 area = "Controllers and sound, tried by a person"
 state = "Not tested"
 
 [[known_issues]]
+text = "Just after the HD pack is made, the launcher can refuse to play (\"Mod catalog or saved selections changed\"). Close it and open it again: the pack is ready."
+
+[[known_issues]]
 text = "Only one level, Toad Village, was finished in the tests, by a script with save states and retries."
 
 [[known_issues]]
-text = "The setup needs Python 3.11 or newer first on the PATH; the 3.9 that comes with macOS stops the build."
+text = "With HD textures, level 18 keeps the original picture on about one textured shape in five."
+
+[[known_issues]]
+text = "The setup needs Python 3.11 or newer installed; the 3.9 that comes with macOS is not enough."
+
+[[known_issues]]
+text = "Thin black gaps can show in the ground far away (seen in Toad Village): the game itself leaves a triangle out at that distance. Not compared with a console."

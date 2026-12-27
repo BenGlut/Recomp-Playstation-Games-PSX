@@ -369,3 +369,4 @@
 "Extra pictures in between for smoother motion" = "中間フレームを加えて、動きをよりなめらかに"
 "One Rack 'n Roll race (track 9) was measured too slow on an Apple M1 with HD textures at 4x: about 36 steps a second instead of 50, with gaps in the sound. The other races are being measured." = "Apple M1 で HD テクスチャを 4x で使ったとき、Rack 'n Roll のレースの 1 つ（コース 9）が遅いことを確認しました：毎秒 50 ステップのところ約 36 で、音切れもあります。ほかのレースは測定中です。"
 "Loading a save state during a race brings back the original shadows until the next race loads." = "レース中にステートセーブを読み込むと、次のレースが読み込まれるまで元の影に戻ります。"
+"Just after the HD pack is made, the launcher can refuse to play (\"Mod catalog or saved selections changed\"). Close it and open it again: the pack is ready." = "HD パックの作成直後、ランチャーがプレイを拒否することがあります（「Mod catalog or saved selections changed」）。一度閉じて開き直してください。パックは完成しています。"
