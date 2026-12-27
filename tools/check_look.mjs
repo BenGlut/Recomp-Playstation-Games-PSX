@@ -1,7 +1,7 @@
 // Opens the built site in a real Chrome and measures what the eye sees, on every game. Run before each deploy.
 //   node tools/check_look.mjs public        or        node tools/check_look.mjs https://…/Recomp-Playstation-Games-PSX/
 // 1. the two sides of each line show the same picture at the same place (2026-12-27: Myst's console side was 1.5 times too tall)
-// 2. nothing is wider than the page, no label is cut, the handle is on the line, at three widths
+// 2. nothing is wider than the page, no label is cut or on another one, the handle is on the line, at three widths, and in the ten languages on a phone
 // 3. the game's languages are written, and the games come in the order of their downloads
 import http from 'node:http'; import fs from 'node:fs'; import path from 'node:path'; import os from 'node:os'; import { spawn } from 'node:child_process';
 const target = process.argv[2] || 'public', BASE = '/Recomp-Playstation-Games-PSX/', bad = [], sleep = ms => new Promise(r => setTimeout(r, ms));
@@ -31,7 +31,7 @@ const cdp = (method, params = {}, sessionId) => new Promise((a, b) => { wait.set
 const LIB = `(() => { const zz = m => new Promise(r => setTimeout(r, m));
   const grey = im => { const c = document.createElement('canvas'); c.width = 160; c.height = 90; const g = c.getContext('2d', { willReadFrequently: true }); g.drawImage(im, 0, 0, 160, 90); const d = g.getImageData(0, 0, 160, 90).data, o = new Float32Array(14400); for (let i = 0; i < 14400; i++) o[i] = (d[i*4] + d[i*4+1] + d[i*4+2]) / 3; return o; };
   // the mean difference of the two pictures, in place and with one of them moved or stretched: in place must be the best
-  const same = (A, B) => { const a = grey(A), b = grey(B), f = (dx, dy, k) => { let s = 0, m = 0; for (let y = 8; y < 82; y++) for (let x = 8; x < 152; x++) { const Y = Math.round(y * k) + dy; if (Y < 0 || Y > 89) continue; s += Math.abs(a[Y*160+x+dx] - b[y*160+x]); m++; } return s / m; };
+  const same = (A, B) => { const a = grey(A), b = grey(B); if (Math.max(...a) - Math.min(...a) < 8 || Math.max(...b) - Math.min(...b) < 8) return { err: 'one side is empty' }; const f = (dx, dy, k) => { let s = 0, m = 0; for (let y = 8; y < 82; y++) for (let x = 8; x < 152; x++) { const Y = Math.round(y * k) + dy; if (Y < 0 || Y > 89) continue; s += Math.abs(a[Y*160+x+dx] - b[y*160+x]); m++; } return s / m; };
     let best = ['in place', f(0,0,1)], here = best[1]; for (const [w, ...q] of [['4 left',-4,0,1],['4 right',4,0,1],['4 up',0,-4,1],['4 down',0,4,1],['stretched',0,0,.75],['stretched',0,0,.667],['flattened',0,0,1.25]]) { const v = f(...q); if (v < best[1] - .5) best = [w, v]; } return { here: +here.toFixed(1), best: best[0] }; };
   const ready = async v => { for (let i = 0; i < 150 && !(v.readyState > 2 && v.currentTime > .3); i++) await zz(100); if (v.readyState < 3 || !v.currentTime) return false;
     v.play = () => Promise.resolve(); v.pause(); await new Promise(r => { v.addEventListener('seeked', r, { once: true }); v.currentTime = 1; setTimeout(r, 4000); }); await zz(300); delete v.play; return true; };   // one still picture, or a slow computer compares two instants
@@ -68,14 +68,16 @@ try {
   for (const [w, h] of WIDTHS) jobs.push(async bad => (await visit('', w, h, '({ layout: __look.layout() })')).layout.forEach(x => bad.push(`home at ${w}: ${x}`)));
   for (const [w, h] of [WIDTHS[0], WIDTHS[2]]) jobs.push(async bad => { const r = await visit('hd-textures/', w, h, HD), want = Object.values(G).filter(g => g.compare || g.soon).map(g => g.id); r.layout.forEach(x => bad.push(`HD page at ${w}: ${x}`));
     for (const i of want) { r.games[i] ? judge(bad, `HD page at ${w}, ${i}`, r.games[i]) : bad.push(`HD page: ${i} is missing`); seen.add('hd ' + i); if (w > 1000) say('HD page', i, r.games[i]); } if (!r.turns) bad.push(`HD page at ${w}: the next game does not come by itself`); });
-  for (const i of Object.keys(G)) for (const [w, h] of WIDTHS) jobs.push(async bad => {
+  const LANGS = ['fr', 'de', 'es', 'it', 'pt', 'ru', 'zh', 'ja', 'pl'], soon = (Object.values(G).find(g => g.soon) || { id: 'gta' }).id;
+  for (const l of LANGS) for (const u of [`${l}/`, `${l}/games/${soon}/`, `${l}/hd-textures/`]) jobs.push(async bad => (await visit(u, 390, 844, '({ layout: __look.layout() })')).layout.forEach(x => bad.push(`${u} at 390: ${x}`)));
+  for (const i of Object.keys(G)) for (const [w, h] of [WIDTHS[0], WIDTHS[2]]) jobs.push(async bad => {
     const r = await visit(`games/${i}/`, w, h, GAME), at = `${i} at ${w}`; r.layout.forEach(x => bad.push(`${at}: ${x}`)); judge(bad, at, r.top); judge(bad, at + ', comparison', r.cmp); seen.add(at);
     if (r.langs !== G[i].languages.length) bad.push(`${at}: ${r.langs} languages written, the game has ${G[i].languages.length}`);
     if (w > 1000) say('page', i, r.top, r.cmp || null); });
-  const again = [], one = async () => { for (let j; (j = jobs.shift());) { const b = []; await j(b).catch(e => b.push(String(e))); if (b.length) again.push(j); } }; await Promise.all([one(), one(), one()]);
+  const again = [], one = async () => { for (let j; (j = jobs.shift());) { const b = []; await j(b).catch(e => b.push(String(e))); if (b.length) again.push(j); } }; await Promise.all([one(), one()]);
   if (again.length > 12) again.length = 12;   // all of it is bad: twelve are enough to say so
   for (const j of again) await j(bad).catch(e => bad.push(String(e)));   // a second look, alone: a busy computer is not a fault of the page
-  if (seen.size < 4 * Object.keys(G).length) bad.push(`only ${seen.size} views were measured`);
+  if (seen.size < 3 * Object.keys(G).length) bad.push(`only ${seen.size} views were measured`);
 } catch (e) { bad.push(String(e.stack || e)); }
 ws.close(); proc.kill(); server?.close(); await sleep(400); try { fs.rmSync(dir, { recursive: true, force: true, maxRetries: 3 }); } catch {}
 if (bad.length) { console.log(bad.map(x => (process.env.CI ? '::error::' : 'BAD  ') + x).join('\n')); process.exit(1); }

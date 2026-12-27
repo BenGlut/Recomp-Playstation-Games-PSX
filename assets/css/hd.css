@@ -74,7 +74,7 @@
 .lab:has(.pick input:nth-of-type(1):checked) .tex:nth-of-type(1),.lab:has(.pick input:nth-of-type(2):checked) .tex:nth-of-type(2),.lab:has(.pick input:nth-of-type(3):checked) .tex:nth-of-type(3),.lab:has(.pick input:nth-of-type(4):checked) .tex:nth-of-type(4),.lab:has(.pick input:nth-of-type(5):checked) .tex:nth-of-type(5),.lab:has(.pick input:nth-of-type(6):checked) .tex:nth-of-type(6),.lab:has(.pick input:nth-of-type(7):checked) .tex:nth-of-type(7),.lab:has(.pick input:nth-of-type(8):checked) .tex:nth-of-type(8){display:block}
 .glass{position:relative;display:grid;grid-template-columns:1fr 1fr;gap:.6rem;--x:50%;--y:50%;--z:1;margin-inline:auto;inline-size:min(100%,calc(62svh*var(--w)/var(--h)))}
 .lay{position:relative;overflow:hidden;min-inline-size:0}
-.glass .cap{position:static;display:block;margin-block-start:.4rem;background:none;color:var(--fg);padding:0}
+.glass .cap{max-inline-size:none;position:static;display:block;margin-block-start:.4rem;background:none;color:var(--fg);padding:0}
 .on .glass{display:block;aspect-ratio:var(--w)/var(--h);overflow:hidden;overflow:clip;background:#000}
 .on .lay{position:absolute;inset:0}
 .on .lay.b{clip-path:inset(0 0 0 var(--x))}
