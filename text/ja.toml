@@ -367,7 +367,6 @@
 "The rest of the game, mouse, real controller, play on Windows and Linux" = "ゲームの残りの部分、マウス、実物のコントローラー、Windows と Linux でのプレイ"
 "The books and the Ages beyond the island were not tried in French, German, Spanish or Italian." = "本と、島の外の時代は、フランス語、ドイツ語、スペイン語、イタリア語では試していません。"
 "Extra pictures in between for smoother motion" = "中間フレームを加えて、動きをよりなめらかに"
-"One Rack 'n Roll race (track 9) was measured too slow on an Apple M1 with HD textures at 4x: about 36 steps a second instead of 50, with gaps in the sound. The other races are being measured." = "Apple M1 で HD テクスチャを 4x で使ったとき、Rack 'n Roll のレースの 1 つ（コース 9）が遅いことを確認しました：毎秒 50 ステップのところ約 36 で、音切れもあります。ほかのレースは測定中です。"
 "Loading a save state during a race brings back the original shadows until the next race loads." = "レース中にステートセーブを読み込むと、次のレースが読み込まれるまで元の影に戻ります。"
 "Just after the HD pack is made, the launcher can refuse to play (\"Mod catalog or saved selections changed\"). Close it and open it again: the pack is ready." = "HD パックの作成直後、ランチャーがプレイを拒否することがあります（「Mod catalog or saved selections changed」）。一度閉じて開き直してください。パックは完成しています。"
 "The pause menu shows its box, the faces and the scores, but not its words. The repair is being looked for." = "ポーズメニューには枠、顔、スコアは表示されますが、文字が表示されません。修正方法を調べています。"
@@ -397,3 +396,5 @@
 "Works, played by a script on macOS (MacBook Pro M1, internal resolution 4x): about 50 pictures a second, no sound gap" = "動作します（macOS 上でスクリプトがプレイ、MacBook Pro M1、内部解像度 4x）：毎秒約 50 枚、音切れなし"
 "Arcade stage 5 onwards, the endings, Theatre, Tekken Ball, unlocked fighters" = "アーケード第 5 ステージ以降、エンディング、Theatre、鉄拳ボール、隠しキャラクター"
 "The console's own: 49.99 pictures a second in the fights at internal resolution 4x, the default; 49.75 in the opening film (Mac mini M4)" = "ゲーム機と同じ：初期設定の内部解像度 4x で試合は毎秒 49.99 枚、オープニングムービーは 49.75 枚（Mac mini M4）"
+"In one restaurant race, the shadow of the pepper mill is missing with the original textures at an internal resolution above the console's own. It is there with HD textures." = "レストランのあるレースでは、オリジナルのテクスチャで内部解像度を実機より高くすると、ペッパーミルの影が表示されません。HDテクスチャでは表示されます。"
+"The first time High Frame Rate and HD textures are used together, the first race can be slow while the game compiles parts in the background. The next races kept full speed." = "High Frame RateとHDテクスチャを初めて同時に使うと、ゲームがバックグラウンドで一部をコンパイルする間、最初のレースが遅くなることがあります。その後のレースはフルスピードを保ちました。"

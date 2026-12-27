@@ -367,7 +367,6 @@
 "The rest of the game, mouse, real controller, play on Windows and Linux" = "游戏其余部分、鼠标、真实手柄、在 Windows 和 Linux 上游玩"
 "The books and the Ages beyond the island were not tried in French, German, Spanish or Italian." = "岛屿之外的书籍与时代尚未用法语、德语、西班牙语或意大利语测试。"
 "Extra pictures in between for smoother motion" = "插入额外的中间帧，动作更流畅"
-"One Rack 'n Roll race (track 9) was measured too slow on an Apple M1 with HD textures at 4x: about 36 steps a second instead of 50, with gaps in the sound. The other races are being measured." = "在 Apple M1 上以 4x 开启高清纹理时，一场 Rack 'n Roll 比赛（第 9 赛道）测得速度过慢：每秒约 36 步而非 50 步，且声音有中断。其他比赛正在测量中。"
 "Loading a save state during a race brings back the original shadows until the next race loads." = "在比赛中读取即时存档后，会恢复为原始阴影，直到载入下一场比赛。"
 "Just after the HD pack is made, the launcher can refuse to play (\"Mod catalog or saved selections changed\"). Close it and open it again: the pack is ready." = "高清纹理包刚制作完成后，启动器可能会拒绝开始游戏（“Mod catalog or saved selections changed”）。关闭后重新打开即可：纹理包已就绪。"
 "The pause menu shows its box, the faces and the scores, but not its words. The repair is being looked for." = "暂停菜单会显示边框、头像和分数，但不显示文字。正在寻找修复方法。"
@@ -397,3 +396,5 @@
 "Works, played by a script on macOS (MacBook Pro M1, internal resolution 4x): about 50 pictures a second, no sound gap" = "正常；在 macOS 上由脚本操作游玩（MacBook Pro M1，4x 内部分辨率）：每秒约 50 帧，声音无中断"
 "Arcade stage 5 onwards, the endings, Theatre, Tekken Ball, unlocked fighters" = "街机第 5 关及以后、结局、Theatre、Tekken Ball、解锁角色"
 "The console's own: 49.99 pictures a second in the fights at internal resolution 4x, the default; 49.75 in the opening film (Mac mini M4)" = "与主机一致：默认的 4x 内部分辨率下，战斗中每秒 49.99 帧；开场影片 49.75 帧（Mac mini M4）"
+"In one restaurant race, the shadow of the pepper mill is missing with the original textures at an internal resolution above the console's own. It is there with HD textures." = "在餐厅的一场比赛中，使用原始纹理且内部分辨率高于主机时，胡椒研磨瓶的影子会缺失。使用高清纹理时影子正常。"
+"The first time High Frame Rate and HD textures are used together, the first race can be slow while the game compiles parts in the background. The next races kept full speed." = "首次同时使用 High Frame Rate 和高清纹理时，游戏会在后台编译部分内容，第一场比赛可能较慢。之后的比赛都保持全速。"
