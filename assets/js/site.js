@@ -85,7 +85,7 @@
     // reduced to the console's dots, then drawn back at the size of the clip: both sides have the same shape, so the page crops them the same way
     function dots(n) { low.width = n || 320; low.height = Math.min(180, Math.round(low.width * 9 / 16)); lo.imageSmoothingEnabled = c.imageSmoothingEnabled = false; }
     dots(cv.dataset.dots);
-    function draw(x) { try { lo.drawImage(x || v, 0, 0, low.width, 180); c.drawImage(low, 0, 0, cv.width, cv.height); } catch (e) { /* not ready */ } }
+    function draw(x) { try { lo.drawImage(x || v, 0, 0, low.width, low.height); c.drawImage(low, 0, 0, cv.width, cv.height); } catch (e) { /* not ready */ } }
     function still(url) { var i = new Image(); i.onload = function () { if (v.paused || v.readyState < 2) draw(i); }; i.src = url; }
     function load() { if (v.dataset.now !== src) { v.dataset.now = src; v.src = src + small; } }
     var go = clip(v, load);
