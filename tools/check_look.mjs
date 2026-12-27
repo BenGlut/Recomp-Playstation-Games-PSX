@@ -74,7 +74,7 @@ try {
     const r = await visit(`games/${i}/`, w, h, GAME), at = `${i} at ${w}`; r.layout.forEach(x => bad.push(`${at}: ${x}`)); judge(bad, at, r.top); judge(bad, at + ', comparison', r.cmp); seen.add(at);
     if (r.langs !== G[i].languages.length) bad.push(`${at}: ${r.langs} languages written, the game has ${G[i].languages.length}`);
     if (w > 1000) say('page', i, r.top, r.cmp || null); });
-  const again = [], one = async l => { for (let j; (j = l.shift());) { const b = []; await j(b).catch(e => b.push(String(e))); if (b.length) again.push(j); } }; await Promise.all([one(quick), one(quick), one(quick)]); await Promise.all([one(jobs), one(jobs)]);
+  const again = [], one = async l => { for (let j; (j = l.shift());) { const b = []; await j(b).catch(e => b.push(String(e))); if (b.length) again.push(j); } }; await Promise.all([one(quick), one(quick), one(quick)]); await one(jobs.splice(0, 1)); await Promise.all([one(jobs), one(jobs)]);
   if (again.length > 12) again.length = 12;   // all of it is bad: twelve are enough to say so
   for (const j of again) await j(bad).catch(e => bad.push(String(e)));   // a second look, alone: a busy computer is not a fault of the page
   if (seen.size < 3 * Object.keys(G).length) bad.push(`only ${seen.size} views were measured`);
