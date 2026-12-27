@@ -84,15 +84,37 @@
     if (solo) { v.loop = true; return; }
     // the strip of games: wider than the screen, it follows the game on show unless somebody is using it
     var strip = reel[0].closest('.reel'), prev = strip.parentNode.querySelector('.prev'), next = strip.parentNode.querySelector('.next');
+    var held = 0;
     function to(left) { strip.scrollTo({ left: left, behavior: moving ? 'smooth' : 'auto' }); }
     function inView(x) {
-      if (!picked && strip.matches(':hover')) return;
+      if (!picked && (strip.matches(':hover') || Date.now() < held)) return;
       var li = x.parentNode, pad = parseFloat(getComputedStyle(strip).paddingLeft), a = li.offsetLeft - pad, b = li.offsetLeft + li.offsetWidth + pad - strip.clientWidth;
       if (strip.scrollLeft > a) to(a); else if (strip.scrollLeft < b) to(Math.min(a, b + li.offsetWidth));
     }
     function ends() { prev.hidden = strip.scrollLeft < 8; next.hidden = strip.scrollLeft > strip.scrollWidth - strip.clientWidth - 8; }
     prev.addEventListener('click', function () { to(strip.scrollLeft - strip.clientWidth * .7); });
     next.addEventListener('click', function () { to(strip.scrollLeft + strip.clientWidth * .7); });
+    // a mouse can hold the strip and pull it; a finger already does so by itself. A press that did not move stays a click on a game
+    strip.addEventListener('dragstart', function (e) { e.preventDefault(); });
+    strip.addEventListener('pointerdown', function (e) {
+      if (e.pointerType !== 'mouse' || e.button) return;
+      var x0 = e.clientX, left = strip.scrollLeft, x = x0, at = e.timeStamp, speed = 0, pulled = false;
+      function move(m) {
+        if (!pulled && Math.abs(m.clientX - x0) < 6) return;
+        if (!pulled) { pulled = true; strip.scrollTo({ left: left, behavior: 'instant' }); strip.classList.add('pull'); }
+        speed = .6 * (m.clientX - x) / Math.max(m.timeStamp - at, 1) + .4 * speed; x = m.clientX; at = m.timeStamp;
+        strip.scrollLeft = left + x0 - x;
+      }
+      function up(u) {
+        removeEventListener('pointermove', move); removeEventListener('pointerup', up); removeEventListener('pointercancel', up);
+        if (!pulled) return;
+        strip.classList.remove('pull'); held = Date.now() + 20000;
+        if (moving && u.timeStamp - at < 60 && Math.abs(speed) > .2) to(strip.scrollLeft - Math.max(-1, Math.min(1, speed)) * 260);
+        function stop(c) { c.stopPropagation(); c.preventDefault(); }
+        addEventListener('click', stop, true); setTimeout(function () { removeEventListener('click', stop, true); }, 0);
+      }
+      addEventListener('pointermove', move); addEventListener('pointerup', up); addEventListener('pointercancel', up);
+    });
     strip.addEventListener('scroll', ends, { passive: true }); addEventListener('resize', ends); ends();
     function show(n) {
       reel[cur].removeAttribute('aria-current'); reel[cur].style.setProperty('--p', 0);

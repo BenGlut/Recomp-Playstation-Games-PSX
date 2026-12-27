@@ -129,6 +129,7 @@ button{font:inherit;color:inherit;background:none;border:1px solid var(--line);c
 .far{position:absolute;inset-block-start:1rem;z-index:5;inline-size:44px;block-size:5.2rem;padding:0;border:0;background:#0b0a0f url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 11 11'%3E%3Cpath fill='%23f1eff5' d='M4 2v7h1V8h1V7h1V6h1V5H7V4H6V3H5V2z'/%3E%3C/svg%3E") center/26px no-repeat}
 .far.next{inset-inline-end:0}.far.prev{inset-inline-start:0;transform:scaleX(-1)}
 @media (hover:none){.far{display:none}}
+@media (hover:hover){.reel{scroll-snap-type:none;cursor:grab;user-select:none;-webkit-user-select:none}.reel.pull,.reel.pull button{cursor:grabbing}}
 .own{background:var(--card);border-block-end:1px solid var(--line);padding-block:1.1rem}
 /* home: what the port adds */
 main>section.wrap{padding-block:clamp(4rem,8vw,7.5rem)}
