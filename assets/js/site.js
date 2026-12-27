@@ -72,7 +72,7 @@
     var reel = $('.reel button'), cur = 0, small = innerWidth < 768 ? '-s.mp4' : '.mp4';
     var src = solo || reel[0].dataset.src, picked = false;
     c.imageSmoothingEnabled = false;
-    function draw(x) { try { c.drawImage(x || v, 0, 0, 320, 180); } catch (e) { /* not ready */ } }
+    function draw(x) { try { c.drawImage(x || v, 0, 0, c.canvas.width, 180); } catch (e) { /* not ready */ } }
     function still(url) { var i = new Image(); i.onload = function () { if (v.paused || v.readyState < 2) draw(i); }; i.src = url; }
     function load() { if (v.dataset.now !== src) { v.dataset.now = src; v.src = src + small; } }
     var go = clip(v, load);
@@ -80,14 +80,27 @@
     frames(v, function () { draw(); });
     line(box, innerWidth < 768 ? 22 : 48, 78);
     if (solo) { v.loop = true; return; }
+    // the strip of games: wider than the screen, it follows the game on show unless somebody is using it
+    var strip = reel[0].closest('.reel'), prev = strip.parentNode.querySelector('.prev'), next = strip.parentNode.querySelector('.next');
+    function to(left) { strip.scrollTo({ left: left, behavior: moving ? 'smooth' : 'auto' }); }
+    function inView(x) {
+      if (!picked && strip.matches(':hover')) return;
+      var li = x.parentNode, pad = parseFloat(getComputedStyle(strip).paddingLeft), a = li.offsetLeft - pad, b = li.offsetLeft + li.offsetWidth + pad - strip.clientWidth;
+      if (strip.scrollLeft > a) to(a); else if (strip.scrollLeft < b) to(Math.min(a, b + li.offsetWidth));
+    }
+    function ends() { prev.hidden = strip.scrollLeft < 8; next.hidden = strip.scrollLeft > strip.scrollWidth - strip.clientWidth - 8; }
+    prev.addEventListener('click', function () { to(strip.scrollLeft - strip.clientWidth * .7); });
+    next.addEventListener('click', function () { to(strip.scrollLeft + strip.clientWidth * .7); });
+    strip.addEventListener('scroll', ends, { passive: true }); addEventListener('resize', ends); ends();
     function show(n) {
       reel[cur].removeAttribute('aria-current'); reel[cur].style.setProperty('--p', 0);
       cur = n; var x = reel[n];
       x.setAttribute('aria-current', 'true');
-      src = x.dataset.src; v.poster = x.dataset.poster; v.setAttribute('aria-label', x.firstChild.textContent.trim());
+      c.canvas.width = x.dataset.dots || 320; c.imageSmoothingEnabled = false;
+      src = x.dataset.src; v.poster = x.dataset.poster; v.setAttribute('aria-label', x.querySelector('b').textContent);
       box.closest('.hero').className = 'hero g-' + x.dataset.id; box.classList.toggle('flat', 'flat' in x.dataset);
       if (!moving) { v.removeAttribute('src'); delete v.dataset.now; v.load(); }
-      still(v.poster); go();
+      still(v.poster); go(); inView(x);
     }
     reel.forEach(function (x, n) { x.addEventListener('click', function () { picked = true; show(n); }); });
     v.addEventListener('ended', function () { if (picked) { v.currentTime = 0; go(); } else show((cur + 1) % reel.length); });

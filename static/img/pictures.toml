@@ -38,7 +38,7 @@ pics = [
 ]
 
 [crash-bash]
-flat = true
+dots = 512
 compare = true
 credit = "Clip and first picture captured from Crash Bash Recompiled 0.2.0, HD textures on; other pictures from 0.1.0"
 pic = { name = "main", w = 960, h = 720, alt = "Four characters fight with crates in the jungle" }
