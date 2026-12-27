@@ -15,7 +15,8 @@ OPTIONAL = {'mods', 'controls', 'known_issues'}
 
 
 def get(url, raw=False):
-    head = {'User-Agent': 'site-build', 'Accept': 'application/vnd.github+json'}
+    # a file is asked from the API and not from raw.githubusercontent.com, which serves a copy up to five minutes old: a page built right after a release missed it
+    head = {'User-Agent': 'site-build', 'Accept': 'application/vnd.github.raw+json' if raw else 'application/vnd.github+json'}
     if os.environ.get('GITHUB_TOKEN') and url.startswith('https://api.github.com/'):
         head['Authorization'] = 'Bearer ' + os.environ['GITHUB_TOKEN']
     for wait in (2, 5, 10, 0):                                     # a busy server answers 5xx for a moment: ask again
@@ -32,7 +33,7 @@ def get(url, raw=False):
 def facts(game):
     """the game's own file when its repository has one, else the copy kept here"""
     try:
-        text = get('https://raw.githubusercontent.com/%s/%s/site/game.toml' % (game['repo'], game['branch']), raw=True)
+        text = get('https://api.github.com/repos/%s/contents/site/game.toml?ref=%s' % (game['repo'], game['branch']), raw=True)
         where = game['repo']
     except (urllib.error.URLError, TimeoutError):
         text, where = (ROOT / 'facts' / (game['id'] + '.toml')).read_text(), 'facts/'
@@ -68,7 +69,7 @@ def live(game):
 def cover(game):
     """docs/hd-coverage.json of the game's repository: of the textured shapes drawn, how many found their HD picture. Rounded down, so 100 means all."""
     try:
-        c = json.loads(get('https://raw.githubusercontent.com/%s/%s/docs/hd-coverage.json' % (game['repo'], game['branch']), raw=True))
+        c = json.loads(get('https://api.github.com/repos/%s/contents/docs/hd-coverage.json?ref=%s' % (game['repo'], game['branch']), raw=True))
     except (urllib.error.URLError, TimeoutError):
         return {}
     part = lambda hit, all_: hit * 1000 // all_ / 10

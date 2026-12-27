@@ -399,3 +399,7 @@
 "In one restaurant race, the shadow of the pepper mill is missing with the original textures at an internal resolution above the console's own. It is there with HD textures." = "レストランのあるレースでは、オリジナルのテクスチャで内部解像度を実機より高くすると、ペッパーミルの影が表示されません。HDテクスチャでは表示されます。"
 "The first time High Frame Rate and HD textures are used together, the first race can be slow while the game compiles parts in the background. The next races kept full speed." = "High Frame RateとHDテクスチャを初めて同時に使うと、ゲームがバックグラウンドで一部をコンパイルする間、最初のレースが遅くなることがあります。その後のレースはフルスピードを保ちました。"
 "With the Analog Stick mod on, the first menus can ignore the buttons for about a minute after the start, and START may not pause the game in the city. Until the next version, turn this mod off under Mods if it happens to you. The mod is off by default." = "アナログスティックのModを有効にすると、起動後約1分間、最初のメニューがボタンに反応しないことがあり、街の中でSTARTを押してもポーズできないことがあります。該当する場合は、次のバージョンが出るまでModsでこのModをオフにしてください。初期設定ではオフです。"
+"20 to 25 minutes on a Mac mini M4; about 50 on an M1 (an estimate)" = "Mac mini M4で20〜25分、M1で約50分（推定）"
+"about 700 MB" = "約700 MB"
+"HD covers the races and all the menus of the Arcade disc. The menus of the Gran Turismo disc and the figures shown during a race stay original in this version." = "HD化の対象は、レースとArcadeディスクの全メニューです。Gran Turismoディスクのメニューと、レース中に表示される数字は、このバージョンではオリジナルのままです。"
+"up to 6.6 GB of memory while the pictures are made" = "画像の作成中に最大6.6 GBのメモリ"

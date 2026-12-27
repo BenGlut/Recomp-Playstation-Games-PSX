@@ -399,3 +399,7 @@
 "In one restaurant race, the shadow of the pepper mill is missing with the original textures at an internal resolution above the console's own. It is there with HD textures." = "在餐厅的一场比赛中，使用原始纹理且内部分辨率高于主机时，胡椒研磨瓶的影子会缺失。使用高清纹理时影子正常。"
 "The first time High Frame Rate and HD textures are used together, the first race can be slow while the game compiles parts in the background. The next races kept full speed." = "首次同时使用 High Frame Rate 和高清纹理时，游戏会在后台编译部分内容，第一场比赛可能较慢。之后的比赛都保持全速。"
 "With the Analog Stick mod on, the first menus can ignore the buttons for about a minute after the start, and START may not pause the game in the city. Until the next version, turn this mod off under Mods if it happens to you. The mod is off by default." = "启用模拟摇杆模组后，启动后约一分钟内，最初的菜单可能不响应按键，并且在城市中按 START 可能无法暂停游戏。在下一版本发布之前，如果遇到此问题，请在 Mods 中关闭该模组。该模组默认关闭。"
+"20 to 25 minutes on a Mac mini M4; about 50 on an M1 (an estimate)" = "Mac mini M4 上约 20 至 25 分钟；M1 上约 50 分钟（估计值）"
+"about 700 MB" = "约 700 MB"
+"HD covers the races and all the menus of the Arcade disc. The menus of the Gran Turismo disc and the figures shown during a race stay original in this version." = "高清覆盖比赛以及 Arcade 光盘的所有菜单。Gran Turismo 光盘的菜单和比赛中显示的数字在此版本中仍为原始画面。"
+"up to 6.6 GB of memory while the pictures are made" = "生成图像时最多需要 6.6 GB 内存"

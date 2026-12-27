@@ -107,9 +107,10 @@ pics = [
 ]
 
 [gran-turismo-2]
-credit = "Captured from Gran Turismo 2 Recompiled 0.1.0, internal resolution 4x"
+compare = true
+credit = "Clip and HD comparison captured from Gran Turismo 2 Recompiled 0.2.0, HD textures on; pictures from 0.1.0, internal resolution 4x"
 pic = { name = "main", w = 960, h = 720, alt = "Six cars race on Tahiti Road, seen from behind a white Corvette" }
-video = { w = 1280, h = 720, s = 12 }
+video = { w = 1280, h = 720, s = 8 }
 pics = [
   { name = "title", w = 960, h = 720, alt = "The title of the Gran Turismo Mode disc" },
   { name = "map", w = 960, h = 720, alt = "The map of Gran Turismo Mode" },
