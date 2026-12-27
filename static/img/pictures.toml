@@ -119,6 +119,7 @@ pics = [
 ]
 
 [myst]
+flat = true
 credit = "Captured from Myst Recompiled 0.1.0, played by a script"
 pic = { name = "main", w = 960, h = 720, alt = "The dock of Myst island, with the stairs that climb to the great gear" }
 video = { w = 1280, h = 720, s = 8 }
