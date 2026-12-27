@@ -81,7 +81,7 @@
   $('[data-stage]').forEach(function (box) {
     var v = box.querySelector('video'), cv = box.querySelector('canvas'), c = cv.getContext('2d'), low = d.createElement('canvas'), lo = low.getContext('2d'), solo = box.parentNode.dataset.src, cap = box.querySelector('.cap.b'), says = cap.textContent;
     var reel = $('.reel button'), cur = 0, small = innerWidth < 768 ? '-s.mp4' : '.mp4';
-    var src = solo || reel[0].dataset.src, picked = false;
+    var root = reel[0] && reel[0].closest('ul').dataset.root, src = solo || root + 'video/' + reel[0].dataset.id, picked = false;
     // reduced to the console's dots, then drawn back at the size of the clip: both sides have the same shape, so the page crops them the same way
     function dots(n) { low.width = n || 320; low.height = Math.min(180, Math.round(low.width * 9 / 16)); lo.imageSmoothingEnabled = c.imageSmoothingEnabled = false; }
     dots(cv.dataset.dots);
@@ -133,7 +133,7 @@
       cur = n; var x = reel[n];
       x.setAttribute('aria-current', 'true');
       dots(x.dataset.dots); cap.textContent = x.dataset.cap || says;
-      src = x.dataset.src; v.poster = x.dataset.poster; v.setAttribute('aria-label', x.querySelector('b').textContent);
+      src = root + 'video/' + x.dataset.id; v.poster = root + 'img/' + x.dataset.id + '/poster.jpg'; v.setAttribute('aria-label', x.querySelector('b').textContent);
       box.closest('.hero').className = 'hero g-' + x.dataset.id; box.classList.toggle('flat', 'flat' in x.dataset);
       if (!moving) { v.removeAttribute('src'); delete v.dataset.now; v.load(); }
       still(v.poster); go(); inView(x);

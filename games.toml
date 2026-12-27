@@ -76,3 +76,10 @@ repo = "BenGlut/Tekken3Recomp"
 branch = "main"
 accent = "#8f4a2c"
 accent_dark = "#eda98a"
+
+[[game]]
+id = "resident-evil-2"
+repo = "BenGlut/ResidentEvil2Recomp"
+branch = "main"
+accent = "#8c2f45"
+accent_dark = "#f0a3b1"

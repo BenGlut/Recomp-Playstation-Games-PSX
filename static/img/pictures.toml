@@ -144,3 +144,15 @@ pics = [
   { name = "street", w = 960, h = 720, alt = "Ling Xiaoyu jumps over Lei Wulong in a street of shop signs" },
   { name = "platform", w = 960, h = 720, alt = "Nina Williams kicks high at Ling Xiaoyu on a metal platform at night" },
 ]
+
+[resident-evil-2]
+credit = "Captured from Resident Evil 2 Recompiled 0.1.0 at 4x, played by a script"
+pic = { name = "main", w = 960, h = 720, alt = "The hall of the Raccoon City police station, with the police badge on its carpet" }
+video = { w = 1280, h = 720, s = 10 }
+pics = [
+  { name = "title", w = 960, h = 720, alt = "The French title menu of Resident Evil 2" },
+  { name = "leon", w = 960, h = 720, alt = "Leon in front of a burning barricade in a street of Raccoon City" },
+  { name = "claire", w = 960, h = 720, alt = "Claire in the same burning street, at the start of her own disc" },
+  { name = "typewriter", w = 960, h = 720, alt = "The save screen of the typewriter, with one saved game" },
+  { name = "inventory", w = 960, h = 720, alt = "Leon picks up an ink ribbon" },
+]

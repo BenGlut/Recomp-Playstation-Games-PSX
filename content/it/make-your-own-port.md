@@ -1,5 +1,5 @@
 ---
-source_sha: "c778ede0a085"
+source_sha: "471a449a5632"
 title: "Crea il tuo port"
 description: "Per chi sa già programmare: come sono fatti questi progetti e come iniziarne uno per un altro gioco."
 weight: 6
@@ -57,4 +57,5 @@ I progetti sono pubblici. Ognuno ha un file `NOTES.md` che spiega come funziona 
 - [Rayman](https://github.com/BenGlut/RaymanRecomp)
 - [Spyro the Dragon](https://github.com/BenGlut/SpyroRecomp)
 - [Myst](https://github.com/BenGlut/MystRecomp)
+- [Resident Evil 2](https://github.com/BenGlut/ResidentEvil2Recomp)
 - [Tekken 3](https://github.com/BenGlut/Tekken3Recomp)
