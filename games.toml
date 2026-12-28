@@ -94,6 +94,6 @@ accent_dark = "#a9c4bc"
 [[game]]
 id = "tony-hawk-s-pro-skater-4"
 repo = "BenGlut/TonyHawk4Recomp"
-branch = "work-0.1.0"
+branch = "main"
 accent = "#1f6a9c"
 accent_dark = "#7cc6f5"
