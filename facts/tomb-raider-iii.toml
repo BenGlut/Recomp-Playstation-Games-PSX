@@ -24,7 +24,7 @@ linux = "Tomb_Raider_III"
 [tools]
 macos = ["xcode-select --install", "brew install cmake ninja python"]
 windows = []
-linux = ["cmake", "ninja", "python3 (3.11 or newer)", "gcc/g++ or clang"]
+linux = ["cmake", "ninja", "python3 (3.11 or newer)", "gcc/g++ or clang", "development files of zlib, OpenGL, X11, Wayland and the sound system (the Ubuntu 24.04 command is in the README)"]
 
 [build]
 time = "about 80 seconds"
@@ -32,7 +32,7 @@ memory = ""
 measured_on = "Apple Silicon Mac mini"
 
 [systems]
-macos = "built"
+macos = "played"
 windows = "built"
 linux = "built"
 
