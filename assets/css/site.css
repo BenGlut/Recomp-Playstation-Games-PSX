@@ -199,13 +199,14 @@ main>section.wrap{padding-block:clamp(4rem,8vw,7.5rem)}
 /* the link of the title covers the picture too; the logos of a card are drawn here: written in each card, they made every new game heavy */
 .game{position:relative}
 .game h3 a::after{content:"";position:absolute;inset:0 0 auto;aspect-ratio:16/9}
-.game .sq::before,.game .tongue::before{content:"";flex:none;inline-size:26px;block-size:26px;background:currentColor;-webkit-mask:var(--ic) no-repeat 50%/contain;mask:var(--ic) no-repeat 50%/contain}
+.game .sq::before,.game .tongue::before,.game .dl>span::before{content:"";flex:none;inline-size:26px;block-size:26px;background:currentColor;-webkit-mask:var(--ic) no-repeat 50%/contain;mask:var(--ic) no-repeat 50%/contain}
 .game .tongue::before{inline-size:1.35em;block-size:1.35em;margin-block-start:.12em;background:var(--acc);--ic:url(../ic/language.svg)}
+.game .dl>span::before{inline-size:1.35em;block-size:1.35em;--ic:url(../ic/download.svg)}
 .game [data-os=macos]{--ic:url(../ic/macos.svg)}
 .game [data-os=windows]{--ic:url(../ic/windows.svg)}
 .game [data-os=linux]{--ic:url(../ic/linux.svg)}
 .game .gh{--ic:url(../ic/github.svg)}
-@media (forced-colors:active){.game .sq::before,.game .tongue::before{forced-color-adjust:none;background:CanvasText}}
+@media (forced-colors:active){.game .sq::before,.game .tongue::before,.game .dl>span::before{forced-color-adjust:none;background:CanvasText}}
 .game h3{font-size:1.75rem}
 .lbl{color:var(--mut);margin-block-end:.5rem}
 /* downloads: the two-part badge of the READMEs */

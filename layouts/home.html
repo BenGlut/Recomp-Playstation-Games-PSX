@@ -48,7 +48,7 @@
 {{ range $games }}{{ $g := . }}
 <article class="game g-{{ $g.id }}">
   <div class="shot" aria-hidden="true">{{ partial "clip.html" (merge $g (dict "mute" true)) }}</div>
-  <h3><a href="games/{{ $g.id }}/">{{ $g.original }}</a> <small>{{ $g.year }}</small></h3>{{ with $g.live.downloads }}<p class="got">{{ partial "dl.html" . }}</p>{{ end }}
+  <h3><a href="games/{{ $g.id }}/">{{ $g.original }}</a> <small>{{ $g.year }}</small></h3>{{ with $g.live.downloads }}<p class="got">{{ partial "dl.html" (dict "short" .) }}</p>{{ end }}
   <p>{{ partial "gt.html" $g.summary }}</p>{{ partial "tongue.html" (merge $g (dict "short" true)) }}
   <p class="lbl">{{ T "cta_install" }}{{ with $g.live.version }} · {{ T "col_version" }} <bdi>{{ . }}</bdi>{{ else }} · {{ T "plate_soon" }}{{ end }}</p>{{ partial "osbuttons.html" (merge $g (dict "short" true)) }}
 </article>
