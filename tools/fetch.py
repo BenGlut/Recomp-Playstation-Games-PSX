@@ -128,7 +128,7 @@ def main():
             print('::warning::%s: release API failed (%s), using the facts of the live site' % (c['id'], e))
             previous = previous or get(SITE + '/data/games.json')
             g['live'] = previous['games'][c['id']]['live']
-        g.update(repo=c['repo'], cover=cover(c), **pics[c['id']])
+        g.update(repo=c['repo'], cover=cover(c), off_home=c.get('off_home', False), **pics[c['id']])   # off_home is said in games.toml only: the same key in pictures.toml stops the build
         for k in OPTIONAL:
             g.setdefault(k, [])
         games[c['id']] = g

@@ -111,6 +111,10 @@ for f in PUB.rglob('*'):
 for f in subprocess.run(['git', 'ls-files'], cwd=ROOT, capture_output=True, text=True).stdout.split('\n'):
     if f and pathlib.Path(f).suffix not in ('.jpg', '.mp4', '.png', '.webp'): scan(f, (ROOT / f).read_text())
 scan('commit messages', subprocess.run(['git', 'log', '--format=%an %ae %B'], cwd=ROOT, capture_output=True, text=True).stdout)
+# a game kept off the front page (off_home in games.toml) must not be in its strip (three were, 2026-12-28: the key was read from another file)
+off = {g['id'] for g in tomllib.loads((ROOT / 'games.toml').read_text())['game'] if g.get('off_home')}
+for f in [PUB / 'index.html', *PUB.glob('*/index.html')]:
+    if shown := off & set(re.findall(r'data-id="?([a-z0-9-]+)', f.read_text())): bad.append('%s: %s must stay off the front page' % (f.relative_to(PUB), ', '.join(sorted(shown))))
 for n in ('robots.txt', 'sitemap.xml', 'llms.txt', 'llms-full.txt', 'data/games.json', '404.html'):
     if not (PUB / n).is_file(): bad.append('%s is missing' % n)
 print('\n'.join(sorted(set(bad))) or 'site: OK, %d pages' % len(pages))

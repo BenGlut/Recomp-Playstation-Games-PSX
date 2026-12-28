@@ -51,18 +51,18 @@ button{font:inherit;color:inherit;background:none;border:1px solid var(--line);c
 .offer{background:var(--card);border-block-end:1px solid var(--line)}
 .offer p{margin:0;padding:.6rem var(--in)}
 /* buttons: corners cut by one pixel step */
-.btn{--b:var(--fg);--f:var(--bg);--px:3px;display:inline-flex;align-items:center;justify-content:center;min-block-size:46px;padding:.4rem 1.15rem;margin:var(--px);border:0;background:var(--f);color:var(--fg);text-decoration:none;font-weight:650;box-shadow:0 calc(var(--px)*-1) 0 0 var(--b),0 var(--px) 0 0 var(--b),calc(var(--px)*-1) 0 0 0 var(--b),var(--px) 0 0 0 var(--b);transition:background .15s,color .15s}
-.btn:hover{--f:var(--fg);color:var(--bg)}
-.btn.main,.btn.mine{--b:var(--acc);--f:var(--acc);color:var(--on)}
-.btn.main:hover,.btn.mine:hover{--b:var(--fg);--f:var(--fg);color:var(--bg)}
+.btn,.game .os a{--b:var(--fg);--f:var(--bg);--px:3px;display:inline-flex;align-items:center;justify-content:center;min-block-size:46px;padding:.4rem 1.15rem;margin:var(--px);border:0;background:var(--f);color:var(--fg);text-decoration:none;font-weight:650;box-shadow:0 calc(var(--px)*-1) 0 0 var(--b),0 var(--px) 0 0 var(--b),calc(var(--px)*-1) 0 0 0 var(--b),var(--px) 0 0 0 var(--b);transition:background .15s,color .15s}
+.btn:hover,.game .os a:hover{--f:var(--fg);color:var(--bg)}
+.btn.main,.btn.mine,.game .os .mine{--b:var(--acc);--f:var(--acc);color:var(--on)}
+.btn.main:hover,.btn.mine:hover,.game .os .mine:hover{--b:var(--fg);--f:var(--fg);color:var(--bg)}
 .btn.main{padding-inline:1.7rem;min-block-size:54px;font-size:1.08rem}
-.btn:active{transform:translateY(2px)}
-.btn:focus-visible{outline-offset:7px}
+.btn:active,.game .os a:active{transform:translateY(2px)}
+.btn:focus-visible,.game .os a:focus-visible{outline-offset:7px}
 .os{gap:.6rem}
 /* icons: one drawing for one idea, the word stays for screen readers and on hover */
 .i{flex:none;inline-size:1.35em;block-size:1.35em;vertical-align:-.3em}
 .btn{gap:.6rem}
-.btn.sq{inline-size:50px;min-block-size:50px;padding:0}
+.btn.sq,.game .os a{inline-size:50px;min-block-size:50px;padding:0}
 .btn.sq .i{inline-size:26px;block-size:26px}
 .logos{display:flex;flex-wrap:wrap;gap:.6rem;margin:.9rem 0 0}
 .ic{display:inline-flex;align-items:center;gap:.6rem}
@@ -199,21 +199,21 @@ main>section.wrap{padding-block:clamp(4rem,8vw,7.5rem)}
 /* the link of the title covers the picture too; the logos of a card are drawn here: written in each card, they made every new game heavy */
 .game{position:relative}
 .game h3 a::after{content:"";position:absolute;inset:0 0 auto;aspect-ratio:16/9}
-.game .sq::before,.game .tongue::before,.game .dl>span::before{content:"";flex:none;inline-size:26px;block-size:26px;background:currentColor;-webkit-mask:var(--ic) no-repeat 50%/contain;mask:var(--ic) no-repeat 50%/contain}
+.game .os a::before,.game .tongue::before,.game .dl>span::before,.reel .n::before{content:"";flex:none;inline-size:26px;block-size:26px;background:currentColor;-webkit-mask:var(--ic) no-repeat 50%/contain;mask:var(--ic) no-repeat 50%/contain}
 .game .tongue::before{inline-size:1.35em;block-size:1.35em;margin-block-start:.12em;background:var(--acc);--ic:url(../ic/language.svg)}
 .game .dl>span::before{inline-size:1.35em;block-size:1.35em;--ic:url(../ic/download.svg)}
 .game [data-os=macos]{--ic:url(../ic/macos.svg)}
 .game [data-os=windows]{--ic:url(../ic/windows.svg)}
 .game [data-os=linux]{--ic:url(../ic/linux.svg)}
 .game .gh{--ic:url(../ic/github.svg)}
-@media (forced-colors:active){.game .sq::before,.game .tongue::before,.game .dl>span::before{forced-color-adjust:none;background:CanvasText}}
+@media (forced-colors:active){.game .os a::before,.game .tongue::before,.game .dl>span::before,.reel .n::before{forced-color-adjust:none;background:CanvasText}}
 .game h3{font-size:1.75rem}
 .lbl{color:var(--mut);margin-block-end:.5rem}
 /* downloads: the two-part badge of the READMEs */
 .dl{display:inline-flex;align-self:center;font-size:.95rem;line-height:1.3;white-space:nowrap;border:1px solid var(--line)}
 .dl>*{padding:.3rem .65rem}.dl>span{display:flex;align-items:center;gap:.4rem;background:var(--card);color:var(--fg)}
 .hero .dl>span{background:#0b0a0f}.dl b{background:var(--acc);color:var(--on);font-weight:750}
-.got{margin-block:.6rem}.reel .n{display:block}.reel .n .i{inline-size:1em;block-size:1em;vertical-align:-.12em;margin-inline-end:.25em}
+.got{margin-block:.6rem}.reel .n{display:block}.reel .n::before{display:inline-block;inline-size:1em;block-size:1em;vertical-align:-.12em;margin-inline-end:.25em;--ic:url(../ic/download.svg)}
 .tongue{display:flex;gap:.6rem;align-items:flex-start;margin-block:.7rem;line-height:1.45}
 .tongue .i{flex:none;margin-block-start:.12em;color:var(--acc)}
 .over .tongue{max-inline-size:32rem}

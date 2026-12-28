@@ -146,7 +146,6 @@ pics = [
 ]
 
 [resident-evil-2]
-off_home = true   # its backdrops are still the 320x240 pictures of the disc: not on the front page before HD (0.3.0)
 credit = "Captured from Resident Evil 2 Recompiled 0.1.0 at 4x, played by a script"
 pic = { name = "main", w = 960, h = 720, alt = "The hall of the Raccoon City police station, with the police badge on its carpet" }
 video = { w = 1280, h = 720, s = 10 }
