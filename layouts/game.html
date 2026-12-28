@@ -7,7 +7,7 @@
 <div class="in"><div class="cols"><nav class="toc" aria-label="{{ T "toc" }}"><ul>{{ range slice "adds" "mods" "hd" "controls" "status" "issues" "links" }}{{ if not (or (and (eq . "hd") (eq $g.hd.method "none")) (and (eq . "controls") (not $g.controls)) (and (eq . "issues") (not $g.known_issues))) }}<li><a href="#{{ . }}">{{ partial "icon.html" . }}{{ T (printf "g_%s" .) }}</a></li>{{ end }}{{ end }}</ul></nav>
 <div class="body">
   {{ with $g.image.warning }}<p class="warn">{{ partial "gt.html" . }}</p>{{ end }}
-  <h2 id="adds">{{ T "g_adds" }}</h2><ul class="adds">{{ range $g.adds }}<li>{{ partial "icon.html" (index (dict "stick" "controls" "hfr" "speed") .id | default .id) }}<span>{{ partial "gt.html" .text }}</span></li>{{ end }}</ul>
+  <h2 id="adds">{{ T "g_adds" }}</h2><ul class="adds">{{ range $g.adds }}<li>{{ partial "icon.html" (index (dict "stick" "controls" "hfr" "speed" "editions" "region" "smooth" "spark" "hd-textures" "hd") .id | default .id) }}<span>{{ partial "gt.html" .text }}</span></li>{{ end }}</ul>
   {{ with $g.pics }}<div class="pics">{{ range . }}{{ partial "pic.html" (dict "id" $g.id "name" .name "w" .w "h" .h "alt" (partial "gt.html" .alt | plainify) "sizes" "(min-width: 60rem) 26rem, 100vw") }}{{ end }}</div>{{ end }}
   <h2 id="mods">{{ T "g_mods" }}</h2>{{ if $g.mods }}<p>{{ T "g_mods_intro" | markdownify }}</p>{{ partial "mods.html" $g }}{{ else }}<p>{{ T "g_mods_none" }}</p>{{ end }}
   {{ if and $g.soon (eq $g.hd.method "none") }}<h2 id="hd">{{ T "g_hd" }}</h2><p class="warn">{{ T "hd_soon" (dict "v" $g.soon) }}</p>{{ partial "compare.html" $g }}{{ end }}

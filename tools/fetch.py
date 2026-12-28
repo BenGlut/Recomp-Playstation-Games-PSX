@@ -43,6 +43,12 @@ def facts(game):
         sys.exit('%s: site/game.toml: missing or unknown keys: %s' % (game['id'], ', '.join(sorted(bad))))
     if f['id'] != game['id'] or f['schema'] != 1:
         sys.exit('%s: site/game.toml has another id or schema' % game['id'])
+    # 2026-12-28: a card of Cool Boarders 4 had no icon, its id being no name of icons.svg; layouts/game.html holds the other names
+    known = set(re.findall(r'id="([^"]+)"', (ROOT / 'assets/icons.svg').read_text())) | set(re.findall(r'"([^"]+)" "[^"]+"', re.search(r'index \(dict ([^)]*)\) \.id', (ROOT / 'layouts/game.html').read_text())[1]))
+    for a in f['adds']:
+        if a['id'] not in known:
+            print('%s: no icon named %s: the card gets the plain one; add it to the names in layouts/game.html' % (game['id'], a['id']))
+            a['id'] = 'spark'
     print('%-20s facts from %s' % (game['id'], where))
     return f
 
