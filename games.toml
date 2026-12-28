@@ -62,7 +62,6 @@ repo = "BenGlut/SpyroRecomp"
 branch = "main"
 accent = "#0a6c7c"
 accent_dark = "#4fd3e6"
-no_sound = true              # until it is recorded (asked 2026-12-28)
 
 [[game]]
 id = "myst"
