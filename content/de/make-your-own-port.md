@@ -1,5 +1,5 @@
 ---
-source_sha: "4e7b66007306"
+source_sha: "352c5a46b397"
 title: "Eigene Portierung"
 description: "Für alle, die schon programmieren: wie diese Projekte entstehen und wie man eines für ein anderes Spiel beginnt."
 weight: 6
