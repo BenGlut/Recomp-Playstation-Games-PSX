@@ -89,12 +89,16 @@
 .glass input:focus-visible::-webkit-slider-thumb{outline:3px solid #0b0a0f;box-shadow:0 0 0 6px #fff}
 .glass input:focus-visible::-moz-range-thumb{outline:3px solid #0b0a0f;box-shadow:0 0 0 6px #fff}
 .cap.b span{display:none}
-.tex:has(.s-dp:checked) .c-dp,.tex:has(.s-p1:checked) .c-p1,.tex:has(.s-ai:checked) .c-ai{display:inline}
+.lab:has(.s-dp:checked) .c-dp,.lab:has(.s-p1:checked) .c-p1,.lab:has(.s-ai:checked) .c-ai{display:inline}
 .lay.b .cell{--k:calc(var(--n) - 1)}
-.tex:has(.s-p1:checked) .lay.b .cell{--k:1}
-.tex:has(.s-ai:checked) .lay.b .cell{--k:2}
-.tex:has(.z2:checked) .glass{--z:2}.tex:has(.z4:checked) .glass{--z:4}
-.tex:has(:is(.z2,.z4):checked) .cell img{image-rendering:pixelated}
+.lab:has(.s-p1:checked) .lay.b .cell{--k:1}
+.lab:has(.s-ai:checked) .lay.b .cell{--k:2}
+/* a texture without an "AI alone" cell (the fifth and the ones after): the button goes away and both passes are shown */
+.lab:has(.s-ai:checked) .n3 .c-ai,.lab:has(.pick input:nth-of-type(n+5):checked) :is(.s-ai,.s-ai+label){display:none}
+.lab:has(.s-ai:checked) .n3 .c-dp{display:inline}
+.lab:has(.pick input:nth-of-type(n+5):checked):has(.s-ai:checked) .s-dp+label{background:var(--acc);color:var(--on);border-color:var(--acc)}
+.lab:has(.z2:checked) .glass{--z:2}.lab:has(.z4:checked) .glass{--z:4}
+.lab:has(:is(.z2,.z4):checked) .cell img{image-rendering:pixelated}
 .ctl{display:flex;flex-wrap:wrap;gap:1rem 2.2rem;margin-block:1rem .8rem}
 .seg{display:flex;flex-wrap:wrap;align-items:center;gap:.4rem}
 .seg legend{float:inline-start;margin:0 .4rem 0 0;display:flex;align-items:center;gap:.4rem;min-block-size:40px}
