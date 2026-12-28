@@ -7,5 +7,7 @@ texture_kb = 180
 clip_kb = 1900
 # video/hd-*.mp4: two pictures in one clip, up to 1440x810 each, the pack's detail has to survive; loaded only when it is on the screen, phones get the "-s" clip
 compare_kb = 4500
+# audio/<id>.m4a: 30 seconds of the port's own sound, loaded only after a click on the sound button
+audio_kb = 500
 script_kb = 16
 style_kb = 32

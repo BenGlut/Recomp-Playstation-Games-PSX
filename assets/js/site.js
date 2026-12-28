@@ -97,6 +97,24 @@
     frames(v, function () { draw(); });
     line(box, innerWidth < 768 ? 22 : 48, 78);
     grip(box.querySelector('input'), go.hold);
+    // the sound of the game: only after a click, as browsers ask. Its own file, longer than the clip, so that the music is not cut every eight seconds
+    var bt = box.querySelector('.snd'), au, loud = false, near = false;
+    function tune() {
+      if (!bt) return;
+      bt.hidden = !solo && 'mute' in reel[cur].dataset;
+      if (!loud || !near || bt.hidden || d.hidden) { if (au) au.pause(); return; }
+      var u = src.replace('video/', 'audio/') + '.m4a';
+      if (!au) { au = new Audio(); au.loop = true; }
+      if (au.dataset.u !== u) { au.dataset.u = u; au.src = u; }
+      au.play().catch(function (e) { if (e.name !== 'AbortError' && loud) press(); });
+    }
+    function press() {
+      var s = bt.querySelector('span'), t = s.textContent;
+      loud = !loud; s.textContent = bt.dataset.off; bt.dataset.off = t; bt.classList.toggle('main', !loud);
+      picked = picked || loud;     // who listens to a game stays on it
+      tune();
+    }
+    if (bt) { bt.addEventListener('click', press); d.addEventListener('visibilitychange', tune); seen(box, function (x) { near = x; tune(); }); tune(); }
     if (solo) { v.loop = true; return; }
     // the strip of games: wider than the screen, it follows the game on show unless somebody is using it
     var strip = reel[0].closest('.reel'), prev = strip.parentNode.querySelector('.prev'), next = strip.parentNode.querySelector('.next');
@@ -140,7 +158,7 @@
       src = root + 'video/' + x.dataset.id; v.poster = root + 'img/' + x.dataset.id + '/poster.jpg'; v.setAttribute('aria-label', x.querySelector('b').textContent);
       box.closest('.hero').className = 'hero g-' + x.dataset.id; box.classList.toggle('flat', 'flat' in x.dataset);
       if (!moving) { v.removeAttribute('src'); delete v.dataset.now; v.load(); }
-      still(v.poster); go(); inView(x);
+      still(v.poster); go(); inView(x); tune();
     }
     reel.forEach(function (x, n) { x.addEventListener('click', function () { picked = true; show(n); }); });
     v.addEventListener('ended', function () { if (picked) { v.currentTime = 0; go(); } else show((cur + 1) % reel.length); });

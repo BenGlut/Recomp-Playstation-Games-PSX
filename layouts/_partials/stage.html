@@ -8,5 +8,6 @@
   <canvas width="1280" height="720" data-dots="{{ or $g.dots 320 }}" aria-hidden="true"></canvas>
   <input type="range" min="0" max="100" value="58" step="any" aria-label="{{ T "stage_slide" }}" hidden>
   <span class="cap a" aria-hidden="true">{{ T "stage_left" }}</span><span class="cap b" aria-hidden="true">{{ with $g.soon }}{{ T "stage_soon" (dict "v" .) }}{{ else }}{{ T "stage_right" }}{{ end }}</span>
+  {{ if or (gt (len .games) 1) (fileExists (printf "static/audio/%s.m4a" $g.id)) }}<button class="btn main snd" type="button" data-off="{{ T "sound_off" }}" hidden>{{ partial "icon.html" "sound" }}<span>{{ T "sound_on" }}</span></button>{{ end }}
 </div>
 {{- end }}

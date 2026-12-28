@@ -62,6 +62,7 @@ repo = "BenGlut/SpyroRecomp"
 branch = "main"
 accent = "#0a6c7c"
 accent_dark = "#4fd3e6"
+no_sound = true              # until it is recorded (asked 2026-12-28)
 
 [[game]]
 id = "myst"
@@ -84,6 +85,7 @@ branch = "main"
 accent = "#8c2f45"
 accent_dark = "#f0a3b1"
 off_home = true              # its backdrops are still the 320x240 pictures of the disc: not on the front page before HD (0.3.0)
+no_sound = true              # until it is recorded (asked 2026-12-28)
 
 [[game]]
 id = "silent-hill"

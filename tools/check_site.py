@@ -93,7 +93,7 @@ for f in PUB.rglob('*'):
     if not f.is_file(): continue
     n = f.stat().st_size / 1000; r = f.relative_to(PUB)
     if f.suffix in ('.bin', '.cue', '.iso', '.chd', '.mcd', '.mcr', '.sav', '.zip'): bad.append('%s: this kind of file must never be here' % r)
-    lim = {'.jpg': BUD['picture_kb'], '.webp': BUD['texture_kb'], '.mp4': BUD['clip_kb'], '.js': BUD['script_kb'], '.css': BUD['style_kb']}.get(f.suffix)
+    lim = {'.jpg': BUD['picture_kb'], '.webp': BUD['texture_kb'], '.mp4': BUD['clip_kb'], '.m4a': BUD['audio_kb'], '.js': BUD['script_kb'], '.css': BUD['style_kb']}.get(f.suffix)
     if f.name.startswith('hd-') and f.suffix == '.mp4' and not f.stem.endswith('-s'): lim = BUD['compare_kb']
     if lim and n > lim: bad.append('%s: %d KB, the limit is %d' % (r, n, lim))
 credits = tomllib.loads((ROOT / 'static/img/pictures.toml').read_text())
@@ -115,6 +115,9 @@ scan('commit messages', subprocess.run(['git', 'log', '--format=%an %ae %B'], cw
 off = {g['id'] for g in tomllib.loads((ROOT / 'games.toml').read_text())['game'] if g.get('off_home')}
 for f in [PUB / 'index.html', *PUB.glob('*/index.html')]:
     if shown := off & set(re.findall(r'data-id="?([a-z0-9-]+)', f.read_text())): bad.append('%s: %s must stay off the front page' % (f.relative_to(PUB), ', '.join(sorted(shown))))
+# a film without its sound frustrates (the owner, 2026-12-28): every game with a clip has audio/<id>.m4a, unless games.toml says no_sound = true for now
+for g in tomllib.loads((ROOT / 'games.toml').read_text())['game']:
+    if (PUB / 'video' / (g['id'] + '.mp4')).is_file() and not g.get('no_sound') and not (PUB / 'audio' / (g['id'] + '.m4a')).is_file(): bad.append('%s: a clip and no sound (tools/sound.sh of the workshop)' % g['id'])
 for n in ('robots.txt', 'sitemap.xml', 'llms.txt', 'llms-full.txt', 'data/games.json', '404.html'):
     if not (PUB / n).is_file(): bad.append('%s is missing' % n)
 print('\n'.join(sorted(set(bad))) or 'site: OK, %d pages' % len(pages))
