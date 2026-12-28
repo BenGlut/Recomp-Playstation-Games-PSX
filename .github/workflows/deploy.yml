@@ -47,6 +47,8 @@ jobs:
         run: python3 tools/check_i18n.py ${{ github.event_name == 'schedule' && '--soft-text' || '' }}
       - name: Build
         run: hugo --minify --panicOnWarning
+      - name: Shorten the links
+        run: python3 tools/shorten.py public
       - name: Check the pages
         run: python3 tools/check_site.py public
       - name: Look at the pages in Chrome (both sides of each line, languages, order)
