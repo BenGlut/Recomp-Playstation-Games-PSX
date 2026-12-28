@@ -532,3 +532,4 @@
 "Installed from the 0.2.1 kit on a fresh Ubuntu 24.04 (x86-64): the Arcade program starts. Speed, sound, a graphics card and the Gran Turismo disc were not tested there" = "0.2.1 のキットを新規の Ubuntu 24.04（x86-64）にインストール：Arcade のプログラムは起動します。速度、音、グラフィックカード、グランツーリスモのディスクはそこでは未テスト"
 "After the update, with HD on, the first PLAY makes the pictures again, and the first start of Gran Turismo Mode adds its menus." = "更新後、HD をオンにしていると、最初の PLAY で画像が作り直され、グランツーリスモモードの初回起動でそのメニューが追加されます。"
 "HD covers the races and the menus of both discs. The texts of the Gran Turismo menus stay original, and the small letters of a few of its screens get the clean-up only, not the AI." = "HD は両方のディスクのレースとメニューに対応します。グランツーリスモのメニューの文字は元のままで、一部の画面の小さな文字はクリーンアップのみで AI は使いません。"
+"Linux" = "Linux"
