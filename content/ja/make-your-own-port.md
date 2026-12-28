@@ -1,5 +1,5 @@
 ---
-source_sha: "acd1ac91f109"
+source_sha: "6d7d63cd030e"
 title: "自分で移植版を作る"
 description: "プログラミング経験者向け：これらのプロジェクトの作り方と、別のゲームで始める方法。"
 weight: 6

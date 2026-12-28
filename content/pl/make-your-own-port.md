@@ -1,5 +1,5 @@
 ---
-source_sha: "acd1ac91f109"
+source_sha: "6d7d63cd030e"
 title: "Zrób własny port"
 description: "Dla osób, które już programują: jak powstają te projekty i jak zacząć własny dla innej gry."
 weight: 6
