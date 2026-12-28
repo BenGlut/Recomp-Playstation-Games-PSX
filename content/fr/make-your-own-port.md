@@ -1,5 +1,5 @@
 ---
-source_sha: "471a449a5632"
+source_sha: "9ddac8adf47a"
 title: "Créer votre propre portage"
 description: "Pour celles et ceux qui programment déjà : comment ces projets sont faits, et comment en commencer un pour un autre jeu."
 weight: 6
@@ -58,4 +58,5 @@ Les projets sont publics. Chacun a un fichier `NOTES.md` qui explique le fonctio
 - [Spyro the Dragon](https://github.com/BenGlut/SpyroRecomp)
 - [Myst](https://github.com/BenGlut/MystRecomp)
 - [Resident Evil 2](https://github.com/BenGlut/ResidentEvil2Recomp)
+- [Silent Hill](https://github.com/BenGlut/SilentHillRecomp)
 - [Tekken 3](https://github.com/BenGlut/Tekken3Recomp)

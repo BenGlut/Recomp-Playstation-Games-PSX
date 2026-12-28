@@ -156,3 +156,15 @@ pics = [
   { name = "typewriter", w = 960, h = 720, alt = "The save screen of the typewriter, with one saved game" },
   { name = "inventory", w = 960, h = 720, alt = "Leon picks up an ink ribbon" },
 ]
+
+[silent-hill]
+credit = "Captured from Silent Hill Recompiled 0.1.0 at 4x, played by a script"
+pic = { name = "main", w = 960, h = 720, alt = "Harry walks past a shop sign with a crab, in a foggy street under falling snow" }
+video = { w = 1280, h = 720, s = 20 }
+pics = [
+  { name = "title", w = 960, h = 720, alt = "The main menu: Load, Continue, Start, Option" },
+  { name = "mailbox", w = 960, h = 720, alt = "A mailbox on the pavement of the foggy street" },
+  { name = "cafe", w = 960, h = 720, alt = "Harry at the counter of the cafe, where the notepad saves the game" },
+  { name = "inventory", w = 960, h = 720, alt = "The inventory with the handgun and its description" },
+  { name = "save", w = 960, h = 720, alt = "The save screen: the memory card with one save at the cafe" },
+]

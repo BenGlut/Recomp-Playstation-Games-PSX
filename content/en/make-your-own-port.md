@@ -57,4 +57,5 @@ The projects are public. Each has a `NOTES.md` file that explains how its game w
 - [Spyro the Dragon](https://github.com/BenGlut/SpyroRecomp)
 - [Myst](https://github.com/BenGlut/MystRecomp)
 - [Resident Evil 2](https://github.com/BenGlut/ResidentEvil2Recomp)
+- [Silent Hill](https://github.com/BenGlut/SilentHillRecomp)
 - [Tekken 3](https://github.com/BenGlut/Tekken3Recomp)

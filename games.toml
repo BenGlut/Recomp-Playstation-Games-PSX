@@ -83,3 +83,10 @@ repo = "BenGlut/ResidentEvil2Recomp"
 branch = "main"
 accent = "#8c2f45"
 accent_dark = "#f0a3b1"
+
+[[game]]
+id = "silent-hill"
+repo = "BenGlut/SilentHillRecomp"
+branch = "main"
+accent = "#3f6158"
+accent_dark = "#a9c4bc"

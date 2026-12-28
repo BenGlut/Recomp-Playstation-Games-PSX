@@ -1,0 +1,87 @@
+# Facts for the public site. "played" = the game was played on that system; "built" = a kit was built and checked there; "untested" = neither.
+schema = 1
+id = "silent-hill"
+name = "Silent Hill Recompiled"
+original = "Silent Hill"
+year = 1999
+serial = "SLES-01514"
+region = "Europe (PAL)"
+languages = ["en", "fr", "de", "es", "it"]
+summary = "The 1999 survival horror, an early version, built from your own disc. For adults: violent and disturbing images."
+saves = "saves` / `build-release/saves"
+after_build = ["Confirm BIOS and Disc", "PLAY"]
+
+[image]
+cue = 1
+bin = 1
+chd = false
+note = ""
+
+[exe]
+macos = "Silent_Hill"
+windows = "Silent_Hill.exe"
+linux = "Silent_Hill"
+
+[tools]
+macos = ["xcode-select --install", "brew install cmake ninja python"]
+windows = []
+linux = ["cmake", "ninja", "python3 (3.11 or newer)", "gcc/g++ or clang"]
+
+[build]
+time = "about 3 minutes, the download not counted"
+memory = ""
+measured_on = "Mac mini M4, 2026-12-28"
+
+[systems]
+macos = "played"
+windows = "built"
+linux = "built"
+
+[hd]
+method = "none"
+switch = ""
+command = ""
+ai_pass = false
+time = ""
+size = ""
+needs = []
+
+[[adds]]
+id = "computer"
+text = "Silent Hill as native code: a program of its own, not an emulator"
+
+[[adds]]
+id = "disc"
+text = "A free BIOS comes with the kit: no PlayStation BIOS is needed"
+
+[[status]]
+area = "From power-on to the first save: the foggy street, the alley and the cafe"
+state = "Played by a script on macOS (Apple Silicon)"
+
+[[status]]
+area = "Memory card"
+state = "Saved at the cafe, quit, started again, loaded with \"Continue\""
+
+[[status]]
+area = "Speed"
+state = "The original speed of the European disc in the first street (Mac mini M4). The game itself draws 25 new pictures a second there"
+
+[[status]]
+area = "The rest of the game"
+state = "Not tested yet"
+
+[[status]]
+area = "French, German, Spanish and Italian"
+state = "On the disc, not run: only English was run"
+
+[[known_issues]]
+text = "No person has played it yet: only test scripts."
+
+[[known_issues]]
+text = "An early version: a real controller is not tested, and the music's level was not compared with a console."
+
+[[known_issues]]
+text = "There are no HD textures yet."
+
+[[known_issues]]
+text = "Windows and Linux kits are built but not played."
