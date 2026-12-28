@@ -49,6 +49,8 @@ def facts(game):
         if a['id'] not in known:
             print('%s: no icon named %s: the card gets the plain one; add it to the names in layouts/game.html' % (game['id'], a['id']))
             a['id'] = 'spark'
+    # the newest mod first, on every page and in every language; 0.11.0 is newer than 0.9.0, a mod without a version comes last
+    f.get('mods', []).sort(key=lambda m: [int(n) for n in re.findall(r'\d+', m.get('since') or '')], reverse=True)
     print('%-20s facts from %s' % (game['id'], where))
     return f
 
