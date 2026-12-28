@@ -4,7 +4,7 @@
 Reads games.toml, each game's site/game.toml (from its repository, else facts/<id>.toml here), the public
 GitHub release API and text/<lang>.toml. Writes data/ (for the templates), static/data/games.json (for
 everybody) and one page file per game and system in content/<lang>/games/. Standard library only."""
-import datetime, json, os, pathlib, re, sys, time, tomllib, urllib.error, urllib.request
+import concurrent.futures, datetime, json, os, pathlib, re, sys, time, tomllib, urllib.error, urllib.request
 
 ROOT = pathlib.Path(__file__).resolve().parent.parent
 SITE = tomllib.loads((ROOT / 'hugo.toml').read_text())['baseURL'].rstrip('/')
@@ -14,7 +14,23 @@ KEYS = {'schema', 'id', 'name', 'original', 'year', 'serial', 'region', 'languag
 OPTIONAL = {'mods', 'controls', 'known_issues'}
 
 
+AHEAD = {}
+
+
+def ahead(conf):
+    """every question about every game asked eight at a time: one after the other they took 80 seconds, and two minutes and a half on a slow line (2026-12-28)"""
+    asks = [(u % c['repo'] + (('?ref=' + c['branch']) if raw else ''), raw) for c in conf for u, raw in (
+        ('https://api.github.com/repos/%s/contents/site/game.toml', True), ('https://api.github.com/repos/%s/contents/docs/hd-coverage.json', True),
+        ('https://api.github.com/repos/%s/releases?per_page=100', False), ('https://api.github.com/repos/%s', False))]
+    with concurrent.futures.ThreadPoolExecutor(8) as pool:
+        AHEAD.update({a: pool.submit(ask, *a) for a in asks})
+
+
 def get(url, raw=False):
+    return AHEAD.pop((url, raw)).result() if (url, raw) in AHEAD else ask(url, raw)     # raises here what the question raised
+
+
+def ask(url, raw=False):
     # a file is asked from the API and not from raw.githubusercontent.com, which serves a copy up to five minutes old: a page built right after a release missed it
     head = {'User-Agent': 'site-build', 'Accept': 'application/vnd.github.raw+json' if raw else 'application/vnd.github+json'}
     if os.environ.get('GITHUB_TOKEN') and url.startswith('https://api.github.com/'):
@@ -103,6 +119,7 @@ def main():
     pics = tomllib.loads((ROOT / 'static/img/pictures.toml').read_text())
     previous = {}
     games = {}
+    ahead(conf)
     for c in conf:
         g = facts(c)
         try:
