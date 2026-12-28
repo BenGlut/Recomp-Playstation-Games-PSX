@@ -1,7 +1,7 @@
 {{ define "main" }}
 {{ $games := partial "gamelist.html" . }}
 {{ $up := cond (eq site.Language.Name "en") "" "../" }}{{/* the cards and the strip are written for every game: their addresses are relative */}}
-{{ $films := slice }}{{ range $games }}{{ if .video }}{{ $films = $films | append . }}{{ end }}{{ end }}
+{{ $films := slice }}{{ range $games }}{{ if and .video (not .off_home) }}{{ $films = $films | append . }}{{ end }}{{ end }}
 <section class="hero g-{{ (index $films 0).id }}">
   {{ partial "stage.html" (dict "games" $films) }}
   <div class="over">
