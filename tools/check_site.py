@@ -109,7 +109,7 @@ def scan(name, t):
 for f in PUB.rglob('*'):
     if f.suffix in ('.html', '.txt', '.md', '.json', '.xml', '.js', '.css'): scan(f.relative_to(PUB), f.read_text())
 for f in subprocess.run(['git', 'ls-files'], cwd=ROOT, capture_output=True, text=True).stdout.split('\n'):
-    if f and pathlib.Path(f).suffix not in ('.jpg', '.mp4', '.png', '.webp'): scan(f, (ROOT / f).read_text())
+    if f and pathlib.Path(f).suffix not in ('.jpg', '.mp4', '.png', '.webp', '.m4a'): scan(f, (ROOT / f).read_text())
 scan('commit messages', subprocess.run(['git', 'log', '--format=%an %ae %B'], cwd=ROOT, capture_output=True, text=True).stdout)
 # a game kept off the front page (off_home in games.toml) must not be in its strip (three were, 2026-12-28: the key was read from another file)
 off = {g['id'] for g in tomllib.loads((ROOT / 'games.toml').read_text())['game'] if g.get('off_home')}
