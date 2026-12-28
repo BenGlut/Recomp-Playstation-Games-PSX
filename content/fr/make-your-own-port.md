@@ -1,5 +1,5 @@
 ---
-source_sha: "1341760a0176"
+source_sha: "233b3651e76c"
 title: "Créer votre propre portage"
 description: "Pour celles et ceux qui programment déjà : comment ces projets sont faits, et comment en commencer un pour un autre jeu."
 weight: 6

@@ -14,7 +14,7 @@ after_build = ["Confirm BIOS and Disc", "PLAY"]
 cue = 1
 bin = 1
 chd = false
-note = ""
+note = "That is the European disc. For the American one (SCUS-94559) open Cool_Boarders_4_USA in step 4: it shows more pictures a second. One disc is enough."
 
 [exe]
 macos = "Cool_Boarders_4_Europe"
@@ -32,21 +32,65 @@ memory = "about 0.2 GB, 1.4 GB with the HD textures"
 measured_on = "Mac mini M6"
 
 [systems]
-macos = "played by a script"
-windows = "built and checked, not played"
-linux = "built, not played"
+macos = "played"
+windows = "built"
+linux = "built"
+
+[hd]
+method = "switch"
+switch = "HD Textures (from your disc)"
+command = "python3 tools/assets/cb4_hdpack.py \"path/to/your disc.cue\" --out build-release/mods/texture-packs/SCES-02283-dualpass --ai"
+ai_pass = true
+time = "about 5 minutes on a Mac mini M6"
+size = "about 580 MB"
+needs = ["OpenGL", "a graphics card with Vulkan or Metal for the second pass"]
+
+[[adds]]
+id = "computer"
+text = "Cool Boarders 4 as native code: a program of its own, not an emulator"
+
+[[adds]]
+id = "disc"
+text = "A free BIOS comes with the kit: no PlayStation BIOS is needed"
+
+[[adds]]
+id = "hd"
+text = "HD textures 4 times larger, made on your computer from your own disc (off by default)"
+
+[[adds]]
+id = "editions"
+text = "The European disc and the American one, a program for each"
 
 [[status]]
-area = "Big Air, whole event, both discs"
-state = "Played by a script"
+area = "Menus, Big Air event to its results"
+state = "Played by a script on macOS with both discs, not by a person"
 
 [[status]]
-area = "Memory card: save and load, both discs"
-state = "Works"
+area = "Saving and loading on the memory card"
+state = "Run by a script on macOS with both discs"
 
 [[status]]
-area = "The other events to their end, two and four players, a real controller"
-state = "Not tested yet"
+area = "HD textures"
+state = "Every textured shape of the run down the mountain uses a new texture, 86 to 100 % in the menus, counted by script at 4x on the European disc; the American disc is not checked"
+
+[[status]]
+area = "Speed and sound"
+state = "30 minutes of events by script at the console's speed (49.74 steps a second of 50) without a gap in the sound, on a Mac mini (M6), European disc"
+
+[[status]]
+area = "Films"
+state = "The intro film plays on both discs; the other films are not checked"
+
+[[status]]
+area = "The other events to their end, two and four players"
+state = "Not checked"
+
+[[status]]
+area = "Controllers and sound, tried by a person"
+state = "Not tested"
+
+[[known_issues]]
+text = "Only the Big Air event was played to its results, by a script."
 
 [[known_issues]]
 text = "A few small menu pictures are not in the HD pack."
