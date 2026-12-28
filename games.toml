@@ -120,7 +120,8 @@ accent = "#b5174f"
 accent_dark = "#ff7aa6"
 
 [[game]]
-id = "tomb-raider-iii"
+id = "tomb-raider-3"
+was = "tomb-raider-iii"      # its first address, 2026-12-28: every old page leads to the new one
 repo = "BenGlut/TombRaider3Recomp"
 branch = "main"
 accent = "#1f6b45"

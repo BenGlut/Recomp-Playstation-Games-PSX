@@ -156,10 +156,10 @@ def main():
             (base / 'install').mkdir(parents=True, exist_ok=True)
             g = games[c['id']]
             (base / 'index.md').unlink(missing_ok=True)
-            (base / '_index.md').write_text('---\ntitle: "%s"\ngame: %s\nlayout: game\nweight: %d\n---\n' % (g['original'], c['id'], i + 1))
+            (base / '_index.md').write_text('---\ntitle: "%s"\ngame: %s\nlayout: game\nweight: %d\n%s---\n' % (g['original'], c['id'], i + 1, 'aliases: ["%s"]\n' % c['was'] if 'was' in c else ''))
             (base / 'install' / '_index.md').write_text('---\ntitle: "%s"\nbuild:\n  render: never\n  list: never\n---\n' % g['original'])
             for n, s in enumerate(SYSTEMS):
-                (base / 'install' / (s + '.md')).write_text('---\ntitle: "%s, %s"\ngame: %s\nos: %s\nlayout: install\nweight: %d\n---\n' % (g['original'], s, c['id'], s, i * 10 + n + 20))
+                (base / 'install' / (s + '.md')).write_text('---\ntitle: "%s, %s"\ngame: %s\nos: %s\nlayout: install\nweight: %d\n%s---\n' % (g['original'], s, c['id'], s, i * 10 + n + 20, 'aliases: ["../../%s/install/%s"]\n' % (c['was'], s) if 'was' in c else ''))
         (ROOT / 'content' / l / 'games' / '_index.md').write_text('---\ntitle: "%s"\nbuild:\n  render: never\n  list: never\n---\n' % t['nav_games'])
     write(ROOT / 'data/offers.json', offers)
     write(ROOT / 'data/text.json', text)
