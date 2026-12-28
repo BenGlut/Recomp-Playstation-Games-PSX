@@ -64,7 +64,7 @@ button{font:inherit;color:inherit;background:none;border:1px solid var(--line);c
 .btn{gap:.6rem}
 .btn.sq{inline-size:50px;min-block-size:50px;padding:0}
 .btn.sq .i{inline-size:26px;block-size:26px}
-.logos{display:flex;gap:.6rem;margin:.9rem 0 0}
+.logos{display:flex;flex-wrap:wrap;gap:.6rem;margin:.9rem 0 0}
 .ic{display:inline-flex;align-items:center;gap:.6rem}
 .end{margin-inline-start:auto}
 .tools .logo{display:inline-flex;text-decoration:none}
