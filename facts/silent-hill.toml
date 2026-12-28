@@ -64,7 +64,7 @@ state = "Saved at the cafe, quit, started again, loaded with \"Continue\""
 
 [[status]]
 area = "Speed"
-state = "The original speed of the European disc in the first street (Mac mini M4). The game itself draws 25 new pictures a second there"
+state = "The original speed of the European disc over 30 minutes (Mac mini M4). The game itself draws 25 new pictures a second in the street"
 
 [[status]]
 area = "The rest of the game"
@@ -79,6 +79,9 @@ text = "No person has played it yet: only test scripts."
 
 [[known_issues]]
 text = "An early version: a real controller is not tested, and the music's level was not compared with a console."
+
+[[known_issues]]
+text = "A short gap in the sound can be heard while a place loads for the first time."
 
 [[known_issues]]
 text = "There are no HD textures yet."
