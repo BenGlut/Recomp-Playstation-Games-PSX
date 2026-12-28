@@ -1,0 +1,89 @@
+schema = 1
+id = "broken-sword"
+name = "Broken Sword Recompiled"
+original = "Broken Sword"
+year = 1996
+serial = "SCES-00347"
+region = "Europe (PAL)"
+languages = ["fr"]
+summary = "The point-and-click adventure, from your own French disc, played with your mouse."
+saves = "saves` / `build-release/saves"
+after_build = ["Confirm BIOS and Disc", "PLAY"]
+
+[image]
+cue = 1
+bin = 1
+chd = false
+note = ""
+
+[exe]
+macos = "Broken_Sword"
+windows = "Broken_Sword.exe"
+linux = "Broken_Sword"
+
+[tools]
+macos = ["xcode-select --install", "brew install cmake ninja python"]
+windows = []
+linux = ["cmake", "ninja", "python3 (3.11 or newer)", "gcc/g++ or clang"]
+
+[build]
+time = "about 2 minutes"
+memory = ""
+measured_on = "Mac mini (M4)"
+
+[systems]
+macos = "played"
+windows = "built, not tested"
+linux = "built, not tested"
+
+[hd]
+method = "switch"
+switch = "DualPass HD (textures from your disc)"
+command = "python3 tools/assets/brokensword_hdpack.py \"path/to/your disc.cue\" --out build-release/mods/texture-packs/SCES-00347-dualpass --ai"
+ai_pass = true
+time = "under 4 minutes on a Mac mini (M4), once, download not counted"
+size = "about 420 MB (2 GB while it is made)"
+needs = ["OpenGL", "a graphics card with Vulkan or Metal for the second pass"]
+
+[[adds]]
+id = "computer"
+text = "The game's pointer follows your mouse: a click walks, looks, uses and talks"
+
+[[adds]]
+id = "disc"
+text = "A free BIOS comes with the kit: no PlayStation BIOS is needed"
+
+[[controls]]
+pad = "D-pad"
+action = "Move the pointer (the mouse does it too)"
+
+[[controls]]
+pad = "Square"
+action = "Click"
+
+[[controls]]
+pad = "Circle"
+action = "Second click"
+
+[[controls]]
+pad = "Select"
+action = "The panel: save, load, restart, delete, volume, text"
+
+[[status]]
+area = "Set up from the macOS kit and a disc"
+state = "Done by a test script on a Mac mini (M4)"
+
+[[status]]
+area = "New game, the first street of Paris, the mouse"
+state = "Played by a test script on macOS, not by a person"
+
+[[status]]
+area = "Saving and loading on the memory card"
+state = "Saved, the program closed, loaded again at the same place, by script"
+
+[[status]]
+area = "The rest of the story"
+state = "Not tested"
+
+[[known_issues]]
+text = "No person has played it yet; the sound was not judged by ear."

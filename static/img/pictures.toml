@@ -284,3 +284,14 @@ pics = [
   { name = "car", w = 960, h = 720, alt = "The choice of the car" },
   { name = "menu", w = 960, h = 720, alt = "The main menu" },
 ]
+
+[broken-sword]
+credit = "Captured from Broken Sword Recompiled 0.1.0 at 4x with the HD textures, played by a script"
+pic = { name = "main", w = 960, h = 720, alt = "George kneels by a fallen parasol in a Paris street and thinks aloud" }
+video = { w = 1280, h = 720, s = 7 }
+pics = [
+  { name = "cafe", w = 960, h = 720, alt = "Inside the wrecked café, where an inspector tells a policeman to stop" },
+  { name = "look", w = 960, h = 720, alt = "George looks at the bistro that the blast wrecked" },
+  { name = "panel", w = 960, h = 720, alt = "The game's own panel: save, load, volume and text" },
+  { name = "save", w = 960, h = 720, alt = "The slots of the memory card, the first one holding a saved game" },
+]

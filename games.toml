@@ -150,6 +150,13 @@ repo = "BenGlut/TombRaider4Recomp"
 branch = "main"
 accent = "#6a3fb5"
 accent_dark = "#c9adff"
+
+[[game]]
+id = "broken-sword"
+repo = "BenGlut/BrokenSwordRecomp"
+branch = "main"
+accent = "#6d5a14"
+accent_dark = "#e3cd7c"
 off_home = true
 
 [[game]]

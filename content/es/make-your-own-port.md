@@ -66,6 +66,7 @@ Los proyectos son p√∫blicos. Cada uno tiene un archivo `NOTES.md` que explica c√
 - [Tomb Raider II](https://github.com/BenGlut/TombRaider2Recomp)
 - [Tomb Raider III](https://github.com/BenGlut/TombRaider3Recomp)
 - [Tomb Raider](https://github.com/BenGlut/TombRaiderRecomp)
+- [Broken Sword](https://github.com/BenGlut/BrokenSwordRecomp)
 - [Wipeout 3 Special Edition](https://github.com/BenGlut/Wipeout3Recomp)
 - [Crash Bandicoot 2](https://github.com/BenGlut/CrashBandicoot2Recomp)
 - [Cool Boarders 4](https://github.com/BenGlut/CoolBoarders4Recomp)
