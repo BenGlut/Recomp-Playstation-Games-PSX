@@ -40,12 +40,13 @@ pics = [
 [crash-bash]
 dots = 512
 compare = true
-credit = "Clip and first picture captured from Crash Bash Recompiled 0.2.0, pause and golden cup from 0.3.0, HD textures on; other pictures from 0.1.0"
+credit = "Clip and first picture captured from Crash Bash Recompiled 0.2.0, pause and golden cup from 0.3.0, Medieval Mayhem from 0.4.0, HD textures on; other pictures from 0.1.0"
 pic = { name = "main", w = 960, h = 720, alt = "Four characters fight with crates in the jungle" }
 video = { w = 1280, h = 720, s = 12 }
 pics = [
   { name = "menu", w = 960, h = 720, alt = "The main menu, with Crash on his stand" },
   { name = "characters", w = 960, h = 720, alt = "The choice of the eight characters" },
+  { name = "mayhem", w = 960, h = 540, alt = "Medieval Mayhem: four characters with hammers on a round lawn, between the walls of a castle" },
   { name = "pause", w = 960, h = 720, alt = "The pause menu over the battle" },
   { name = "cup", w = 960, h = 720, alt = "The golden cup of the winner and the menu after the match" },
 ]
