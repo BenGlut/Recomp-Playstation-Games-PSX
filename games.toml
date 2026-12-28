@@ -111,3 +111,10 @@ repo = "BenGlut/CrashBandicoot2Recomp"
 branch = "main"
 accent = "#9a3412"
 accent_dark = "#ff9a5c"
+
+[[game]]
+id = "wipeout-3-special-edition"
+repo = "BenGlut/Wipeout3Recomp"
+branch = "main"
+accent = "#b5174f"
+accent_dark = "#ff7aa6"

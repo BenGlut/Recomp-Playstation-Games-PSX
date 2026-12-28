@@ -1,0 +1,117 @@
+schema = 1
+id = "wipeout-3-special-edition"
+name = "Wipeout 3 Special Edition Recompiled"
+original = "Wipeout 3 Special Edition"
+year = 2000
+serial = "SCES-02845"
+region = "Europe (PAL)"
+languages = ["en", "fr", "de", "es", "it"]
+summary = "The anti-gravity racing game of the PlayStation, as a native program built from your own disc."
+saves = "saves` / `build-release/saves"
+after_build = ["Confirm BIOS and Disc", "PLAY"]
+
+[image]
+cue = 1
+bin = 14
+chd = false
+note = ""
+
+[exe]
+macos = "Wipeout_3_Special_Edition"
+windows = "Wipeout_3_Special_Edition.exe"
+linux = "Wipeout_3_Special_Edition"
+
+[tools]
+macos = ["xcode-select --install", "brew install cmake ninja python"]
+windows = []
+linux = ["cmake", "ninja", "python3 (3.11 or newer)", "gcc/g++ or clang"]
+
+[build]
+time = "under 2 minutes"
+memory = ""
+measured_on = "Mac mini M6"
+
+[systems]
+macos = "played"
+windows = "built"
+linux = "built"
+
+[hd]
+method = "switch"
+switch = "HD Textures (from your disc)"
+command = ""
+ai_pass = true
+time = "about 2 minutes"
+size = "about 200 MB"
+needs = ["OpenGL", "a graphics card with Vulkan or Metal for the second pass"]
+
+[[adds]]
+id = "computer"
+text = "A program of its own, not an emulator, with the music read from your own disc"
+
+[[adds]]
+id = "hd"
+text = "HD textures made on your computer from your disc; turned on in the launcher"
+
+[[adds]]
+id = "disc"
+text = "The free OpenBIOS is in the kit: no BIOS file to look for"
+
+[[controls]]
+pad = "D-pad"
+action = "Steer; move in the menus"
+
+[[controls]]
+pad = "Cross"
+action = "Accelerate; choose in the menus"
+
+[[controls]]
+pad = "Circle"
+action = "Fire weapon"
+
+[[controls]]
+pad = "Square"
+action = "Drop weapon"
+
+[[controls]]
+pad = "Triangle"
+action = "Change view; return in the menus"
+
+[[controls]]
+pad = "L2, R2"
+action = "Left and right airbrake"
+
+[[controls]]
+pad = "R1"
+action = "Hyperthrust"
+
+[[controls]]
+pad = "L1"
+action = "Rear view"
+
+[[status]]
+area = "Menus and single races on the first track"
+state = "Works, played by a script on macOS: 13 races finished in 32 minutes with HD textures on, at full speed, with no sound gap"
+
+[[status]]
+area = "Memory card: settings saved, then loaded after a restart"
+state = "Works, played by a script on macOS"
+
+[[status]]
+area = "HD textures"
+state = "Works on macOS: made by the launcher, 86.5 % of the textured draws of a race in HD; menu lettering stays as on the disc"
+
+[[status]]
+area = "Menus in French, German, Spanish and Italian"
+state = "Opened by a script on macOS; no race played in these languages"
+
+[[status]]
+area = "Other tracks and modes, two players"
+state = "Not tested yet"
+
+[[status]]
+area = "A real controller"
+state = "Not tested yet"
+
+[[known_issues]]
+text = "So far the game has only been played by a script on macOS, not by a person."
