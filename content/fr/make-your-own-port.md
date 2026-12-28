@@ -1,5 +1,5 @@
 ---
-source_sha: "233b3651e76c"
+source_sha: "1dda2f8165c0"
 title: "Créer votre propre portage"
 description: "Pour celles et ceux qui programment déjà : comment ces projets sont faits, et comment en commencer un pour un autre jeu."
 weight: 6
@@ -60,5 +60,6 @@ Les projets sont publics. Chacun a un fichier `NOTES.md` qui explique le fonctio
 - [Resident Evil 2](https://github.com/BenGlut/ResidentEvil2Recomp)
 - [Silent Hill](https://github.com/BenGlut/SilentHillRecomp)
 - [Tekken 3](https://github.com/BenGlut/Tekken3Recomp)
+- [Crash Bandicoot 2](https://github.com/BenGlut/CrashBandicoot2Recomp)
 - [Cool Boarders 4](https://github.com/BenGlut/CoolBoarders4Recomp)
 - [Tony Hawk's Pro Skater 4](https://github.com/BenGlut/TonyHawk4Recomp)

@@ -1,0 +1,105 @@
+# Facts for the public site. "played" = the game was played on that system; "built" = a kit was built and checked there; "untested" = neither.
+schema = 1
+id = "crash-bandicoot-2"
+name = "Crash Bandicoot 2 Recompiled"
+original = "Crash Bandicoot 2 - Cortex Strikes Back"
+year = 1997
+serial = "SCES-00967"
+region = "Europe (PAL), USA (NTSC)"
+languages = ["en", "fr", "de", "es", "it"]
+summary = "Cortex Strikes Back on your computer, native code built from your own disc."
+saves = "saves` / `build-release/saves"
+after_build = ["Confirm BIOS and Disc", "PLAY"]
+
+[image]
+cue = 1
+bin = 1
+chd = false
+note = "European disc SCES-00967 or American disc SCUS-94154 (its program is Crash_Bandicoot_2_USA)."
+
+[exe]
+macos = "Crash_Bandicoot_2"
+windows = "Crash_Bandicoot_2.exe"
+linux = "Crash_Bandicoot_2"
+
+[tools]
+macos = ["xcode-select --install", "brew install cmake ninja python"]
+windows = []
+linux = ["cmake", "ninja", "python3 (3.11 or newer)", "gcc/g++ or clang"]
+
+[build]
+time = ""
+memory = ""
+measured_on = ""
+
+[systems]
+macos = "played"
+windows = "built"
+linux = "built"
+
+[hd]
+method = "switch"
+switch = "HD Textures (from your disc)"
+command = "python3 tools/assets/crash2_hdpack.py \"path/to/your disc.cue\" --out build-release/mods/texture-packs/SCES-00967-dualpass --ai"
+ai_pass = true
+time = "about 3 minutes on a Mac mini (M6)"
+size = ""
+needs = ["OpenGL", "a graphics card with Vulkan or Metal for the second pass"]
+
+[[adds]]
+id = "computer"
+text = "Cortex Strikes Back as native code: a program of its own, not an emulator"
+
+[[adds]]
+id = "disc"
+text = "A free BIOS comes with the kit: no PlayStation BIOS is needed"
+
+[[adds]]
+id = "hd"
+text = "HD textures 4 times larger, made on your computer from your own disc (off by default)"
+
+[[controls]]
+pad = "D-pad"
+action = "Move; choose in the menus"
+
+[[controls]]
+pad = "Cross"
+action = "Jump; confirm in the menus"
+
+[[controls]]
+pad = "Square"
+action = "Spin"
+
+[[controls]]
+pad = "Circle"
+action = "Crouch, slide"
+
+[[controls]]
+pad = "Start"
+action = "Pause"
+
+[[status]]
+area = "Title menu, New Game, intro, warp room"
+state = "Run by test scripts on macOS, not played by a person"
+
+[[status]]
+area = "Saving and loading on the memory card"
+state = "Run by test scripts on macOS, European and American disc"
+
+[[status]]
+area = "Levels and bosses"
+state = "The intro level finished by a script with save states; 30 levels entered, 15 walked in a 30-minute run; none of the others played to its end"
+
+[[status]]
+area = "Languages other than English"
+state = "French, German, Spanish and Italian: title menu, New Game and the intro level, run by a script on macOS"
+
+[[status]]
+area = "Controllers and sound, tried by a person"
+state = "Not tested"
+
+[[known_issues]]
+text = "Only the intro level was finished in the tests, by a script with save states."
+
+[[known_issues]]
+text = "The setup needs Python 3.11 or newer installed; the 3.9 that comes with macOS is not enough."

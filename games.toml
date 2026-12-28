@@ -104,3 +104,10 @@ repo = "BenGlut/CoolBoarders4Recomp"
 branch = "main"
 accent = "#a04a12"
 accent_dark = "#ffab6b"
+
+[[game]]
+id = "crash-bandicoot-2"
+repo = "BenGlut/CrashBandicoot2Recomp"
+branch = "work-0.1.0"
+accent = "#9a3412"
+accent_dark = "#ff9a5c"

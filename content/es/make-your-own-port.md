@@ -1,5 +1,5 @@
 ---
-source_sha: "233b3651e76c"
+source_sha: "1dda2f8165c0"
 title: "Crea tu propio port"
 description: "Para quienes ya saben programar: cómo se hacen estos proyectos y cómo empezar uno para otro juego."
 weight: 6
@@ -60,5 +60,6 @@ Los proyectos son públicos. Cada uno tiene un archivo `NOTES.md` que explica c�
 - [Resident Evil 2](https://github.com/BenGlut/ResidentEvil2Recomp)
 - [Silent Hill](https://github.com/BenGlut/SilentHillRecomp)
 - [Tekken 3](https://github.com/BenGlut/Tekken3Recomp)
+- [Crash Bandicoot 2](https://github.com/BenGlut/CrashBandicoot2Recomp)
 - [Cool Boarders 4](https://github.com/BenGlut/CoolBoarders4Recomp)
 - [Tony Hawk's Pro Skater 4](https://github.com/BenGlut/TonyHawk4Recomp)
