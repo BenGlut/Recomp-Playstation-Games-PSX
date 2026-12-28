@@ -84,7 +84,9 @@ for p, g in pages.items():
         if not t.is_file(): err('dead link: %s' % l)
         elif q.fragment and t in pages and urllib.parse.unquote(q.fragment) not in pages[t].ids: err('dead anchor: %s' % l)
     if 'data-stage' in raw and not re.search(r'<canvas width="?1280"? height="?720"? data-dots', raw): err('the console side has not the shape of the clip: the two sides would not line up')
-    if len(raw.encode()) > BUD['html_kb'] * 1000: err('page of %d KB' % (len(raw) / 1000))
+    size = len(raw.encode())
+    if size > BUD['html_kb'] * 1000: err('page of %d KB, the limit is %d' % (size / 1000, BUD['html_kb']))
+    elif size > BUD['html_kb'] * 950: print('soon too large: %s: %d KB of %d' % (p.relative_to(PUB), size / 1000, BUD['html_kb']))   # it grows with each game: 2026-12-28 a release waited for it
 for what, d in (('title', titles), ('description', descs)):
     bad += ['same %s: %s' % (what, ', '.join(v)) for k, v in d.items() if len(v) > 1]
 for f in PUB.rglob('*'):
