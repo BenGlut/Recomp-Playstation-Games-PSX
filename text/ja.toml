@@ -494,7 +494,6 @@
 "Theatre, Tekken Ball, playing the unlocked fighters" = "Theatre、鉄拳ボール、解放したキャラクターでのプレイ"
 "Not tested: Theatre and Tekken Ball did not open in those runs" = "未テスト：これらの実行では Theatre と鉄拳ボールは開きませんでした"
 "HD textures made from your disc (optional)" = "お手持ちのディスクから作る HD テクスチャ（任意）"
-"Works on macOS, switched on in the launcher and played by a script; films stay original. Mac mini M4, arcade at 4x: a very short sound gap can happen when many shapes are drawn at once (5 in 25 minutes; without HD, none in 10 minutes), up to 1.3 GB of memory" = "macOS で動作：ランチャーで有効にし、スクリプトでプレイ。ムービーは元のままです。Mac mini M4、アーケード、4x：一度に多くの図形を描くと、ごく短い音の途切れが起こることがあります（25 分で 5 回、HD なしでは 10 分で 0 回）。メモリは最大 1.3 GB"
 "430 MB" = "430 MB"
 "under 4 minutes on a Mac mini (M6), once, download not counted" = "Mac mini（M6）で 4 分未満、初回のみ、ダウンロードは含みません"
 "about 1.5 GB (2.3 GB while it is made)" = "約 1.5 GB（作成中は 2.3 GB）"
@@ -533,3 +532,4 @@
 "After the update, with HD on, the first PLAY makes the pictures again, and the first start of Gran Turismo Mode adds its menus." = "更新後、HD をオンにしていると、最初の PLAY で画像が作り直され、グランツーリスモモードの初回起動でそのメニューが追加されます。"
 "HD covers the races and the menus of both discs. The texts of the Gran Turismo menus stay original, and the small letters of a few of its screens get the clean-up only, not the AI." = "HD は両方のディスクのレースとメニューに対応します。グランツーリスモのメニューの文字は元のままで、一部の画面の小さな文字はクリーンアップのみで AI は使いません。"
 "Linux" = "Linux"
+"Works on macOS, switched on in the launcher and played by a script; films stay original. Mac mini M4, arcade at 4x: 30 minutes without a sound gap with them on, up to 1.3 GB of memory" = "macOS で動作：ランチャーで有効にし、スクリプトでプレイ。ムービーは元のままです。Mac mini M4、アーケード、4x：HD ありで 30 分間、音の途切れなし。メモリは最大 1.3 GB"

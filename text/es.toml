@@ -494,7 +494,6 @@
 "Theatre, Tekken Ball, playing the unlocked fighters" = "Theatre, Tekken Ball, jugar con los luchadores desbloqueados"
 "Not tested: Theatre and Tekken Ball did not open in those runs" = "Sin probar: Theatre y Tekken Ball no se abrieron en esas pruebas"
 "HD textures made from your disc (optional)" = "Texturas HD creadas a partir de tu disco (opcional)"
-"Works on macOS, switched on in the launcher and played by a script; films stay original. Mac mini M4, arcade at 4x: a very short sound gap can happen when many shapes are drawn at once (5 in 25 minutes; without HD, none in 10 minutes), up to 1.3 GB of memory" = "Funciona en macOS, activado en el lanzador y jugado por un script; los vídeos siguen siendo los originales. Mac mini M4, arcade a 4x: puede haber un corte de sonido muy breve cuando se dibujan muchas formas a la vez (5 en 25 minutos; sin HD, ninguno en 10 minutos), hasta 1,3 GB de memoria"
 "430 MB" = "430 MB"
 "under 4 minutes on a Mac mini (M6), once, download not counted" = "menos de 4 minutos en un Mac mini (M6), una sola vez, sin contar la descarga"
 "about 1.5 GB (2.3 GB while it is made)" = "alrededor de 1,5 GB (2,3 GB mientras se crea)"
@@ -533,3 +532,4 @@
 "After the update, with HD on, the first PLAY makes the pictures again, and the first start of Gran Turismo Mode adds its menus." = "Tras la actualización, con HD activado, el primer PLAY vuelve a crear las imágenes y el primer inicio del modo Gran Turismo añade sus menús."
 "HD covers the races and the menus of both discs. The texts of the Gran Turismo menus stay original, and the small letters of a few of its screens get the clean-up only, not the AI." = "El HD abarca las carreras y los menús de los dos discos. Los textos de los menús de Gran Turismo siguen siendo los originales, y las letras pequeñas de algunas pantallas solo tienen la limpieza, no la IA."
 "Linux" = "Linux"
+"Works on macOS, switched on in the launcher and played by a script; films stay original. Mac mini M4, arcade at 4x: 30 minutes without a sound gap with them on, up to 1.3 GB of memory" = "Funciona en macOS, activado en el lanzador y jugado por un script; los vídeos siguen siendo los originales. Mac mini M4, arcade a 4x: 30 minutos con HD sin cortes de sonido, hasta 1,3 GB de memoria"

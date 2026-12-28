@@ -494,7 +494,6 @@
 "Theatre, Tekken Ball, playing the unlocked fighters" = "Theatre、铁拳球、使用已解锁的角色"
 "Not tested: Theatre and Tekken Ball did not open in those runs" = "未测试：在这些测试中 Theatre 和铁拳球没有打开"
 "HD textures made from your disc (optional)" = "从你的光盘制作的高清纹理（可选）"
-"Works on macOS, switched on in the launcher and played by a script; films stay original. Mac mini M4, arcade at 4x: a very short sound gap can happen when many shapes are drawn at once (5 in 25 minutes; without HD, none in 10 minutes), up to 1.3 GB of memory" = "在 macOS 上可用：在启动器中开启，由脚本游玩；影片保持原样。Mac mini M4，街机模式 4x：同时绘制大量图形时，声音可能出现极短的中断（25 分钟内 5 次；不开高清时 10 分钟内 0 次），内存最多 1.3 GB"
 "430 MB" = "430 MB"
 "under 4 minutes on a Mac mini (M6), once, download not counted" = "在 Mac mini（M6）上不到 4 分钟，只需一次，不含下载时间"
 "about 1.5 GB (2.3 GB while it is made)" = "约 1.5 GB（制作过程中 2.3 GB）"
@@ -533,3 +532,4 @@
 "After the update, with HD on, the first PLAY makes the pictures again, and the first start of Gran Turismo Mode adds its menus." = "更新后，若开启高清，首次按 PLAY 会重新制作图片，首次启动 Gran Turismo 模式会加入其菜单。"
 "HD covers the races and the menus of both discs. The texts of the Gran Turismo menus stay original, and the small letters of a few of its screens get the clean-up only, not the AI." = "高清涵盖两张光盘的比赛和菜单。Gran Turismo 菜单的文字保持原样，少数画面的小字只经过清理，未经 AI 处理。"
 "Linux" = "Linux"
+"Works on macOS, switched on in the launcher and played by a script; films stay original. Mac mini M4, arcade at 4x: 30 minutes without a sound gap with them on, up to 1.3 GB of memory" = "在 macOS 上可用：在启动器中开启，由脚本游玩；影片保持原样。Mac mini M4，街机模式 4x：开启高清时 30 分钟内声音无中断，内存最多 1.3 GB"

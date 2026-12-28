@@ -494,7 +494,6 @@
 "Theatre, Tekken Ball, playing the unlocked fighters" = "Theatre, Tekken Ball, giocare con i lottatori sbloccati"
 "Not tested: Theatre and Tekken Ball did not open in those runs" = "Non provato: Theatre e Tekken Ball non si sono aperti in quelle prove"
 "HD textures made from your disc (optional)" = "Texture HD create dal tuo disco (facoltative)"
-"Works on macOS, switched on in the launcher and played by a script; films stay original. Mac mini M4, arcade at 4x: a very short sound gap can happen when many shapes are drawn at once (5 in 25 minutes; without HD, none in 10 minutes), up to 1.3 GB of memory" = "Funziona su macOS, attivato nel launcher e giocato da uno script; i filmati restano originali. Mac mini M4, arcade a 4x: può verificarsi una brevissima interruzione dell'audio quando si disegnano molte forme insieme (5 in 25 minuti; senza HD, nessuna in 10 minuti), fino a 1,3 GB di memoria"
 "430 MB" = "430 MB"
 "under 4 minutes on a Mac mini (M6), once, download not counted" = "meno di 4 minuti su un Mac mini (M6), una sola volta, download escluso"
 "about 1.5 GB (2.3 GB while it is made)" = "circa 1,5 GB (2,3 GB durante la creazione)"
@@ -533,3 +532,4 @@
 "After the update, with HD on, the first PLAY makes the pictures again, and the first start of Gran Turismo Mode adds its menus." = "Dopo l'aggiornamento, con l'HD attivo, il primo PLAY ricrea le immagini e il primo avvio della modalità Gran Turismo aggiunge i suoi menu."
 "HD covers the races and the menus of both discs. The texts of the Gran Turismo menus stay original, and the small letters of a few of its screens get the clean-up only, not the AI." = "L'HD copre le gare e i menu di entrambi i dischi. I testi dei menu di Gran Turismo restano originali, e le lettere piccole di alcune schermate hanno solo la pulizia, non l'IA."
 "Linux" = "Linux"
+"Works on macOS, switched on in the launcher and played by a script; films stay original. Mac mini M4, arcade at 4x: 30 minutes without a sound gap with them on, up to 1.3 GB of memory" = "Funziona su macOS, attivato nel launcher e giocato da uno script; i filmati restano originali. Mac mini M4, arcade a 4x: 30 minuti con l'HD senza interruzioni dell'audio, fino a 1,3 GB di memoria"
