@@ -2,7 +2,7 @@
 {{- $who := dict "@type" "Person" "name" "BenGlut" "url" "https://github.com/BenGlut" -}}
 {{- if $p.IsHome -}}
 {{- $items = $items | append (dict "@type" "WebSite" "name" (T "site_name") "url" $p.Permalink "inLanguage" site.Language.Locale "description" $m.desc "publisher" $who) -}}
-{{- $list := slice -}}{{- $discs := slice -}}{{- range $i, $g := partial "gamelist.html" . -}}{{- $discs = $discs | append (printf "%s (%s)" $g.original $g.serial) -}}{{- with site.GetPage (printf "/games/%s" $g.id) -}}{{- $list = $list | append (dict "@type" "ListItem" "position" (add 1 $i) "name" $g.original "url" .Permalink) -}}{{- end -}}{{- end -}}
+{{- $list := slice -}}{{- $discs := slice -}}{{- range $i, $g := partial "gamelist.html" . -}}{{- $discs = $discs | append (printf "%s (%s)" $g.original $g.serial) -}}{{- with site.GetPage (printf "/games/%s" $g.id) -}}{{- $list = $list | append (dict "@type" "ListItem" "position" (add 1 $i) "url" .Permalink) -}}{{- end -}}{{- end -}}
 {{- $qa := slice -}}{{- range seq 6 -}}{{- $qa = $qa | append (dict "@type" "Question" "name" (T (printf "faq_%d_q" .)) "acceptedAnswer" (dict "@type" "Answer" "text" (T (printf "faq_%d" .) (dict "discs" (delimit $discs ", "))))) -}}{{- end -}}
 {{- $items = $items | append (dict "@type" "ItemList" "name" (T "games_title") "itemListElement" $list) (dict "@type" "FAQPage" "inLanguage" site.Language.Locale "mainEntity" $qa) -}}
 {{- else -}}

@@ -46,7 +46,11 @@
     r.addEventListener('keydown', function (e) { if (/^Arrow/.test(e.key)) f(true); });
     ['keyup', 'blur'].forEach(function (n) { r.addEventListener(n, function () { f(false); }); });
   }
-  $('video.clip').forEach(function (v) { clip(v, function () { if (!v.src) v.src = v.dataset.src; }); });
+  // a card of the home page says only its poster: the clip is beside it, and it is muted and looped here
+  $('video.clip').forEach(function (v) {
+    v.muted = v.loop = v.playsInline = true;
+    clip(v, function () { if (!v.src) v.src = v.dataset.src || v.poster.replace('/img/', '/video/').replace('/poster-s.jpg', '-s.mp4'); });
+  });
 
   // run f once for every new picture of a clip
   function frames(v, f) {
