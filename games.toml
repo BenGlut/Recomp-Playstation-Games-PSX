@@ -90,3 +90,10 @@ repo = "BenGlut/SilentHillRecomp"
 branch = "main"
 accent = "#3f6158"
 accent_dark = "#a9c4bc"
+
+[[game]]
+id = "tony-hawk-s-pro-skater-4"
+repo = "BenGlut/TonyHawk4Recomp"
+branch = "work-0.1.0"
+accent = "#1f6a9c"
+accent_dark = "#7cc6f5"
