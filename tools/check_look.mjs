@@ -38,6 +38,8 @@ const LIB = `(() => { const zz = m => new Promise(r => setTimeout(r, m));
   const layout = () => { const W = document.documentElement.clientWidth, o = []; if (document.documentElement.scrollWidth > W) o.push('page wider than the window: ' + document.documentElement.scrollWidth + ' > ' + W);
     for (const s of document.querySelectorAll('.screen')) { const b = s.getBoundingClientRect(); if (!b.width || s.classList.contains('flat')) continue; const caps = [...s.querySelectorAll('.cap')].map(c => c.getBoundingClientRect()).filter(r => r.width);
       for (const r of caps) if (r.left < Math.max(0, b.left) - 1 || r.right > Math.min(W, b.right) + 1) o.push('a label is cut');
+      const h1 = document.querySelector('.over h1')?.getBoundingClientRect();     // 2026-12-28: Crash Bandicoot 2's long title touched the label
+      if (h1) for (const r of caps) if (r.width && h1.top < r.bottom + 4 && h1.bottom > r.top && h1.left < r.right && h1.right > r.left) o.push('the title is on a label');
       if (caps.length > 1 && caps[0].right > caps[1].left && caps[0].bottom > caps[1].top) o.push('the two labels are on each other');
       const i = s.querySelector('input'); if (i && !i.hidden) { const r = i.getBoundingClientRect(), t = r.left + 22 + (r.width - 44) * (i.value - i.min) / (i.max - i.min), x = b.left + parseFloat(getComputedStyle(s).getPropertyValue('--x')) / 100 * b.width; if (Math.abs(t - x) > 2) o.push('the handle is ' + Math.round(t - x) + ' points from the line'); } }
     return o; };
@@ -70,6 +72,7 @@ try {
     for (const i of want) { r.games[i] ? judge(bad, `HD page at ${w}, ${i}`, r.games[i]) : bad.push(`HD page: ${i} is missing`); seen.add('hd ' + i); if (w > 1000) say('HD page', i, r.games[i]); } if (!r.turns) bad.push(`HD page at ${w}: the next game does not come by itself`); });
   const LANGS = ['fr', 'de', 'es', 'it', 'pt', 'ru', 'zh', 'ja', 'pl'], soon = (Object.values(G).find(g => g.soon) || { id: 'gta' }).id;
   for (const l of LANGS) for (const u of [`${l}/`, `${l}/games/${soon}/`, `${l}/hd-textures/`]) quick.push(async bad => (await visit(u, 390, 844, '({ layout: __look.layout() })', true)).layout.forEach(x => bad.push(`${u} at 390: ${x}`)));
+  for (const i of Object.keys(G)) for (const l of ['fr/', 'de/']) quick.push(async bad => (await visit(`${l}games/${i}/`, 1280, 760, '({ layout: __look.layout() })', true)).layout.forEach(x => bad.push(`${l}${i} at 1280: ${x}`)));   // long words on a laptop
   for (const i of Object.keys(G)) for (const [w, h] of [WIDTHS[0], WIDTHS[2]]) jobs.push(async bad => {
     const r = await visit(`games/${i}/`, w, h, GAME), at = `${i} at ${w}`; r.layout.forEach(x => bad.push(`${at}: ${x}`)); judge(bad, at, r.top); judge(bad, at + ', comparison', r.cmp); seen.add(at);
     if (r.langs !== G[i].languages.length) bad.push(`${at}: ${r.langs} languages written, the game has ${G[i].languages.length}`);

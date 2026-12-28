@@ -107,7 +107,7 @@ button{font:inherit;color:inherit;background:none;border:1px solid var(--line);c
 .hero .screen{min-block-size:max(34rem,min(46rem,calc(100svh - 14.4rem)))}
 .hero.solo .screen{min-block-size:max(34rem,min(46rem,calc(100svh - 9rem)))}
 .hero .screen::before{content:"";position:absolute;inset:0;z-index:1;pointer-events:none;background:linear-gradient(90deg,#0b0a0fee 0,#0b0a0fd8 calc(var(--in) + 27rem),#0b0a0f00 calc(var(--in) + 46rem)),linear-gradient(0deg,#0b0a0fcc 0,#0b0a0f00 30%)}
-.over{position:relative;align-self:end;inline-size:min(100%,calc(var(--in) + 40rem));padding:2rem 1.25rem 2.2rem var(--in);z-index:4;pointer-events:none}
+.over{position:relative;align-self:end;inline-size:min(100%,calc(var(--in) + 40rem));padding:3.8rem 1.25rem 2.2rem var(--in);z-index:4;pointer-events:none}
 .over a{pointer-events:auto}
 .over h1{max-inline-size:12ch;font-size:clamp(2.6rem,1rem + 5.2vw,5.4rem);line-height:.95}
 .over .sub{font-size:clamp(1.2rem,1rem + .8vw,1.6rem);font-weight:650;line-height:1.3;margin-block:1.1rem .5rem;max-inline-size:30rem;text-wrap:balance}
@@ -225,6 +225,7 @@ main>section.wrap{padding-block:clamp(4rem,8vw,7.5rem)}
 /* a game */
 .hero.solo .over{padding-block-end:2.6rem}
 .hero.solo .over h1{max-inline-size:15ch}
+.hero.solo .over h1.long{max-inline-size:17ch;font-size:clamp(2.3rem,1rem + 3.4vw,3.9rem)}
 .over .btn{min-block-size:50px}
 .specs{padding:0 var(--in);background:var(--card);border-block-end:1px solid var(--line)}
 .plate{margin:0;display:flex;flex-wrap:wrap;justify-content:space-between;gap:1.1rem 2.2rem;padding-block:1.4rem}
