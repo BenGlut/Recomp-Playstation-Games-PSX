@@ -153,3 +153,11 @@ branch = "main"
 accent = "#6a3fb5"
 accent_dark = "#c9adff"
 off_home = true
+
+[[game]]
+id = "grand-theft-auto-2"
+repo = "BenGlut/GrandTheftAuto2Recomp"
+branch = "main"
+accent = "#8a5a00"
+accent_dark = "#ffc22e"
+off_home = true

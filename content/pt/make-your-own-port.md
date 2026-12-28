@@ -1,5 +1,5 @@
 ---
-source_sha: "c686e934d4a9"
+source_sha: "39806c3c7197"
 title: "Faça o seu próprio port"
 description: "Para quem já programa: como estes projetos são feitos e como começar um para outro jogo."
 weight: 6
@@ -60,6 +60,7 @@ Os projetos são públicos. Cada um tem um arquivo `NOTES.md` que explica como o
 - [Resident Evil 2](https://github.com/BenGlut/ResidentEvil2Recomp)
 - [Silent Hill](https://github.com/BenGlut/SilentHillRecomp)
 - [Tekken 3](https://github.com/BenGlut/Tekken3Recomp)
+- [Grand Theft Auto 2](https://github.com/BenGlut/GrandTheftAuto2Recomp)
 - [Tomb Raider: The Last Revelation](https://github.com/BenGlut/TombRaider4Recomp)
 - [Tomb Raider II](https://github.com/BenGlut/TombRaider2Recomp)
 - [Tomb Raider III](https://github.com/BenGlut/TombRaider3Recomp)

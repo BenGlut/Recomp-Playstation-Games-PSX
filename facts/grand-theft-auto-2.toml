@@ -1,0 +1,93 @@
+schema = 1
+id = "grand-theft-auto-2"
+name = "Grand Theft Auto 2 Recompiled"
+original = "Grand Theft Auto 2"
+year = 1999
+serial = "SLES-01404"
+region = "Europe (PAL)"
+languages = ["en", "fr", "de", "es", "it"]
+summary = "The city seen from above, on foot and at the wheel, from your own disc."
+saves = "saves` / `build-release/saves"
+after_build = ["Confirm BIOS and Disc", "PLAY"]
+
+[image]
+cue = 1
+bin = 1
+chd = false
+note = ""
+
+[exe]
+macos = "Grand_Theft_Auto_2"
+windows = "Grand_Theft_Auto_2.exe"
+linux = "Grand_Theft_Auto_2"
+
+[tools]
+macos = ["xcode-select --install", "brew install cmake ninja python"]
+windows = []
+linux = ["cmake", "ninja", "python3 (3.11 or newer)", "gcc/g++ or clang"]
+
+[build]
+time = "about 2 minutes"
+memory = ""
+measured_on = "Mac mini (M6)"
+
+[systems]
+macos = "played"
+windows = "not tested"
+linux = "not tested"
+
+[[adds]]
+id = "disc"
+text = "A free BIOS comes with the kit: no PlayStation BIOS is needed"
+
+[[controls]]
+pad = "Cross"
+action = "Walk forwards / accelerate"
+
+[[controls]]
+pad = "Square"
+action = "Walk backwards / brake"
+
+[[controls]]
+pad = "Left / Right"
+action = "Turn"
+
+[[controls]]
+pad = "Triangle"
+action = "Get into or out of a car"
+
+[[controls]]
+pad = "Start"
+action = "Pause"
+
+[[status]]
+area = "Set up from the macOS kit and a disc"
+state = "Done by a test script on a Mac mini (M6)"
+
+[[status]]
+area = "New game, the streets of the first district, on foot and in cars"
+state = "Played by a test script on macOS, not by a person"
+
+[[status]]
+area = "Saving and loading on the memory card"
+state = "Saved in the church, the program closed, loaded again, by script"
+
+[[status]]
+area = "20 minutes on foot and in cars"
+state = "By script: never under 49.7 of 50 frames a second, no sound underrun"
+
+[[status]]
+area = "The other districts, the missions, the American and French discs"
+state = "Not tested"
+
+[[known_issues]]
+text = "No person has played it yet; the sound was not judged by ear."
+
+[hd]
+method = "none"
+switch = ""
+command = ""
+ai_pass = false
+time = ""
+size = ""
+needs = []

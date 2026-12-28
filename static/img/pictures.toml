@@ -260,3 +260,14 @@ pics = [
   { name = "inventory", w = 960, h = 720, alt = "The inventory, where the game is saved" },
   { name = "title", w = 960, h = 720, alt = "The title screen with its menu" },
 ]
+
+[grand-theft-auto-2]
+credit = "Captured from Grand Theft Auto 2 Recompiled 0.1.0 at 4x, played by a script"
+pic = { name = "main", w = 960, h = 720, alt = "On foot at a crossroads where cars wait" }
+video = { w = 1280, h = 720, s = 8 }
+pics = [
+  { name = "train", w = 960, h = 720, alt = "The elevated train crosses above the street" },
+  { name = "drive", w = 960, h = 720, alt = "A van just taken, its name on the screen" },
+  { name = "save", w = 960, h = 720, alt = "The slots of the memory card, one holding a saved game" },
+  { name = "menu", w = 960, h = 720, alt = "The main menu" },
+]
