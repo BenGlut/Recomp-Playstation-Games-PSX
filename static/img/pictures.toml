@@ -170,7 +170,8 @@ pics = [
 ]
 
 [tony-hawk-s-pro-skater-4]
-credit = "Captured from Tony Hawk's Pro Skater 4 Recompiled 0.1.0 at 4x with the HD textures, played by a script"
+compare = true
+credit = "Captured from Tony Hawk's Pro Skater 4 Recompiled 0.1.0 at 4x with the HD textures, played by a script; HD comparison from 0.3.0"
 pic = { name = "main", w = 960, h = 720, alt = "A skater does an Impossible over a bench of the College, in front of a tree" }
 video = { w = 1280, h = 720, s = 8 }
 pics = [
