@@ -197,7 +197,7 @@ pics = [
 [crash-bandicoot-2]
 credit = "Captured from Crash Bandicoot 2 Recompiled 0.1.0 at 4x with the HD textures, played by a script"
 pic = { name = "main", w = 960, h = 720, alt = "Crash runs past an armadillo in the rain, between carved stones, ferns and mushrooms" }
-video = { w = 1280, h = 720, s = 12 }
+video = { w = 1280, h = 720, s = 7 }
 pics = [
   { name = "title", w = 960, h = 720, alt = "The title: Crash Bandicoot 2, New Game, Load Game, Language" },
   { name = "warp-room", w = 960, h = 720, alt = "The warp room: Crash listens to the hologram of Cortex, between the level doors" },
