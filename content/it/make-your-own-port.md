@@ -60,4 +60,5 @@ I progetti sono pubblici. Ognuno ha un file `NOTES.md` che spiega come funziona 
 - [Resident Evil 2](https://github.com/BenGlut/ResidentEvil2Recomp)
 - [Silent Hill](https://github.com/BenGlut/SilentHillRecomp)
 - [Tekken 3](https://github.com/BenGlut/Tekken3Recomp)
+- [Cool Boarders 4](https://github.com/BenGlut/CoolBoarders4Recomp)
 - [Tony Hawk's Pro Skater 4](https://github.com/BenGlut/TonyHawk4Recomp)

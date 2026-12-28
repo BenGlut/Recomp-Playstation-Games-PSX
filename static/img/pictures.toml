@@ -180,3 +180,15 @@ pics = [
   { name = "two", w = 960, h = 720, alt = "Two players on a screen split in two, with two minutes to score" },
   { name = "save", w = 960, h = 720, alt = "The end of a run: the menu that saves the career" },
 ]
+
+[cool-boarders-4]
+credit = "Captured from Cool Boarders 4 Recompiled 0.1.0 at 4x with the HD textures, played by a script"
+pic = { name = "main", w = 960, h = 720, alt = "A rider turns past frosted trees and a wooden cabin, with two others ahead" }
+video = { w = 1280, h = 720, s = 8 }
+pics = [
+  { name = "menu", w = 960, h = 720, alt = "The main menu: one, two or four players, options, credits" },
+  { name = "board", w = 960, h = 720, alt = "The choice of the board, with its speed, response and stability" },
+  { name = "riders", w = 960, h = 720, alt = "The start of a run, with two other riders" },
+  { name = "fall", w = 960, h = 720, alt = "A fall, the board in the air" },
+  { name = "slope", w = 960, h = 720, alt = "Fast down a narrow part of the slope between fences" },
+]

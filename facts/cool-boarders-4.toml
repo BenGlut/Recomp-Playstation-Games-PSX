@@ -1,0 +1,52 @@
+schema = 1
+id = "cool-boarders-4"
+name = "Cool Boarders 4 Recompiled"
+original = "Cool Boarders 4"
+year = 1999
+serial = "SCES-02283 / SCUS-94559"
+region = "Europe (PAL), USA"
+languages = ["en"]
+summary = "The 1999 snowboard game, from your own disc, European or American, with HD textures."
+saves = "saves` / `build-release/saves"
+after_build = ["Confirm BIOS and Disc", "PLAY"]
+
+[image]
+cue = 1
+bin = 1
+chd = false
+note = ""
+
+[exe]
+macos = "Cool_Boarders_4_Europe"
+windows = "Cool_Boarders_4_Europe.exe"
+linux = "Cool_Boarders_4_Europe"
+
+[tools]
+macos = ["xcode-select --install", "brew install cmake ninja python"]
+windows = []
+linux = ["cmake", "ninja", "python3 (3.11 or newer)", "gcc/g++ or clang"]
+
+[build]
+time = "about 2 minutes"
+memory = "about 0.2 GB, 1.4 GB with the HD textures"
+measured_on = "Mac mini M6"
+
+[systems]
+macos = "played by a script"
+windows = "built and checked, not played"
+linux = "built, not played"
+
+[[status]]
+area = "Big Air, whole event, both discs"
+state = "Played by a script"
+
+[[status]]
+area = "Memory card: save and load, both discs"
+state = "Works"
+
+[[status]]
+area = "The other events to their end, two and four players, a real controller"
+state = "Not tested yet"
+
+[[known_issues]]
+text = "A few small menu pictures are not in the HD pack."

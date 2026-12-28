@@ -97,3 +97,10 @@ repo = "BenGlut/TonyHawk4Recomp"
 branch = "main"
 accent = "#1f6a9c"
 accent_dark = "#7cc6f5"
+
+[[game]]
+id = "cool-boarders-4"
+repo = "BenGlut/CoolBoarders4Recomp"
+branch = "work-0.1.0"
+accent = "#a04a12"
+accent_dark = "#ffab6b"
