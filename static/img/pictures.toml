@@ -227,3 +227,13 @@ pics = [
   { name = "inventory", w = 960, h = 720, alt = "The inventory ring, with the stopwatch and the save crystal" },
   { name = "title", w = 960, h = 720, alt = "The title screen with its menu" },
 ]
+
+[tomb-raider]
+credit = "Captured from Tomb Raider Recompiled 0.1.0 at 4x with the HD textures, played by a script"
+pic = { name = "main", w = 960, h = 720, alt = "Lara Croft runs through the snow of the Caves" }
+video = { w = 1280, h = 720, s = 7 }
+pics = [
+  { name = "start", w = 960, h = 720, alt = "Lara at the start of the Caves" },
+  { name = "hall", w = 960, h = 720, alt = "A long hall of the Caves, guns drawn" },
+  { name = "title", w = 960, h = 720, alt = "The title screen and its ring menu" },
+]

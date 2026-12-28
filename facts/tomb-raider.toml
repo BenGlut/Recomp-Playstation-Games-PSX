@@ -1,0 +1,128 @@
+schema = 1
+id = "tomb-raider"
+name = "Tomb Raider Recompiled"
+original = "Tomb Raider"
+year = 1996
+serial = "SLUS-00152"
+region = "USA (NTSC)"
+languages = ["en"]
+summary = "Tomb Raider (PlayStation, 1996) as a native program, with its CD music and HD textures made from your own disc."
+saves = "saves` / `build-release/saves"
+after_build = ["Confirm BIOS and Disc", "PLAY"]
+
+[image]
+cue = 1
+bin = 57
+chd = false
+note = ""
+
+[exe]
+macos = "Tomb_Raider"
+windows = "Tomb_Raider.exe"
+linux = "Tomb_Raider"
+
+[tools]
+macos = ["xcode-select --install", "brew install cmake ninja python"]
+windows = []
+linux = ["cmake", "ninja", "python3 (3.11 or newer)", "gcc/g++ or clang"]
+
+[build]
+time = "2 to 4 minutes"
+memory = ""
+measured_on = "Apple Silicon Mac (M6)"
+
+[systems]
+macos = "played"
+windows = "built"
+linux = "built"
+
+[hd]
+method = "switch"
+switch = "HD Textures (from your disc)"
+command = "python3 tools/assets/tr1_hdpack.py \"path/to/your disc.cue\" --out build-release/mods/texture-packs/SLUS-00152-dualpass --ai"
+ai_pass = true
+time = "about 2 minutes on an Apple M6"
+size = "about 700 MB"
+needs = ["OpenGL", "internal resolution 4x or more", "a graphics card with Vulkan or Metal for the second pass"]
+
+[[adds]]
+id = "computer"
+text = "A program of its own, not an emulator, with the music read from your own disc"
+
+[[adds]]
+id = "disc"
+text = "The free OpenBIOS is in the kit: no BIOS file to look for"
+
+[[adds]]
+id = "hd"
+text = "HD textures for the levels, made on your computer from your own disc"
+
+[[mods]]
+id = "tr1.hd-textures"
+name = "HD Textures (from your disc)"
+text = "Makes HD textures from your own disc, once, then uses them"
+since = "0.1.0"
+tested = "macOS"
+experimental = false
+offline_only = false
+
+[[controls]]
+pad = "D-pad"
+action = "Run, turn, step back"
+
+[[controls]]
+pad = "Cross"
+action = "Action; fire; choose in the menus"
+
+[[controls]]
+pad = "Square"
+action = "Jump"
+
+[[controls]]
+pad = "Circle"
+action = "Roll"
+
+[[controls]]
+pad = "Triangle"
+action = "Draw or put away the guns"
+
+[[controls]]
+pad = "L1 / R1"
+action = "Look around; walk"
+
+[[controls]]
+pad = "L2 / R2"
+action = "Step to the side"
+
+[[controls]]
+pad = "Select"
+action = "Inventory and save passport"
+
+[[status]]
+area = "First level (Caves)"
+state = "Explored; its end and the next level reached by moving to the exit"
+
+[[status]]
+area = "Sound and CD music"
+state = "Heard by the script"
+
+[[status]]
+area = "Memory card"
+state = "Saved, then loaded after a restart, also from the title menu"
+
+[[status]]
+area = "HD textures"
+state = "Levels, made from the disc; seen in the Caves"
+
+[[status]]
+area = "The other levels"
+state = "Not tested yet"
+
+[[known_issues]]
+text = "Early version: no person has played it, and a real controller is not tested."
+
+[[known_issues]]
+text = "With HD textures, the grain of the snow gets soft marks that the original does not have."
+
+[[known_issues]]
+text = "Cutscenes and loading screens keep their original pictures."

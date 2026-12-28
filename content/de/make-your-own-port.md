@@ -61,6 +61,7 @@ Die Projekte sind öffentlich. Jedes hat eine Datei `NOTES.md`, die erklärt, wi
 - [Silent Hill](https://github.com/BenGlut/SilentHillRecomp)
 - [Tekken 3](https://github.com/BenGlut/Tekken3Recomp)
 - [Tomb Raider III](https://github.com/BenGlut/TombRaider3Recomp)
+- [Tomb Raider](https://github.com/BenGlut/TombRaiderRecomp)
 - [Wipeout 3 Special Edition](https://github.com/BenGlut/Wipeout3Recomp)
 - [Crash Bandicoot 2](https://github.com/BenGlut/CrashBandicoot2Recomp)
 - [Cool Boarders 4](https://github.com/BenGlut/CoolBoarders4Recomp)

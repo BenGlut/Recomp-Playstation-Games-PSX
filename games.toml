@@ -127,3 +127,10 @@ branch = "main"
 accent = "#1f6b45"
 accent_dark = "#7fdca8"
 off_home = true
+
+[[game]]
+id = "tomb-raider"
+repo = "BenGlut/TombRaiderRecomp"
+branch = "main"
+accent = "#1f5f8f"
+accent_dark = "#86c5f2"
