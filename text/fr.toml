@@ -444,3 +444,4 @@
 "There are no HD textures yet." = "Il n'y a pas encore de textures HD."
 "A short gap in the sound can be heard while a place loads for the first time." = "Une courte coupure du son peut s'entendre quand un lieu se charge pour la première fois."
 "The original speed of the European disc over 30 minutes (Mac mini M4). The game itself draws 25 new pictures a second in the street" = "La vitesse d'origine du disque européen pendant 30 minutes (Mac mini M4). Le jeu lui-même dessine 25 nouvelles images par seconde dans la rue"
+"With HD textures on, after a save state is loaded a few textures stay in the original picture (level 18: 95 % instead of 100 %, measured by script)." = "Avec les textures HD, quelques textures gardent l'image d'origine après le chargement d'un état sauvegardé (niveau 18 : 95 % au lieu de 100 %, mesuré par script)."

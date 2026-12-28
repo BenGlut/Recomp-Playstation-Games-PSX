@@ -444,3 +444,4 @@
 "There are no HD textures yet." = "目前还没有高清纹理。"
 "A short gap in the sound can be heard while a place loads for the first time." = "某个地点首次加载时，可能会听到短暂的声音中断。"
 "The original speed of the European disc over 30 minutes (Mac mini M4). The game itself draws 25 new pictures a second in the street" = "30 分钟内保持欧版光盘的原始速度（Mac mini M4）。游戏本身在街道上每秒绘制 25 个新画面"
+"With HD textures on, after a save state is loaded a few textures stay in the original picture (level 18: 95 % instead of 100 %, measured by script)." = "启用高清纹理时，载入即时存档后，少数纹理仍保持原始画面（第 18 关：95 %，而不是 100 %，由脚本测得）。"

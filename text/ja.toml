@@ -444,3 +444,4 @@
 "There are no HD textures yet." = "HD テクスチャはまだありません。"
 "A short gap in the sound can be heard while a place loads for the first time." = "ある場所を初めて読み込むとき、音が短く途切れることがあります。"
 "The original speed of the European disc over 30 minutes (Mac mini M4). The game itself draws 25 new pictures a second in the street" = "30 分間、欧州版ディスク本来の速度（Mac mini M4）。通りではゲーム自体が毎秒 25 枚の新しい画面を描きます"
+"With HD textures on, after a save state is loaded a few textures stay in the original picture (level 18: 95 % instead of 100 %, measured by script)." = "HD テクスチャ使用時、ステートセーブを読み込んだ後、一部のテクスチャが元の画像のままになります（レベル 18：100 % ではなく 95 %、スクリプトで計測）。"
