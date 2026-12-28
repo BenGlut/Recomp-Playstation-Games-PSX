@@ -47,5 +47,15 @@ for l in LANGS:
         for s in miss: print('::warning::' + s)
     else:
         bad += miss
+# the description search engines show, filled with every game's name: check_site.py refuses it above 175 letters, but only once the site is sent
+for l in ['en'] + list(LANGS):
+    t = tomllib.loads((ROOT / 'i18n' / (l + '.toml')).read_text())
+    for f in sorted((ROOT / 'facts').glob('*.toml')):
+        g = tomllib.loads(f.read_text())
+        for k in ('g_desc', 'i_desc'):
+            d = t[k]
+            for h in ('original', 'year', 'serial'): d = d.replace('{{ .%s }}' % h, str(g[h]))
+            d = d.replace('{{ .os }}', 'Windows')
+            if len(d) > 175: bad.append('i18n/%s.toml: %s is %d letters long for %s, 175 at most' % (l, k, len(d), f.stem))
 print('\n'.join(bad) or 'translations: OK (%s)' % ', '.join(LANGS))
 sys.exit(bool(bad))
