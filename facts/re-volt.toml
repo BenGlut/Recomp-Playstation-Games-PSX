@@ -1,0 +1,113 @@
+schema = 1
+id = "re-volt"
+name = "Re-Volt Recompiled"
+original = "Re-Volt"
+year = 1999
+serial = "SLES-01973"
+region = "Europe (PAL)"
+languages = ["en", "fr", "de", "es", "it"]
+summary = "The radio-controlled car racing game of the PlayStation, as a native program built from your own disc."
+saves = "saves` / `build-release/saves"
+after_build = ["Confirm BIOS and Disc", "PLAY"]
+
+[image]
+cue = 1
+bin = 3
+chd = false
+note = ""
+
+[exe]
+macos = "Re_Volt"
+windows = "Re_Volt.exe"
+linux = "Re_Volt"
+
+[tools]
+macos = ["xcode-select --install", "brew install cmake ninja python"]
+windows = []
+linux = ["cmake", "ninja", "python3 (3.11 or newer)", "gcc/g++ or clang", "development files of zlib, OpenGL, X11, Wayland and the sound system (the Ubuntu 24.04 command is in the README)"]
+
+[build]
+time = "about 4 minutes"
+memory = ""
+measured_on = "Mac mini M6"
+
+[systems]
+macos = "played"
+windows = "built"
+linux = "built"
+
+[hd]
+method = "none"
+switch = ""
+command = ""
+ai_pass = false
+time = ""
+size = ""
+needs = []
+
+[[adds]]
+id = "computer"
+text = "A program of its own, not an emulator, with the music read from your own disc"
+
+[[adds]]
+id = "disc"
+text = "The free OpenBIOS is in the kit: no BIOS file to look for"
+
+[[controls]]
+pad = "D-pad"
+action = "Steer; move in the menus"
+
+[[controls]]
+pad = "Cross"
+action = "Accelerate; choose in the menus"
+
+[[controls]]
+pad = "Square"
+action = "Reverse"
+
+[[controls]]
+pad = "Circle"
+action = "Change camera"
+
+[[controls]]
+pad = "Triangle"
+action = "Go back in the menus"
+
+[[controls]]
+pad = "R1"
+action = "Fire weapon"
+
+[[controls]]
+pad = "L1"
+action = "Flip the car back"
+
+[[controls]]
+pad = "L2"
+action = "Put the car back on the track"
+
+[[controls]]
+pad = "R2"
+action = "Rear view"
+
+[[status]]
+area = "Single races on the first track"
+state = "Works, played by a script on macOS: 20 minutes of races at full speed with no sound gap"
+
+[[status]]
+area = "Memory card: settings saved, then loaded after a restart"
+state = "Works, played by a script on macOS"
+
+[[status]]
+area = "Languages"
+state = "English raced to the results; French, German, Italian and Spanish through the menus to the start of a race, played by a script on macOS"
+
+[[status]]
+area = "Other tracks and modes, two players"
+state = "Not tested yet"
+
+[[status]]
+area = "A real controller"
+state = "Not tested yet"
+
+[[known_issues]]
+text = "So far the game has only been played by a script on macOS, not by a person."

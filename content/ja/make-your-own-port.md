@@ -1,5 +1,5 @@
 ---
-source_sha: "39806c3c7197"
+source_sha: "acd1ac91f109"
 title: "自分で移植版を作る"
 description: "プログラミング経験者向け：これらのプロジェクトの作り方と、別のゲームで始める方法。"
 weight: 6
@@ -60,6 +60,7 @@ weight: 6
 - [Resident Evil 2](https://github.com/BenGlut/ResidentEvil2Recomp)
 - [Silent Hill](https://github.com/BenGlut/SilentHillRecomp)
 - [Tekken 3](https://github.com/BenGlut/Tekken3Recomp)
+- [Re-Volt](https://github.com/BenGlut/ReVoltRecomp)
 - [Grand Theft Auto 2](https://github.com/BenGlut/GrandTheftAuto2Recomp)
 - [Tomb Raider: The Last Revelation](https://github.com/BenGlut/TombRaider4Recomp)
 - [Tomb Raider II](https://github.com/BenGlut/TombRaider2Recomp)

@@ -273,3 +273,14 @@ pics = [
   { name = "save", w = 960, h = 720, alt = "The slots of the memory card, one holding a saved game" },
   { name = "menu", w = 960, h = 720, alt = "The main menu" },
 ]
+
+[re-volt]
+credit = "Captured from Re-Volt Recompiled 0.1.0 at 4x, played by a script"
+pic = { name = "main", w = 960, h = 720, alt = "A radio-controlled car races along a street, past a parked red car" }
+video = { w = 1280, h = 720, s = 12 }
+pics = [
+  { name = "start", w = 960, h = 720, alt = "The start line of the first track, in front of a house" },
+  { name = "results", w = 960, h = 720, alt = "Second place, with the results of the race" },
+  { name = "car", w = 960, h = 720, alt = "The choice of the car" },
+  { name = "menu", w = 960, h = 720, alt = "The main menu" },
+]

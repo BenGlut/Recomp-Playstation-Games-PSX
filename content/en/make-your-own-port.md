@@ -59,6 +59,7 @@ The projects are public. Each has a `NOTES.md` file that explains how its game w
 - [Resident Evil 2](https://github.com/BenGlut/ResidentEvil2Recomp)
 - [Silent Hill](https://github.com/BenGlut/SilentHillRecomp)
 - [Tekken 3](https://github.com/BenGlut/Tekken3Recomp)
+- [Re-Volt](https://github.com/BenGlut/ReVoltRecomp)
 - [Grand Theft Auto 2](https://github.com/BenGlut/GrandTheftAuto2Recomp)
 - [Tomb Raider: The Last Revelation](https://github.com/BenGlut/TombRaider4Recomp)
 - [Tomb Raider II](https://github.com/BenGlut/TombRaider2Recomp)
