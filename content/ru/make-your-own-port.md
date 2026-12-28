@@ -1,5 +1,5 @@
 ---
-source_sha: "99d188420018"
+source_sha: "4e7b66007306"
 title: "Сделать свой порт"
 description: "Для тех, кто уже программирует: как устроены эти проекты и как начать такой же для другой игры."
 weight: 6
@@ -60,6 +60,7 @@ weight: 6
 - [Resident Evil 2](https://github.com/BenGlut/ResidentEvil2Recomp)
 - [Silent Hill](https://github.com/BenGlut/SilentHillRecomp)
 - [Tekken 3](https://github.com/BenGlut/Tekken3Recomp)
+- [Tomb Raider III](https://github.com/BenGlut/TombRaider3Recomp)
 - [Wipeout 3 Special Edition](https://github.com/BenGlut/Wipeout3Recomp)
 - [Crash Bandicoot 2](https://github.com/BenGlut/CrashBandicoot2Recomp)
 - [Cool Boarders 4](https://github.com/BenGlut/CoolBoarders4Recomp)

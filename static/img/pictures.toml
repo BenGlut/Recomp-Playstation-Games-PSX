@@ -216,3 +216,14 @@ pics = [
   { name = "harbour", w = 960, h = 720, alt = "The start of the race, between a crane and stacked containers" },
   { name = "team", w = 960, h = 720, alt = "The choice of the team: thrust, speed, shield and handling of the Feisar ship" },
 ]
+
+[tomb-raider-iii]
+credit = "Captured from Tomb Raider III Recompiled 0.1.0 at 4x, played by a script"
+pic = { name = "main", w = 960, h = 720, alt = "Lara Croft runs through the jungle of the first level, in the rain" }
+video = { w = 1280, h = 720, s = 7 }
+pics = [
+  { name = "cave", w = 960, h = 720, alt = "Lara under a fallen tree trunk, deeper in the jungle" },
+  { name = "camp", w = 960, h = 720, alt = "The tents of a camp in the jungle, at night" },
+  { name = "inventory", w = 960, h = 720, alt = "The inventory ring, with the stopwatch and the save crystal" },
+  { name = "title", w = 960, h = 720, alt = "The title screen with its menu" },
+]

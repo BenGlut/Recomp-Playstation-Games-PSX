@@ -118,3 +118,11 @@ repo = "BenGlut/Wipeout3Recomp"
 branch = "main"
 accent = "#b5174f"
 accent_dark = "#ff7aa6"
+
+[[game]]
+id = "tomb-raider-iii"
+repo = "BenGlut/TombRaider3Recomp"
+branch = "main"
+accent = "#1f6b45"
+accent_dark = "#7fdca8"
+off_home = true

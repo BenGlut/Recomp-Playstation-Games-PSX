@@ -1,0 +1,123 @@
+schema = 1
+id = "tomb-raider-iii"
+name = "Tomb Raider III Recompiled"
+original = "Tomb Raider III"
+year = 1998
+serial = "SLUS-00691"
+region = "USA (NTSC)"
+languages = ["en"]
+summary = "Lara Croft's third adventure, PlayStation version, as a native program built from your own disc."
+saves = "saves` / `build-release/saves"
+after_build = ["Confirm BIOS and Disc", "PLAY"]
+
+[image]
+cue = 1
+bin = 1
+chd = false
+note = ""
+
+[exe]
+macos = "Tomb_Raider_III"
+windows = "Tomb_Raider_III.exe"
+linux = "Tomb_Raider_III"
+
+[tools]
+macos = ["xcode-select --install", "brew install cmake ninja python"]
+windows = []
+linux = ["cmake", "ninja", "python3 (3.11 or newer)", "gcc/g++ or clang"]
+
+[build]
+time = "about 80 seconds"
+memory = ""
+measured_on = "Apple Silicon Mac mini"
+
+[systems]
+macos = "built"
+windows = "built"
+linux = "built"
+
+[hd]
+method = "none"
+switch = ""
+command = ""
+ai_pass = false
+time = ""
+size = ""
+needs = []
+
+[[adds]]
+id = "computer"
+text = "Tomb Raider III as native code: a program of its own, not an emulator"
+
+[[adds]]
+id = "disc"
+text = "A free BIOS comes with the kit: no PlayStation BIOS is needed"
+
+[[adds]]
+id = "screen"
+text = "The game drawn at up to four times the console's resolution"
+
+[[controls]]
+pad = "D-pad"
+action = "Run, turn and step back; move in the menus"
+
+[[controls]]
+pad = "Cross"
+action = "Action and fire; choose in the menus"
+
+[[controls]]
+pad = "Square"
+action = "Jump"
+
+[[controls]]
+pad = "Triangle"
+action = "Draw or put away the weapons; go back in the menus"
+
+[[controls]]
+pad = "Circle"
+action = "Roll"
+
+[[controls]]
+pad = "R1"
+action = "Walk"
+
+[[controls]]
+pad = "L1"
+action = "Look around"
+
+[[controls]]
+pad = "R2"
+action = "Sprint"
+
+[[controls]]
+pad = "L2"
+action = "Crouch"
+
+[[controls]]
+pad = "Select"
+action = "Inventory"
+
+[[status]]
+area = "Start, title menu and new game"
+state = "Played on macOS"
+
+[[status]]
+area = "Jungle (first level)"
+state = "Walked on macOS by a script, with sound; ended with the game's level-skip buttons, not played through"
+
+[[status]]
+area = "Save and load"
+state = "Played on macOS: saved, restarted, loaded"
+
+[[status]]
+area = "Other levels"
+state = "The second level starts; none of the others is tested"
+
+[[known_issues]]
+text = "Some menu pages are drawn as plain colour gradients (not yet compared with the original)."
+
+[[known_issues]]
+text = "HD textures are not in this version; they are planned for 0.2.0."
+
+[[known_issues]]
+text = "Only the American disc (SLUS-00691) is supported; the French disc is not yet."
