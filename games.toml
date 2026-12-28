@@ -134,3 +134,19 @@ repo = "BenGlut/TombRaiderRecomp"
 branch = "main"
 accent = "#1f5f8f"
 accent_dark = "#86c5f2"
+
+[[game]]
+id = "tomb-raider-2"
+repo = "BenGlut/TombRaider2Recomp"
+branch = "main"
+accent = "#8f2f24"
+accent_dark = "#f2a08f"
+off_home = true
+
+[[game]]
+id = "tomb-raider-4"
+repo = "BenGlut/TombRaider4Recomp"
+branch = "main"
+accent = "#6a3fb5"
+accent_dark = "#c9adff"
+off_home = true

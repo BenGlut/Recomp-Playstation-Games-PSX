@@ -237,3 +237,27 @@ pics = [
   { name = "hall", w = 960, h = 720, alt = "A long hall of the Caves, guns drawn" },
   { name = "title", w = 960, h = 720, alt = "The title screen and its ring menu" },
 ]
+
+[tomb-raider-2]
+dots = 364
+credit = "Captured from Tomb Raider II Recompiled 0.1.0 at 4x, played by a script"
+pic = { name = "main", w = 960, h = 720, alt = "Lara Croft in the garden of her house, on the assault course" }
+video = { w = 1280, h = 720, s = 6 }
+pics = [
+  { name = "wall", w = 960, h = 720, alt = "Lara in the first level, The Great Wall" },
+  { name = "venice", w = 960, h = 720, alt = "Lara in Venice, the second level" },
+  { name = "inventory", w = 960, h = 720, alt = "The inventory ring" },
+  { name = "title", w = 960, h = 720, alt = "The title screen with its menu" },
+]
+
+[tomb-raider-4]
+dots = 512
+credit = "Captured from Tomb Raider: The Last Revelation Recompiled 0.1.0 at 4x, played by a script"
+pic = { name = "main", w = 960, h = 720, alt = "Young Lara in the first level, Angkor Wat" }
+video = { w = 1280, h = 720, s = 7 }
+pics = [
+  { name = "level2", w = 960, h = 720, alt = "Lara in front of a carved wall of the temple" },
+  { name = "scene", w = 960, h = 720, alt = "The guide speaks to Lara, in a scene drawn by the game itself" },
+  { name = "inventory", w = 960, h = 720, alt = "The inventory, where the game is saved" },
+  { name = "title", w = 960, h = 720, alt = "The title screen with its menu" },
+]
