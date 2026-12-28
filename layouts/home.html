@@ -2,16 +2,17 @@
 {{ $games := partial "gamelist.html" . }}
 {{ $up := cond (eq site.Language.Name "en") "" "../" }}{{/* the cards and the strip are written for every game: their addresses are relative */}}
 {{ $films := slice }}{{ range $games }}{{ if and .video (not .off_home) }}{{ $films = $films | append . }}{{ end }}{{ end }}
+{{ $all := 0 }}{{ range $games }}{{ $all = add $all (int (.live.downloads | default 0)) }}{{ end }}
 <section class="hero g-{{ (index $films 0).id }}">
   {{ partial "stage.html" (dict "games" $films) }}
   <div class="over">
     <h1 data-px>{{ T "site_name" }}</h1>
     <p class="sub">{{ T "home_title" }}</p>
     <p class="lead">{{ T "home_lead" (dict "count" (len $games)) }}</p>
-    <p class="go">{{ with site.GetPage "/get-started" }}<a class="btn main" href="{{ .RelPermalink }}">{{ T "cta_start" }}</a>{{ end }}<a class="btn" href="#games">{{ T "cta_games" }}</a></p>
+    <p class="go">{{ with site.GetPage "/get-started" }}<a class="btn main" href="{{ .RelPermalink }}">{{ T "cta_start" }}</a>{{ end }}<a class="btn" href="#games">{{ T "cta_games" }}</a>{{ partial "dl.html" $all }}</p>
   </div>
   <div class="strip"><button class="far prev" type="button" tabindex="-1" aria-hidden="true" hidden></button>
-  <ul class="reel" data-root="{{ "" | relURL }}" aria-label="{{ T "games_title" }}">{{ range $i, $g := $films }}<li class="g-{{ $g.id }}"><button data-id="{{ $g.id }}"{{ if $g.flat }} data-flat{{ end }}{{ with $g.dots }} data-dots="{{ . }}"{{ end }}{{ with $g.soon }} data-cap="{{ T "stage_soon" (dict "v" .) }}"{{ end }}{{ if eq $i 0 }} aria-current="true"{{ end }}><img src="{{ printf "%simg/%s/thumb.jpg" $up $g.id }}" alt="{{ $g.original }}"><span><b>{{ $g.original }}</b> <small>{{ $g.year }}</small></span></button></li>{{ end }}</ul>
+  <ul class="reel" data-root="{{ "" | relURL }}" aria-label="{{ T "games_title" }}">{{ range $i, $g := $films }}<li class="g-{{ $g.id }}"><button data-id="{{ $g.id }}"{{ if $g.flat }} data-flat{{ end }}{{ with $g.dots }} data-dots="{{ . }}"{{ end }}{{ with $g.soon }} data-cap="{{ T "stage_soon" (dict "v" .) }}"{{ end }}{{ if eq $i 0 }} aria-current="true"{{ end }}><img src="{{ printf "%simg/%s/thumb.jpg" $up $g.id }}" alt="{{ $g.original }}"><span><b>{{ $g.original }}</b> <small>{{ $g.year }}</small>{{ with $g.live.downloads }}<small class="n" title="{{ T "plate_downloads" }}">{{ partial "icon.html" "download" }}<span class="vh">{{ T "plate_downloads" }} </span>{{ lang.FormatNumber 0 . }}</small>{{ end }}</span></button></li>{{ end }}</ul>
   <button class="far next" type="button" tabindex="-1" aria-hidden="true" hidden></button></div>
 </section>
 <aside class="own"><div class="wrap"><strong>{{ T "rule_title" }}.</strong> {{ T "rule_text" }}</div></aside>
@@ -47,7 +48,7 @@
 {{ range $games }}{{ $g := . }}
 <article class="game g-{{ $g.id }}">
   <div class="shot" aria-hidden="true">{{ partial "clip.html" (merge $g (dict "mute" true)) }}</div>
-  <h3><a href="games/{{ $g.id }}/">{{ $g.original }}</a> <small>{{ $g.year }}</small></h3>
+  <h3><a href="games/{{ $g.id }}/">{{ $g.original }}</a> <small>{{ $g.year }}</small></h3>{{ with $g.live.downloads }}<p class="got">{{ partial "dl.html" . }}</p>{{ end }}
   <p>{{ partial "gt.html" $g.summary }}</p>{{ partial "tongue.html" (merge $g (dict "short" true)) }}
   <p class="lbl">{{ T "cta_install" }}{{ with $g.live.version }} · {{ T "col_version" }} <bdi>{{ . }}</bdi>{{ else }} · {{ T "plate_soon" }}{{ end }}</p>{{ partial "osbuttons.html" (merge $g (dict "short" true)) }}
 </article>
