@@ -200,10 +200,12 @@ pics = [
 ]
 
 [crash-bandicoot-2]
-credit = "Captured from Crash Bandicoot 2 Recompiled 0.1.0 at 4x with the HD textures, played by a script"
+credit = "Film, jungle pictures and HD comparison captured from a test build with the HD textures of 0.2.0, the engine of the next version and without the console's dithering (0.2.0 still shows it); other pictures from 0.1.0; internal resolution 4x, played by a script"
+compare = true
 pic = { name = "main", w = 960, h = 720, alt = "Crash runs past an armadillo in the rain, between carved stones, ferns and mushrooms" }
 video = { w = 1280, h = 720, s = 7 }
 pics = [
+  { name = "crate", w = 960, h = 720, alt = "Crash spins into a crate on the jungle path" },
   { name = "title", w = 960, h = 720, alt = "The title: Crash Bandicoot 2, New Game, Load Game, Language" },
   { name = "warp-room", w = 960, h = 720, alt = "The warp room: Crash listens to the hologram of Cortex, between the level doors" },
   { name = "snow-go", w = 960, h = 720, alt = "Crash and the polar bear cub on the ice of Snow Go" },
