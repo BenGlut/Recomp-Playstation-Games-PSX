@@ -82,7 +82,7 @@ try {
     if (w > 1000) say('page', i, r.top, r.cmp || null); });
   // every job says which views it must measure; the parts together hold all of them: home | HD page | HD page, then 2, 3 and 3 of every 8 game pages
   const N = Object.keys(G), page = j => jobs.indexOf(j) - 3, part = +(process.env.LOOK || '0').split('/')[0], mine = j => { const i = jobs.indexOf(j); return !part || (i < 3 ? i === part - 1 : [1, 2, 3, 2, 3, 1, 2, 3][page(j) % 8] === part); };
-  const views = j => { const i = jobs.indexOf(j); return !i ? N.map(g => 'home ' + g) : i < 3 ? Object.values(G).filter(g => g.compare || g.soon).map(g => 'hd ' + g.id) : [`${N[page(j) >> 1]} at ${[WIDTHS[0], WIDTHS[2]][page(j) & 1][0]}`]; };
+  const views = j => { const i = jobs.indexOf(j); return !i ? N.filter(g => !G[g].off_home).map(g => 'home ' + g) : i < 3 ? Object.values(G).filter(g => g.compare || g.soon).map(g => 'hd ' + g.id) : [`${N[page(j) >> 1]} at ${[WIDTHS[0], WIDTHS[2]][page(j) & 1][0]}`]; };
   const todo = jobs.filter(mine), need = new Set(todo.flatMap(views)), fast = quick.filter((_, i) => !part || i % 3 === part - 1); jobs.splice(0, jobs.length, ...todo); quick.splice(0, quick.length, ...fast);
   const again = [], one = async l => { for (let j; (j = l.shift());) { const b = []; await j(b).catch(e => b.push(String(e))); if (b.length) again.push(j); } }; await Promise.all([one(quick), one(quick), one(quick)]); await one(jobs.splice(0, part > 1 ? 0 : 1)); await Promise.all([one(jobs), one(jobs)]);
   if (again.length > 12) again.length = 12;   // all of it is bad: twelve are enough to say so
