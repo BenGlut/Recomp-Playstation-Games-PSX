@@ -68,7 +68,7 @@ pics = [
 [micro-maniacs]
 wall = "sandwich"
 compare = true
-credit = "Captured from Micro Maniacs Recompiled 0.5.0, HD textures and widescreen on"
+credit = "Clips and first picture captured from Micro Maniacs Recompiled 0.10.0, other pictures from 0.5.0, HD textures and widescreen on"
 pic = { name = "main", w = 960, h = 540, alt = "A tiny runner crosses a sweet packet on a party table, next to an old photograph" }
 video = { w = 1280, h = 720, s = 8 }
 pics = [
