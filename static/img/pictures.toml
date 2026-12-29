@@ -210,13 +210,14 @@ pics = [
 ]
 
 [wipeout-3-special-edition]
-credit = "Captured from Wipeout 3 Special Edition Recompiled 0.1.0 at 4x with the HD textures, played by a script"
+credit = "Captured from Wipeout 3 Special Edition Recompiled 0.2.0 at 4x with the HD textures and without the console's dithering, played by a script; tunnel and team pictures from 0.1.0"
 pic = { name = "main", w = 960, h = 720, alt = "The ship of Feisar takes a long turn past palm trees and a lighthouse at dusk" }
-video = { w = 1280, h = 720, s = 7 }
+video = { w = 1280, h = 720, s = 8 }
+compare = true
 pics = [
   { name = "bridge", w = 960, h = 720, alt = "The ship climbs a steel bridge towards the coloured pads of the track" },
   { name = "tunnel", w = 960, h = 720, alt = "The ship enters a blue tunnel with lights in the ceiling" },
-  { name = "harbour", w = 960, h = 720, alt = "The start of the race, between a crane and stacked containers" },
+  { name = "city", w = 960, h = 720, alt = "The ship leaves a bend towards stacked containers, with the city behind them" },
   { name = "team", w = 960, h = 720, alt = "The choice of the team: thrust, speed, shield and handling of the Feisar ship" },
 ]
 
