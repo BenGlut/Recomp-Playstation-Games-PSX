@@ -4,14 +4,14 @@
   // all the games with HD textures, one comparison: site.js draws it, listens to "swap" and says "done" at the end of a clip. The next game comes by
   // itself, after seven seconds or more, until somebody touches the comparison or chooses a game
   $('.hdhero').forEach(function (hero) {
-    var box = hero.querySelector('[data-compare]'), img = box.querySelector('img'), cap = box.querySelector('.cap.b'), list = hero.querySelector('.tabs'), tabs = $('.tabs button', hero), cur = 0, mine = false, since = Date.now(), name = tabs[0].textContent;
+    var box = hero.querySelector('[data-compare]'), img = box.querySelector('img'), cap = box.querySelector('.cap.b'), list = hero.querySelector('.tabs'), tabs = $('.tabs button', hero), cur = 0, mine = false, since = Date.now(), name = tabs[0].textContent, says = cap.textContent;
     list.hidden = false;
     function show(n) {
       var b = tabs[n], a = b.parentNode, pad = parseFloat(getComputedStyle(list).paddingLeft); cur = n;
       tabs.forEach(function (x) { x.setAttribute('aria-pressed', x === b); });
       hero.className = 'hdhero g-' + b.dataset.id;
-      img.alt = img.alt.replace(name, b.textContent); name = b.textContent; img.src = b.dataset.src.replace('/video/', '/img/site/').replace('.mp4', '.jpg'); cap.textContent = b.dataset.cap;
-      box.dataset.compare = b.dataset.src; box.dataset.lines = b.dataset.lines; box.dataset.speed = b.dataset.speed; since = Date.now();
+      img.alt = img.alt.replace(name, b.textContent); name = b.textContent; var src = box.dataset.compare.replace(/hd-[^/]*$/, 'hd-' + b.dataset.id + '.mp4'); img.src = src.replace('/video/', '/img/site/').replace('.mp4', '.jpg'); cap.textContent = b.dataset.cap || says;
+      box.dataset.compare = src; box.dataset.lines = b.dataset.lines; box.dataset.speed = b.dataset.speed; since = Date.now();
       if (a.offsetLeft - pad < list.scrollLeft || a.offsetLeft + a.offsetWidth + pad > list.scrollLeft + list.clientWidth) list.scrollLeft = a.offsetLeft - pad;
       box.dispatchEvent(new Event('swap'));
     }

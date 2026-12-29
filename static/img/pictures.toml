@@ -97,9 +97,10 @@ credit = "The setup window of Dragon Ball - Final Bout Recompiled 0.1.0, after t
 pics = [ { name = "setup", w = 960, h = 1214 } ]
 
 [spyro-the-dragon]
-credit = "Captured from Spyro the Dragon Recompiled 0.1.0, internal resolution 4x"
+credit = "Clip and HD comparison captured from Spyro the Dragon Recompiled 0.3.0 at 4x with the HD textures; pictures from 0.1.0; played by a script"
+compare = true
 pic = { name = "main", w = 960, h = 720, alt = "A large red dragon, freed from the crystal, in front of a waterfall" }
-video = { w = 1280, h = 720, s = 8 }
+video = { w = 1280, h = 720, s = 7 }
 pics = [
   { name = "title", w = 960, h = 720, alt = "The title menu: Spyro sits on a stone circle in front of mountains" },
   { name = "artisans", w = 960, h = 720, alt = "Spyro on the grass of the Artisans home world, near two waterfalls" },
@@ -160,9 +161,9 @@ pics = [
 ]
 
 [silent-hill]
-credit = "Captured from Silent Hill Recompiled 0.1.0 at 4x, played by a script"
+credit = "Clip captured from Silent Hill Recompiled 0.2.0 at 4x with the HD textures; pictures from 0.1.0; played by a script"
 pic = { name = "main", w = 960, h = 720, alt = "Harry walks past a shop sign with a crab, in a foggy street under falling snow" }
-video = { w = 1280, h = 720, s = 20 }
+video = { w = 1280, h = 720, s = 7 }
 pics = [
   { name = "title", w = 960, h = 720, alt = "The main menu: Load, Continue, Start, Option" },
   { name = "mailbox", w = 960, h = 720, alt = "A mailbox on the pavement of the foggy street" },
