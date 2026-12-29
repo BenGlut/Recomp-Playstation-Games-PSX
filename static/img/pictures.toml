@@ -80,10 +80,11 @@ pics = [
 
 [rayman]
 compare = true
-credit = "Captured from Rayman Recompiled 0.2.0 with its HD textures, internal resolution 4x"
+credit = "Captured from Rayman Recompiled 0.2.3 with its HD textures, internal resolution 4x; other pictures from 0.2.0"
 pic = { name = "main", w = 960, h = 720, alt = "Rayman jumps above a red flower in the first level, near blue orbs" }
-video = { w = 1280, h = 720, s = 12 }
+video = { w = 1280, h = 720, s = 10 }
 pics = [
+  { name = "rain", w = 960, h = 720, alt = "Rayman jumps in the rain, in front of a blue forest" },
   { name = "level", w = 960, h = 720, alt = "Rayman near the start of the first level, beside a wooden hand holding a blue orb" },
   { name = "map", w = 960, h = 720, alt = "The world map, with Pink Plant Woods in the Dream Forest" },
   { name = "files", w = 960, h = 720, alt = "The menu where a saved game is chosen" },
