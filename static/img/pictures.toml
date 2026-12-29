@@ -150,13 +150,14 @@ pics = [
 ]
 
 [resident-evil-2]
-credit = "Captured from Resident Evil 2 Recompiled 0.1.0 at 4x, played by a script"
-pic = { name = "main", w = 960, h = 720, alt = "The hall of the Raccoon City police station, with the police badge on its carpet" }
-video = { w = 1280, h = 720, s = 10 }
+compare = true
+credit = "Film, street pictures and HD comparison captured from Resident Evil 2 Recompiled 0.3.2, HD textures on, played by a script; other pictures from 0.1.0; internal resolution 4x"
+pic = { name = "main", w = 960, h = 720, alt = "Leon among wrecked cars in a street of Raccoon City at night" }
+video = { w = 1280, h = 720, s = 8 }
 pics = [
   { name = "title", w = 960, h = 720, alt = "The French title menu of Resident Evil 2" },
-  { name = "leon", w = 960, h = 720, alt = "Leon in front of a burning barricade in a street of Raccoon City" },
-  { name = "claire", w = 960, h = 720, alt = "Claire in the same burning street, at the start of her own disc" },
+  { name = "leon", w = 960, h = 720, alt = "Leon fights zombies in front of a burning wreck in a street of Raccoon City" },
+  { name = "claire", w = 960, h = 720, alt = "Claire in the burning street, at the start of her own disc" },
   { name = "typewriter", w = 960, h = 720, alt = "The save screen of the typewriter, with one saved game" },
   { name = "inventory", w = 960, h = 720, alt = "Leon picks up an ink ribbon" },
 ]
