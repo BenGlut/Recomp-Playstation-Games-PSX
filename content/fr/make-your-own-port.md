@@ -1,5 +1,5 @@
 ---
-source_sha: "6d7d63cd030e"
+source_sha: "c0a8d6fe6cec"
 title: "Créer votre propre portage"
 description: "Pour celles et ceux qui programment déjà : comment ces projets sont faits, et comment en commencer un pour un autre jeu."
 weight: 6
@@ -60,6 +60,7 @@ Les projets sont publics. Chacun a un fichier `NOTES.md` qui explique le fonctio
 - [Resident Evil 2](https://github.com/BenGlut/ResidentEvil2Recomp)
 - [Silent Hill](https://github.com/BenGlut/SilentHillRecomp)
 - [Tekken 3](https://github.com/BenGlut/Tekken3Recomp)
+- [Tomb Raider Chronicles](https://github.com/BenGlut/TombRaider5Recomp)
 - [Re-Volt](https://github.com/BenGlut/ReVoltRecomp)
 - [Grand Theft Auto 2](https://github.com/BenGlut/GrandTheftAuto2Recomp)
 - [Tomb Raider: The Last Revelation](https://github.com/BenGlut/TombRaider4Recomp)

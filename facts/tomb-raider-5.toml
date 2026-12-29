@@ -1,0 +1,89 @@
+schema = 1
+id = "tomb-raider-5"
+name = "Tomb Raider Chronicles Recompiled"
+original = "Tomb Raider Chronicles"
+year = 2000
+serial = "SLES-03333"
+region = "Europe (PAL)"
+languages = ["fr"]
+summary = "The last Tomb Raider of the PlayStation as a native program, built on your computer from your own disc."
+saves = "saves` / `build-release/saves"
+after_build = ["Confirm BIOS and Disc", "PLAY"]
+
+[image]
+cue = 1
+bin = 1
+chd = false
+note = ""
+
+[exe]
+macos = "Tomb_Raider_Chronicles"
+windows = "Tomb_Raider_Chronicles.exe"
+linux = "Tomb_Raider_Chronicles"
+
+[tools]
+macos = ["xcode-select --install", "brew install cmake ninja python"]
+windows = []
+linux = ["cmake", "ninja", "python3 (3.11 or newer)", "gcc/g++ or clang", "development files of zlib, OpenGL, X11, Wayland and the sound system (the Ubuntu 24.04 command is in the README)"]
+
+[build]
+time = "about 3 minutes"
+memory = ""
+measured_on = "Mac mini M4"
+
+[systems]
+macos = "played"
+windows = "built"
+linux = "built"
+
+[[adds]]
+id = "computer"
+text = "A program of its own, not an emulator, built on your computer from your disc"
+
+[[adds]]
+id = "disc"
+text = "The free OpenBIOS is in the kit: no BIOS file to look for"
+
+[[controls]]
+pad = "D-pad"
+action = "Move; choose in the menus"
+
+[[controls]]
+pad = "Cross"
+action = "Action; confirm in the menus"
+
+[[controls]]
+pad = "Select"
+action = "Inventory, where the game is saved"
+
+[[controls]]
+pad = "Start"
+action = "Pause"
+
+[[status]]
+area = "Title and first level (the streets of Rome), with sound"
+state = "Works at full speed for 30 minutes in the first street, played by a script on macOS. The level end was forced by a memory write, not played; the second level loads and is walked"
+
+[[status]]
+area = "Memory card: a game saved, then loaded after a restart"
+state = "Works, played by a script on macOS"
+
+[[status]]
+area = "The levels after the second"
+state = "Not tested yet"
+
+[[status]]
+area = "A real controller"
+state = "Not tested yet"
+
+[[known_issues]]
+text = "So far the game has only been played by a script on macOS, not by a person."
+
+[hd]
+method = "none"
+switch = ""
+command = ""
+ai_pass = false
+time = ""
+size = ""
+needs = []

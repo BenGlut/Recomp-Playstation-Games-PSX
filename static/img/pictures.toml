@@ -295,3 +295,14 @@ pics = [
   { name = "panel", w = 960, h = 720, alt = "The game's own panel: save, load, volume and text" },
   { name = "save", w = 960, h = 720, alt = "The slots of the memory card, the first one holding a saved game" },
 ]
+
+[tomb-raider-5]
+credit = "Captured from Tomb Raider Chronicles Recompiled 0.1.0 at 4x, played by a script"
+pic = { name = "main", w = 960, h = 720, alt = "Lara runs through a street of Rome in the evening" }
+video = { w = 1280, h = 720, s = 7 }
+pics = [
+  { name = "arch", w = 960, h = 720, alt = "Lara jumps under an ivy-covered arch" },
+  { name = "load", w = 960, h = 720, alt = "The saved game in the list, ready to be loaded" },
+  { name = "inventory", w = 960, h = 720, alt = "The inventory, where the game is saved" },
+  { name = "title", w = 960, h = 720, alt = "The title screen with its menu" },
+]
