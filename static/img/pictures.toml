@@ -2,7 +2,7 @@
 # w and h are the size of the -960 file; s is the length of the clip in seconds. "main" is the picture of the home page and of shared links; "wall" names the one at the top of the home page.
 [crash-bandicoot-3-warped]
 compare = true
-credit = "Captured from Crash Bandicoot 3 - Warped Recompiled 0.1.0, internal resolution 4x; HD comparison from 0.2.0"
+credit = "Clips, sound and the Toad Village pictures captured from Crash Bandicoot 3 - Warped Recompiled 0.4.0, HD textures on; other pictures from 0.1.0"
 pic = { name = "main", w = 960, h = 720, alt = "Crash jumps beside a goat loaded with fruit, in front of the tents of Toad Village" }
 video = { w = 1280, h = 720, s = 8 }
 pics = [
