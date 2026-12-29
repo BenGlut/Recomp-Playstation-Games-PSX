@@ -6,10 +6,10 @@
 </p>
 
 <p align="center">
-  <a href="https://benglut.github.io/Recomp-Playstation-Games-PSX/"><img src="docs/readme/hero.webp" width="880" alt="Five games, first with the textures of the console, then recompiled with HD textures: a line crosses the picture from one to the other"></a>
+  <a href="https://benglut.github.io/Recomp-Playstation-Games-PSX/"><img src="docs/readme/hero.webp" width="880" alt="Game after game: the picture of the console in large squares, then a line uncovers the recompiled version with its HD textures"></a>
 </p>
 
-<p align="center"><sub>The same moment of play twice: the console's textures, then the HD textures of these ports. Recorded from the ports, played by a script.</sub></p>
+<p align="center"><sub>The same moment of play twice: a part of the picture at the console's own resolution with its textures, then the port with its HD textures. Played by a script.</sub></p>
 
 <p align="center">
   <a href="https://benglut.github.io/Recomp-Playstation-Games-PSX/"><img src="docs/readme/site.svg" width="460" alt="Open the website: videos, guides and downloads"></a>
