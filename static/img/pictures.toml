@@ -176,15 +176,15 @@ pics = [
 
 [tony-hawk-s-pro-skater-4]
 compare = true
-credit = "Captured from Tony Hawk's Pro Skater 4 Recompiled 0.1.0 at 4x with the HD textures, played by a script; HD comparison from 0.3.0"
-pic = { name = "main", w = 960, h = 720, alt = "A skater does an Impossible over a bench of the College, in front of a tree" }
+credit = "Captured from Tony Hawk's Pro Skater 4 Recompiled 0.4.0 at 4x with the HD textures, played by a script; title, choice of the level and two players from 0.1.0"
+pic = { name = "main", w = 960, h = 720, alt = "A skater slides along the stone edge of a fountain in the College" }
 video = { w = 1280, h = 720, s = 8 }
 pics = [
-  { name = "title", w = 960, h = 720, alt = "The title screen of Tony Hawk's Pro Skater 4, with a skater upside down" },
+  { name = "grass", w = 960, h = 720, alt = "A kickflip beside a lawn of the College" },
+  { name = "impossible", w = 960, h = 720, alt = "An Impossible over the brick paving, after the slide" },
   { name = "levels", w = 960, h = 720, alt = "The choice of the level, with College open and the others still locked" },
-  { name = "college", w = 960, h = 720, alt = "The street of the College level, under a blue sky" },
   { name = "two", w = 960, h = 720, alt = "Two players on a screen split in two, with two minutes to score" },
-  { name = "save", w = 960, h = 720, alt = "The end of a run: the menu that saves the career" },
+  { name = "title", w = 960, h = 720, alt = "The title screen of Tony Hawk's Pro Skater 4, with a skater upside down" },
 ]
 
 [cool-boarders-4]
