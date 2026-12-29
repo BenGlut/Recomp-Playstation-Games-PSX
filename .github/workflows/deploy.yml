@@ -51,17 +51,32 @@ jobs:
         run: python3 tools/shorten.py public
       - name: Check the pages
         run: python3 tools/check_site.py public
-      - name: Look at the pages in Chrome (both sides of each line, languages, order)
-        timeout-minutes: 5
-        run: node tools/check_look.mjs public
       - uses: actions/upload-pages-artifact@v3
-        if: ${{ !cancelled() }}   # also after a failed look, to see it; the deploy below needs every check
         with:
           path: public
 
+  look:   # in a real Chrome, by three computers at once: with 27 games one of them needed more than 5 minutes (2026-12-29). The deploy below needs all three
+    needs: build
+    runs-on: ubuntu-latest
+    timeout-minutes: 7
+    strategy:
+      fail-fast: false
+      matrix:
+        part: [1, 2, 3]
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/download-artifact@v4
+        with:
+          name: github-pages
+          path: ${{ runner.temp }}
+      - run: mkdir public && tar -xf "$RUNNER_TEMP/artifact.tar" -C public
+      - name: Look at the pages in Chrome (both sides of each line, languages, order)
+        timeout-minutes: 5
+        run: LOOK=${{ matrix.part }}/3 node tools/check_look.mjs public
+
   deploy:
     if: github.ref == 'refs/heads/main' && github.event_name != 'pull_request'
-    needs: build
+    needs: [build, look]
     runs-on: ubuntu-latest
     permissions:
       pages: write

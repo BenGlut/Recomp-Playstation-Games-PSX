@@ -1,3 +1,4 @@
+// LOOK=2/3 in front: the second of three parts, for three computers at once (.github/workflows/deploy.yml). Without it: everything.
 // Opens the built site in a real Chrome and measures what the eye sees, on every game. Run before each deploy.
 //   node tools/check_look.mjs public        or        node tools/check_look.mjs https://…/Recomp-Playstation-Games-PSX/
 // 1. the two sides of each line show the same picture at the same place (2026-12-27: Myst's console side was 1.5 times too tall)
@@ -79,10 +80,14 @@ try {
     const r = await visit(`games/${i}/`, w, h, GAME), at = `${i} at ${w}`; r.layout.forEach(x => bad.push(`${at}: ${x}`)); judge(bad, at, r.top); judge(bad, at + ', comparison', r.cmp); seen.add(at);
     if (r.langs !== G[i].languages.length) bad.push(`${at}: ${r.langs} languages written, the game has ${G[i].languages.length}`);
     if (w > 1000) say('page', i, r.top, r.cmp || null); });
-  const again = [], one = async l => { for (let j; (j = l.shift());) { const b = []; await j(b).catch(e => b.push(String(e))); if (b.length) again.push(j); } }; await Promise.all([one(quick), one(quick), one(quick)]); await one(jobs.splice(0, 1)); await Promise.all([one(jobs), one(jobs)]);
+  // every job says which views it must measure; the parts together hold all of them: home | HD page | HD page, then 2, 3 and 3 of every 8 game pages
+  const N = Object.keys(G), page = j => jobs.indexOf(j) - 3, part = +(process.env.LOOK || '0').split('/')[0], mine = j => { const i = jobs.indexOf(j); return !part || (i < 3 ? i === part - 1 : [1, 2, 3, 2, 3, 1, 2, 3][page(j) % 8] === part); };
+  const views = j => { const i = jobs.indexOf(j); return !i ? N.map(g => 'home ' + g) : i < 3 ? Object.values(G).filter(g => g.compare || g.soon).map(g => 'hd ' + g.id) : [`${N[page(j) >> 1]} at ${[WIDTHS[0], WIDTHS[2]][page(j) & 1][0]}`]; };
+  const todo = jobs.filter(mine), need = new Set(todo.flatMap(views)), fast = quick.filter((_, i) => !part || i % 3 === part - 1); jobs.splice(0, jobs.length, ...todo); quick.splice(0, quick.length, ...fast);
+  const again = [], one = async l => { for (let j; (j = l.shift());) { const b = []; await j(b).catch(e => b.push(String(e))); if (b.length) again.push(j); } }; await Promise.all([one(quick), one(quick), one(quick)]); await one(jobs.splice(0, part > 1 ? 0 : 1)); await Promise.all([one(jobs), one(jobs)]);
   if (again.length > 12) again.length = 12;   // all of it is bad: twelve are enough to say so
   for (const j of again) await j(bad).catch(e => bad.push(String(e)));   // a second look, alone: a busy computer is not a fault of the page
-  if (seen.size < 3 * Object.keys(G).length) bad.push(`only ${seen.size} views were measured`);
+  const not = [...need].filter(x => !seen.has(x)); if (not.length || !need.size) bad.push(`${not.length} views were not measured: ${not.slice(0, 5)}`);
 } catch (e) { bad.push(String(e.stack || e)); }
 ws.close(); proc.kill(); server?.close(); await sleep(400); try { fs.rmSync(dir, { recursive: true, force: true, maxRetries: 3 }); } catch {}
 if (bad.length) { console.log(bad.map(x => (process.env.CI ? '::error::' : 'BAD  ') + x).join('\n')); process.exit(1); }
