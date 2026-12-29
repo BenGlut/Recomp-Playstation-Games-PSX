@@ -146,6 +146,7 @@ accent_dark = "#ff7aa6"
 
 [[game]]
 id = "tomb-raider-3"
+windows = "played"
 linux = "starts"
 was = "tomb-raider-iii"      # its first address, 2026-12-28: every old page leads to the new one
 repo = "BenGlut/TombRaider3Recomp"
@@ -175,6 +176,7 @@ off_home = true
 
 [[game]]
 id = "tomb-raider-4"
+windows = "played"
 linux = "starts"
 repo = "BenGlut/TombRaider4Recomp"
 branch = "main"
@@ -194,6 +196,7 @@ off_home = true
 
 [[game]]
 id = "grand-theft-auto-2"
+windows = "played"
 linux = "starts"
 repo = "BenGlut/GrandTheftAuto2Recomp"
 branch = "main"
@@ -203,6 +206,7 @@ off_home = true
 
 [[game]]
 id = "re-volt"
+windows = "played"
 linux = "starts"
 repo = "BenGlut/ReVoltRecomp"
 branch = "main"

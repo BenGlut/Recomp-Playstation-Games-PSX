@@ -110,13 +110,8 @@
 .what .warn{display:block;margin-block-start:.6rem;color:var(--fg)}
 .help{color:var(--mut);font-size:.95rem;margin:.8rem 0 0}
 /* which game has what */
-.hdgames{display:grid;gap:1rem;grid-template-columns:repeat(auto-fit,minmax(min(100%,13.5rem),1fr));margin-block:1.5rem 1rem}
-.hdgame{background:var(--card);border:1px solid var(--line);border-block-start:5px solid var(--acc);padding:1.2rem 1.3rem 1.4rem;display:flex;flex-direction:column;gap:.9rem}
-.hdgame h3{margin:0;font-size:1.3rem}
-.hdgame ul{list-style:none;padding:0;margin:0;display:grid;gap:.5rem}
-.hdgame li{display:flex;gap:.6rem;align-items:flex-start;margin:0;line-height:1.4}
-.hdgame li .i{color:var(--acc);margin-block-start:.05em}
-.hdgame p{margin:0;color:var(--mut)}
+.hdgames{margin-block:1.5rem 1rem}
+.hdgames tbody th{border-inline-start:5px solid var(--acc);padding-inline-start:.9rem;min-inline-size:9rem;font-size:1.05rem}
 .badge{align-self:flex-start;font:700 .8rem/1.2 var(--mono);padding:.35rem .55rem;background:var(--acc);color:var(--on)}
 .badge.off{background:none;color:var(--mut);border:1px solid var(--line)}
 .hdcount{list-style:none;padding:0;margin-block:1.5rem 1rem;display:grid;gap:1.3rem}

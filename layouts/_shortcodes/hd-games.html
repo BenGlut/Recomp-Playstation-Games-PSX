@@ -1,5 +1,5 @@
 {{- /* which game has what, from the facts of each game; the switch in the launcher is the same everywhere: the page says it once, a game says it only when it has another way */ -}}
-<div class="hdgames">{{ range partial "gamelist.html" . }}{{ $g := . }}{{ $page := site.GetPage (printf "/games/%s" .id) }}
-{{ if ne .hd.method "none" }}<article class="hdgame g-{{ .id }}"><span class="badge">{{ if .hd.ai_pass }}DualPass HD{{ else }}{{ T "hd_one_pass" }}{{ end }}</span><h3><a href="{{ $page.RelPermalink }}#hd">{{ (partial "gname.html" .) }}</a></h3>
-<ul>{{ if ne .hd.method "switch" }}<li>{{ partial "icon.html" "command" }}<span>{{ T (printf "hd_%s" .hd.method) }}</span></li>{{ end }}<li>{{ partial "icon.html" "built" }}<span><span class="vh">{{ T "col_time" }}: </span>{{ partial "gt.html" .hd.time }}</span></li>{{ with .hd.size }}<li>{{ partial "icon.html" "size" }}<span><span class="vh">{{ T "col_size" }}: </span>{{ partial "gt.html" . }}</span></li>{{ end }}</ul></article>{{ end }}{{ end }}
-</div>
+{{- /* a table, not cards: 200 bytes a game instead of 700 (2026-12-29, fifteen games) */ -}}
+<div class="scroll"><table class="hdgames"><thead><tr><th scope="col">{{ T "col_game" }}</th><th scope="col">{{ T "col_time" }}</th><th scope="col">{{ T "col_size" }}</th></tr></thead><tbody>
+{{ range partial "gamelist.html" . }}{{ $page := site.GetPage (printf "/games/%s" .id) }}{{ if ne .hd.method "none" }}<tr class="g-{{ .id }}"><th scope="row"><a href="{{ $page.RelPermalink }}#hd">{{ (partial "gname.html" .) }}</a>{{ if not .hd.ai_pass }} <small>{{ T "hd_one_pass" }}</small>{{ end }}{{ if ne .hd.method "switch" }} <small>{{ T (printf "hd_%s" .hd.method) }}</small>{{ end }}</th><td>{{ partial "gt.html" .hd.time }}</td><td>{{ with .hd.size }}{{ partial "gt.html" . }}{{ end }}</td></tr>{{ end }}{{ end }}
+</tbody></table></div>
