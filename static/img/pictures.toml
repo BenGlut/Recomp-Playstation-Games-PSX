@@ -138,11 +138,12 @@ pics = [
 ]
 
 [tekken-3]
-credit = "Clip and HD comparison captured from Tekken 3 Recompiled 0.2.1 at 4x with the HD textures; pictures from 0.1.0; played by a script"
+credit = "Film, HD comparison and arena pictures captured from Tekken 3 Recompiled 0.3.0 in 16:9 at 4x with the HD textures; other pictures from 0.1.0; played by a script"
 compare = true
-pic = { name = "main", w = 960, h = 720, alt = "Ling Xiaoyu kicks Hwoarang in the courtyard of a temple" }
-video = { w = 1280, h = 720, s = 7 }
+pic = { name = "main", w = 960, h = 540, alt = "Law kicks Ling Xiaoyu in front of a wall of carved dragons" }
+video = { w = 1280, h = 720, s = 8 }
 pics = [
+  { name = "mountains", w = 960, h = 540, alt = "Law holds Ling Xiaoyu in front of misty mountains" },
   { name = "title", w = 960, h = 720, alt = "The title menu of Tekken 3, on Arcade Mode" },
   { name = "select", w = 960, h = 720, alt = "The character choice: Ling Xiaoyu, first of the ten fighters in the row" },
   { name = "street", w = 960, h = 720, alt = "Ling Xiaoyu jumps over Lei Wulong in a street of shop signs" },
