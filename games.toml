@@ -110,6 +110,7 @@ accent_dark = "#a9c4bc"
 
 [[game]]
 id = "tony-hawk-s-pro-skater-4"
+windows = "played"
 repo = "BenGlut/TonyHawk4Recomp"
 branch = "main"
 accent = "#1f6a9c"
