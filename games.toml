@@ -76,6 +76,7 @@ accent_dark = "#4fd3e6"
 
 [[game]]
 id = "myst"
+windows = "played"
 repo = "BenGlut/MystRecomp"
 branch = "main"
 accent = "#55701f"
@@ -215,6 +216,7 @@ off_home = true
 
 [[game]]
 id = "crash-bandicoot"
+linux = "starts"
 repo = "BenGlut/CrashBandicootRecomp"
 branch = "main"
 accent = "#6d5410"
