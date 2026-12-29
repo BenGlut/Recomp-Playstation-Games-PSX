@@ -255,7 +255,8 @@ pics = [
 
 [tomb-raider-4]
 dots = 512
-credit = "Captured from Tomb Raider: The Last Revelation Recompiled 0.1.0 at 4x, played by a script"
+credit = "Captured from Tomb Raider: The Last Revelation Recompiled 0.2.0 at 4x with HD textures, played by a script"
+compare = true
 pic = { name = "main", w = 960, h = 720, alt = "Young Lara in the first level, Angkor Wat" }
 video = { w = 1280, h = 720, s = 7 }
 pics = [

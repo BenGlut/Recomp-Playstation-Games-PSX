@@ -23,7 +23,7 @@
 <article class="game g-{{ $g.id }}">
   <div class="shot" aria-hidden="true">{{ partial "clip.html" (merge $g (dict "mute" true)) }}</div>
   <h3><a href="games/{{ $g.id }}/">{{ (partial "gname.html" $g) }}</a> <small>{{ $g.year }}</small></h3>{{ with $g.live.downloads }}<p class="got">{{ partial "dl.html" (dict "short" .) }}</p>{{ end }}
-  <p>{{ partial "gt.html" $g.summary }}</p>{{ partial "tongue.html" (merge $g (dict "short" true)) }}
+  {{/* no summary here: twenty-seven times the same words, 200 bytes a game in Russian (2026-12-29); it is the first line of the game's own page */}}{{ partial "tongue.html" (merge $g (dict "short" true)) }}
   <p class="lbl">{{ with $g.live.version }}{{ T "col_version" }} <bdi>{{ . }}</bdi>{{ else }}{{ T "plate_soon" }}{{ end }}</p>{{ partial "osbuttons.html" (merge $g (dict "short" true)) }}
 </article>
 {{ end }}</div></section>

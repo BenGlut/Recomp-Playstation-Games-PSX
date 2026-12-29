@@ -182,7 +182,6 @@ repo = "BenGlut/TombRaider4Recomp"
 branch = "main"
 accent = "#6a3fb5"
 accent_dark = "#c9adff"
-off_home = true
 
 [[game]]
 id = "broken-sword"
