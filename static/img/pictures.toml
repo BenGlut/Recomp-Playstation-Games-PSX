@@ -238,12 +238,14 @@ pics = [
 ]
 
 [tomb-raider]
-credit = "Captured from Tomb Raider Recompiled 0.1.0 at 4x with the HD textures, played by a script"
-pic = { name = "main", w = 960, h = 720, alt = "Lara Croft runs through the snow of the Caves" }
-video = { w = 1280, h = 720, s = 7 }
+credit = "Captured from Tomb Raider Recompiled 0.2.0 at 4x with the HD textures and without the console's dithering, played by a script"
+pic = { name = "main", w = 960, h = 540, alt = "Lara Croft runs between walls of snow in the Caves" }
+video = { w = 1280, h = 720, s = 13 }
+compare = true
 pics = [
-  { name = "start", w = 960, h = 720, alt = "Lara at the start of the Caves" },
-  { name = "hall", w = 960, h = 720, alt = "A long hall of the Caves, guns drawn" },
+  { name = "water", w = 960, h = 540, alt = "Lara swims under water along a wall of large stones" },
+  { name = "mosaic", w = 960, h = 540, alt = "Lara swims over the mosaic at the bottom of a pool" },
+  { name = "hall", w = 960, h = 540, alt = "Lara runs through the snow towards a dark passage under a brick vault" },
   { name = "title", w = 960, h = 720, alt = "The title screen and its ring menu" },
 ]
 
