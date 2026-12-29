@@ -206,3 +206,11 @@ branch = "main"
 accent = "#a3432f"
 accent_dark = "#f0a48f"
 off_home = true
+
+[[game]]
+id = "crash-bandicoot"
+repo = "BenGlut/CrashBandicootRecomp"
+branch = "main"
+accent = "#6d5410"
+accent_dark = "#e8c14a"
+off_home = true

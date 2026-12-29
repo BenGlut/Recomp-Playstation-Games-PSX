@@ -1,0 +1,90 @@
+# Facts for the public site. "played" = the game was played on that system; "built" = a kit was built and checked there; "not tested" = neither.
+schema = 1
+id = "crash-bandicoot"
+name = "Crash Bandicoot Recompiled"
+original = "Crash Bandicoot"
+year = 1996
+serial = "SCES-00344"
+region = "Europe (PAL)"
+languages = ["en"]
+summary = "The first Crash Bandicoot on your computer, native code built from your own disc."
+saves = "saves` / `build-release/saves"
+after_build = ["Confirm BIOS and Disc", "PLAY"]
+
+[image]
+cue = 1
+bin = 1
+chd = false
+note = "European disc SCES-00344 only."
+
+[exe]
+macos = "Crash_Bandicoot"
+windows = "Crash_Bandicoot.exe"
+linux = "Crash_Bandicoot"
+
+[tools]
+macos = ["xcode-select --install", "brew install cmake ninja python"]
+windows = []
+linux = ["cmake", "ninja", "python3 (3.11 or newer)", "gcc/g++ or clang", "development files of zlib, OpenGL, X11, Wayland and the sound system (the Ubuntu 24.04 command is in the README)"]
+
+[build]
+time = ""
+memory = ""
+measured_on = ""
+
+[systems]
+macos = "played"
+windows = "built"
+linux = "built"
+
+[hd]
+method = "none"
+switch = ""
+command = ""
+ai_pass = false
+time = ""
+size = ""
+needs = []
+
+[[adds]]
+id = "computer"
+text = "Crash's first adventure as native code: a program of its own, not an emulator"
+
+[[adds]]
+id = "disc"
+text = "A free BIOS comes with the kit: no PlayStation BIOS is needed"
+
+[[controls]]
+pad = "D-pad"
+action = "Move; choose in the menus"
+
+[[controls]]
+pad = "Cross"
+action = "Jump; confirm in the menus"
+
+[[controls]]
+pad = "Square"
+action = "Spin"
+
+[[controls]]
+pad = "Start"
+action = "Pause"
+
+[[status]]
+area = "Title menu, New Game, map, N. Sanity Beach"
+state = "Run by test scripts from the macOS kit, not played by a person. N. Sanity Beach: played from a new game to its end screen"
+
+[[status]]
+area = "Speed and sound"
+state = "20 minutes from the macOS kit on a Mac mini: no sound gap, full speed (the game draws 25 pictures a second), no untranslated code"
+
+[[status]]
+area = "Ten levels of the 20-minute test"
+state = "N. Sanity Beach, then Papu Papu and eight other levels, each opened from the map by a memory write and moved in for two minutes"
+
+[[status]]
+area = "Saving and loading"
+state = "Saved on the memory card, game restarted, loaded: 1 level of 32. The script opened the bonus round that offers the save with one memory write, then played it"
+
+[[known_issues]]
+text = "The password screen was not tested."

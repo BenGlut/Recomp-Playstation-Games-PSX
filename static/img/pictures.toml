@@ -307,3 +307,14 @@ pics = [
   { name = "inventory", w = 960, h = 720, alt = "The inventory, where the game is saved" },
   { name = "title", w = 960, h = 720, alt = "The title screen with its menu" },
 ]
+
+[crash-bandicoot]
+credit = "Captured from Crash Bandicoot Recompiled 0.1.0 at 4x, played by a script"
+pic = { name = "main", w = 960, h = 720, alt = "Crash on the sand among crates" }
+video = { w = 1280, h = 720, s = 7 }
+pics = [
+  { name = "path", w = 960, h = 720, alt = "Crash runs along a log over a river" },
+  { name = "boss", w = 960, h = 720, alt = "Crash faces the first boss, Papu Papu, in a round hut" },
+  { name = "hog", w = 960, h = 720, alt = "Crash rides a boar past spiked barriers" },
+  { name = "map", w = 960, h = 720, alt = "The island map with N. Sanity Beach" },
+]
