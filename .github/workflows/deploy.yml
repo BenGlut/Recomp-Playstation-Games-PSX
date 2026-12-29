@@ -45,6 +45,8 @@ jobs:
         run: python3 tools/fetch.py
       - name: Check the translations
         run: python3 tools/check_i18n.py ${{ github.event_name == 'schedule' && '--soft-text' || '' }}
+      - name: Check that the README shows every game
+        run: python3 tools/readme.py --check
       - name: Build
         run: hugo --minify --panicOnWarning
       - name: Shorten the links

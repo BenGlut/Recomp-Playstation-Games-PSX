@@ -147,6 +147,7 @@ def main():
     write(ROOT / 'data/games.json', games)
     write(ROOT / 'data/site.json', {'order': order, 'checked': now, 'releases': rel, 'upstream': up})
     write(ROOT / 'static/data/games.json', {'schema': 1, 'checked': now, 'site': SITE + '/', 'upstream': up, 'games': games})
+    write(ROOT / 'static/data/downloads.json', {'schemaVersion': 1, 'label': 'downloads', 'color': '555', 'message': f"{sum(g['live'].get('downloads') or 0 for g in games.values()):,}"})   # read by the badge of README.md
     langs = list(tomllib.loads((ROOT / 'hugo.toml').read_text())['languages'])
     offers, text = {}, {}
     for l in langs:
