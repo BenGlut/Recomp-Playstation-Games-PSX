@@ -136,9 +136,10 @@ pics = [
 ]
 
 [tekken-3]
-credit = "Captured from Tekken 3 Recompiled 0.1.0 at 4x, played by a script"
+credit = "Clip and HD comparison captured from Tekken 3 Recompiled 0.2.1 at 4x with the HD textures; pictures from 0.1.0; played by a script"
+compare = true
 pic = { name = "main", w = 960, h = 720, alt = "Ling Xiaoyu kicks Hwoarang in the courtyard of a temple" }
-video = { w = 1280, h = 720, s = 8 }
+video = { w = 1280, h = 720, s = 7 }
 pics = [
   { name = "title", w = 960, h = 720, alt = "The title menu of Tekken 3, on Arcade Mode" },
   { name = "select", w = 960, h = 720, alt = "The character choice: Ling Xiaoyu, first of the ten fighters in the row" },

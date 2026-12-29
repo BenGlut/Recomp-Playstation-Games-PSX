@@ -26,6 +26,7 @@ accent_dark = "#c5cfdf"
 
 [[game]]
 id = "gta"
+windows = "played"
 repo = "BenGlut/GrandTheftAutoRecomp"
 branch = "main"
 accent = "#7a6200"
@@ -78,6 +79,7 @@ accent_dark = "#b5d27a"
 
 [[game]]
 id = "tekken-3"
+windows = "played"
 repo = "BenGlut/Tekken3Recomp"
 branch = "main"
 accent = "#8f4a2c"
@@ -93,6 +95,7 @@ off_home = true              # its backdrops are still the 320x240 pictures of t
 
 [[game]]
 id = "silent-hill"
+linux = "starts"
 repo = "BenGlut/SilentHillRecomp"
 branch = "main"
 accent = "#3f6158"
