@@ -9,6 +9,7 @@ import concurrent.futures, datetime, json, os, pathlib, re, sys, time, tomllib, 
 ROOT = pathlib.Path(__file__).resolve().parent.parent
 SITE = tomllib.loads((ROOT / 'hugo.toml').read_text())['baseURL'].rstrip('/')
 SYSTEMS = ('macos', 'windows', 'linux')
+RANK = ('not tested', 'untested', 'built', 'starts', 'played')
 KEYS = {'schema', 'id', 'name', 'original', 'year', 'serial', 'region', 'languages', 'summary', 'saves', 'after_build', 'image',
         'exe', 'tools', 'build', 'systems', 'hd', 'adds', 'mods', 'controls', 'status', 'known_issues'}
 OPTIONAL = {'mods', 'controls', 'known_issues'}
@@ -129,6 +130,8 @@ def main():
             previous = previous or get(SITE + '/data/games.json')
             g['live'] = previous['games'][c['id']]['live']
         g.update(repo=c['repo'], cover=cover(c), off_home=c.get('off_home', False), **pics[c['id']])   # off_home is said in games.toml only: the same key in pictures.toml stops the build
+        for s in SYSTEMS:                                          # games.toml says what Master Recomp saw itself on a machine; the higher of the two states is shown
+            g['systems'][s] = max(g['systems'][s], c.get(s, 'untested'), key=RANK.index)
         for k in OPTIONAL:
             g.setdefault(k, [])
         games[c['id']] = g

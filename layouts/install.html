@@ -6,6 +6,8 @@
 <h1>{{ T "i_title" (dict "original" $g.original "os" $osn) }}</h1>
 <p class="lead">{{ T "i_time" }}</p>
 {{ if eq (index $g.systems $os) "built" }}<p class="warn">{{ T "i_warn" (dict "os" $osn "issues" $issues) | markdownify }}</p>{{ end }}
+{{ if eq (index $g.systems $os) "starts" }}<p class="warn">{{ T "i_note_starts" (dict "issues" $issues) | markdownify }}</p>{{ end }}
+{{ if and (eq $os "windows") (eq (index $g.systems $os) "played") }}<p class="ran">{{ partial "icon.html" "played" }}<span>{{ T "i_note_windows" (dict "issues" $issues) | markdownify }}</span></p>{{ end }}
 {{ if eq (index $g.systems $os) "untested" }}<p class="warn">{{ T "i_warn_untested" (dict "os" $osn "issues" $issues) | markdownify }}</p>{{ end }}
 <p class="other">{{ T "i_other" }}</p>{{ partial "osbuttons.html" $g }}
 <ol class="steps">

@@ -2,6 +2,7 @@
 # site/game.toml in the game's repository), pictures in static/img/<id>/, translations in text/<lang>.toml.
 [[game]]
 id = "final-bout"
+windows = "played"
 repo = "BenGlut/DragonBallFinalBoutRecomp"
 branch = "main"
 accent = "#b4540a"
@@ -9,6 +10,7 @@ accent_dark = "#f59a45"
 
 [[game]]
 id = "crash-bandicoot-3-warped"
+windows = "played"
 repo = "BenGlut/CrashBandicoot3Recomp"
 branch = "main"
 accent = "#b0271c"
@@ -16,6 +18,7 @@ accent_dark = "#ff8f7e"
 
 [[game]]
 id = "gran-turismo-2"
+linux = "starts"
 repo = "BenGlut/GranTurismo2Recomp"
 branch = "main"
 accent = "#48566e"
@@ -37,6 +40,8 @@ accent_dark = "#ff8ecb"
 
 [[game]]
 id = "micro-machines-v3"
+windows = "played"
+linux = "starts"
 repo = "BenGlut/MicroMachinesV3Recomp"
 branch = "main"
 accent = "#12703f"
@@ -44,6 +49,7 @@ accent_dark = "#5fce93"
 
 [[game]]
 id = "micro-maniacs"
+windows = "played"
 repo = "BenGlut/MicroManRecomp"
 branch = "official-psxrecomp"
 accent = "#3650b8"
@@ -101,6 +107,7 @@ accent_dark = "#7cc6f5"
 
 [[game]]
 id = "cool-boarders-4"
+linux = "starts"
 repo = "BenGlut/CoolBoarders4Recomp"
 branch = "main"
 accent = "#a04a12"
@@ -108,6 +115,7 @@ accent_dark = "#ffab6b"
 
 [[game]]
 id = "crash-bandicoot-2"
+linux = "starts"
 repo = "BenGlut/CrashBandicoot2Recomp"
 branch = "main"
 accent = "#9a3412"
@@ -115,6 +123,7 @@ accent_dark = "#ff9a5c"
 
 [[game]]
 id = "wipeout-3-special-edition"
+linux = "starts"
 repo = "BenGlut/Wipeout3Recomp"
 branch = "main"
 accent = "#b5174f"
@@ -122,6 +131,7 @@ accent_dark = "#ff7aa6"
 
 [[game]]
 id = "tomb-raider-3"
+linux = "starts"
 was = "tomb-raider-iii"      # its first address, 2026-12-28: every old page leads to the new one
 repo = "BenGlut/TombRaider3Recomp"
 branch = "main"
@@ -131,6 +141,7 @@ off_home = true
 
 [[game]]
 id = "tomb-raider"
+linux = "starts"
 repo = "BenGlut/TombRaiderRecomp"
 branch = "main"
 accent = "#1f5f8f"
@@ -138,6 +149,7 @@ accent_dark = "#86c5f2"
 
 [[game]]
 id = "tomb-raider-2"
+linux = "starts"
 repo = "BenGlut/TombRaider2Recomp"
 branch = "main"
 accent = "#8f2f24"
@@ -146,6 +158,7 @@ off_home = true
 
 [[game]]
 id = "tomb-raider-4"
+linux = "starts"
 repo = "BenGlut/TombRaider4Recomp"
 branch = "main"
 accent = "#6a3fb5"
@@ -154,6 +167,7 @@ off_home = true
 
 [[game]]
 id = "broken-sword"
+linux = "starts"
 repo = "BenGlut/BrokenSwordRecomp"
 branch = "main"
 accent = "#6d5a14"
@@ -162,6 +176,7 @@ off_home = true
 
 [[game]]
 id = "grand-theft-auto-2"
+linux = "starts"
 repo = "BenGlut/GrandTheftAuto2Recomp"
 branch = "main"
 accent = "#8a5a00"
@@ -170,6 +185,7 @@ off_home = true
 
 [[game]]
 id = "re-volt"
+linux = "starts"
 repo = "BenGlut/ReVoltRecomp"
 branch = "main"
 accent = "#b3400e"
@@ -178,6 +194,7 @@ off_home = true
 
 [[game]]
 id = "tomb-raider-5"
+linux = "starts"
 repo = "BenGlut/TombRaider5Recomp"
 branch = "main"
 accent = "#a3432f"

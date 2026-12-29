@@ -1,6 +1,10 @@
 {{- $g := index hugo.Data.games .Params.game -}}{{- $os := .Params.os -}}{{- $osn := partial "osname.html" $os -}}{{- $exe := index $g.exe $os -}}
 {{ if eq (index $g.systems $os) "built" }}{{ T "i_warn" (dict "os" $osn "issues" (partial "issues.html" $g)) }}
 
+{{ end }}{{ if eq (index $g.systems $os) "starts" }}{{ T "i_note_starts" (dict "issues" (partial "issues.html" $g)) }}
+
+{{ end }}{{ if and (eq $os "windows") (eq (index $g.systems $os) "played") }}{{ T "i_note_windows" (dict "issues" (partial "issues.html" $g)) }}
+
 {{ end }}{{ if eq (index $g.systems $os) "untested" }}{{ T "i_warn_untested" (dict "os" $osn "issues" (partial "issues.html" $g)) }}
 
 {{ end }}## 1. {{ T "i_s1" }}
