@@ -280,12 +280,12 @@ pics = [
 
 [grand-theft-auto-2]
 compare = true
-credit = "Captured from Grand Theft Auto 2 Recompiled 0.2.0 at 4x with the HD textures, played by a script; save and menu pictures from 0.1.0"
-pic = { name = "main", w = 960, h = 720, alt = "A taxi beside a police car, near a crossing" }
-video = { w = 1280, h = 720, s = 8 }
+credit = "Film, HD comparison and street pictures captured from Grand Theft Auto 2 Recompiled 0.3.0 at 4x with the HD textures, played by a script; train picture from 0.2.0, save and menu pictures from 0.1.0"
+pic = { name = "main", w = 960, h = 720, alt = "The yellow taxi at a crossing" }
+video = { w = 1280, h = 720, s = 10 }
 pics = [
   { name = "train", w = 960, h = 720, alt = "The elevated train crosses above the street" },
-  { name = "drive", w = 960, h = 720, alt = "The taxi turns at a corner" },
+  { name = "drive", w = 960, h = 720, alt = "The taxi comes to a bend, behind two other cars" },
   { name = "save", w = 960, h = 720, alt = "The slots of the memory card, one holding a saved game" },
   { name = "menu", w = 960, h = 720, alt = "The main menu" },
 ]
