@@ -165,6 +165,7 @@ accent_dark = "#86c5f2"
 
 [[game]]
 id = "tomb-raider-2"
+windows = "played"
 linux = "starts"
 repo = "BenGlut/TombRaider2Recomp"
 branch = "main"
