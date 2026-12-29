@@ -201,7 +201,7 @@ pics = [
 ]
 
 [crash-bandicoot-2]
-credit = "Film, jungle pictures and HD comparison captured from a test build with the HD textures of 0.2.0, the engine of the next version and without the console's dithering (0.2.0 still shows it); other pictures from 0.1.0; internal resolution 4x, played by a script"
+credit = "Film, jungle pictures and HD comparison captured from a test build with the HD textures of 0.2.0, on the engine of 0.3.0 and without the console's dithering; other pictures from 0.1.0; internal resolution 4x, played by a script"
 compare = true
 pic = { name = "main", w = 960, h = 720, alt = "Crash runs past an armadillo in the rain, between carved stones, ferns and mushrooms" }
 video = { w = 1280, h = 720, s = 7 }
