@@ -750,3 +750,4 @@
 "Lara jumps under an ivy-covered arch" = "ツタに覆われたアーチの下で跳ぶララ"
 "The saved game in the list, ready to be loaded" = "一覧に表示されたセーブデータ。ロードできます"
 "Captured from Tomb Raider Chronicles Recompiled 0.1.0 at 4x, played by a script" = "Tomb Raider Chronicles Recompiled 0.1.0（4倍）で撮影、スクリプトが操作"
+"With HD textures, a small graphics chip can be too slow in the town menu: 70 % of normal speed on an Intel HD Graphics 530. The start of a race stayed at full speed there." = "HDテクスチャを使うと、小さなグラフィックチップでは街のメニューが遅くなることがあります。Intel HD Graphics 530では通常の70%の速度でした。レースの開始部分はフルスピードのままでした。"

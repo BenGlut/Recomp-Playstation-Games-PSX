@@ -750,3 +750,4 @@
 "Lara jumps under an ivy-covered arch" = "劳拉在爬满常春藤的拱门下跳跃"
 "The saved game in the list, ready to be loaded" = "列表中的存档，可随时读取"
 "Captured from Tomb Raider Chronicles Recompiled 0.1.0 at 4x, played by a script" = "截取自 Tomb Raider Chronicles Recompiled 0.1.0（4 倍分辨率），由脚本操作"
+"With HD textures, a small graphics chip can be too slow in the town menu: 70 % of normal speed on an Intel HD Graphics 530. The start of a race stayed at full speed there." = "开启高清纹理后，性能较弱的显示芯片在城镇菜单中可能过慢：在 Intel HD Graphics 530 上为正常速度的 70%。比赛开头在该机上保持全速。"
