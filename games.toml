@@ -224,6 +224,7 @@ off_home = true
 
 [[game]]
 id = "tomb-raider-5"
+windows = "played"
 fr = "Tomb Raider : Sur les traces de Lara Croft"
 linux = "starts"
 repo = "BenGlut/TombRaider5Recomp"
@@ -234,6 +235,7 @@ off_home = true
 
 [[game]]
 id = "crash-bandicoot"
+windows = "played"
 linux = "starts"
 repo = "BenGlut/CrashBandicootRecomp"
 branch = "main"
