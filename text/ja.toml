@@ -120,6 +120,7 @@
 "Three secret groups bring 13 more tracks, once ROCK HARD is won" = "ROCK HARDに勝つと、3つの隠しグループで13コースが加わる"
 "Every Challenge group is raced as a points cup" = "Challengeの各グループを、ポイント制のカップ戦として走る"
 "High Frame Rate can leave marks around fast edges and add a little delay to the controls." = "High Frame Rateを使うと、速く動くものの輪郭に跡が残ったり、操作がわずかに遅れたりすることがあります。"
+"High Frame Rate can leave marks around fast edges and add a little delay to the controls. It skips extra pictures under load to protect the sound and the original frames." = "High Frame Rateを使うと、速く動くものの輪郭に跡が残ったり、操作がわずかに遅れたりすることがあります。負荷が高いときは、音声と元のフレームを優先するため、High Frame Rate が補間フレームを省くことがあります。"
 "For more than two players, turn on Multitap in Settings > General > Input." = "3人以上で遊ぶには、Settings > General > Input（設定 > 一般 > 入力）でMultitap（マルチタップ）をオンにしてください。"
 "Intro, menus and races, in five languages" = "イントロ、メニュー、レース（5言語）"
 "Eight players with eight real controllers" = "実物のコントローラー8個での8人プレイ"
