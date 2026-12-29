@@ -754,3 +754,6 @@
 "about 450 MB" = "約450 MB"
 "Seen by a script from power-on to the first save: 92 in 100 textured draws in HD, at normal speed and with no gap in the sound (11 minutes), 1.2 GB of memory at most in play (Mac mini M4)" = "スクリプトが電源投入から最初のセーブまで確認：テクスチャ描画100回のうち92回がHD、通常の速度、音切れなし（11分間）、プレイ中のメモリは最大1.2 GB（Mac mini M4）"
 "Making the HD textures takes about 8 GB of memory: not tried on a computer with 8 GB." = "HDテクスチャの作成には約8 GBのメモリが必要です。メモリ8 GBのパソコンでは試していません。"
+"Windows" = "Windows"
+"Built in 9 minutes on a Windows 11 PC (Core i5-6500, Intel HD Graphics 530); by a script: the menus and the first 12 seconds of a race at normal speed. The memory card, HD textures and the sound were not tested there" = "Windows 11のパソコン（Core i5-6500、Intel HD Graphics 530）で9分でビルド。スクリプトでメニューとレースの最初の12秒を通常の速度で確認。メモリーカード、HDテクスチャ、音はそこでは未確認"
+"Run by test scripts on macOS with the French disc: a skater and a park made, saved to the memory card and loaded after a restart, the park skated; not used by a person" = "macOSでフランス語版ディスクを使いテスト用スクリプトで実行：スケーターとパークを作成し、メモリーカードに保存、再起動後に読み込み、パークを滑走。人による使用は未確認"

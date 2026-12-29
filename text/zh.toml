@@ -754,3 +754,6 @@
 "about 450 MB" = "约 450 MB"
 "Seen by a script from power-on to the first save: 92 in 100 textured draws in HD, at normal speed and with no gap in the sound (11 minutes), 1.2 GB of memory at most in play (Mac mini M4)" = "由脚本从开机运行到第一次存档：每 100 次贴图绘制中有 92 次为高清，速度正常，声音无中断（11 分钟），游戏中最多占用 1.2 GB 内存（Mac mini M4）"
 "Making the HD textures takes about 8 GB of memory: not tried on a computer with 8 GB." = "制作高清纹理约需 8 GB 内存：未在 8 GB 内存的电脑上试过。"
+"Windows" = "Windows"
+"Built in 9 minutes on a Windows 11 PC (Core i5-6500, Intel HD Graphics 530); by a script: the menus and the first 12 seconds of a race at normal speed. The memory card, HD textures and the sound were not tested there" = "在一台 Windows 11 电脑（Core i5-6500，Intel HD Graphics 530）上 9 分钟构建完成；由脚本运行：菜单和一场比赛的前 12 秒，速度正常。记忆卡、高清纹理和声音未在该机上测试"
+"Run by test scripts on macOS with the French disc: a skater and a park made, saved to the memory card and loaded after a restart, the park skated; not used by a person" = "由测试脚本在 macOS 上用法语光盘运行：创建了一名滑手和一个公园，保存到记忆卡并在重启后读取，还在公园里滑行；尚无人实际使用"
