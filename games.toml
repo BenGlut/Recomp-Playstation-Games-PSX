@@ -212,7 +212,6 @@ repo = "BenGlut/GrandTheftAuto2Recomp"
 branch = "main"
 accent = "#8a5a00"
 accent_dark = "#ffc22e"
-off_home = true
 
 [[game]]
 id = "re-volt"
