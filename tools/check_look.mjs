@@ -43,11 +43,13 @@ const LIB = `(() => { const zz = m => new Promise(r => setTimeout(r, m));
       if (caps.length > 1 && caps[0].right > caps[1].left && caps[0].bottom > caps[1].top) o.push('the two labels are on each other');
       const i = s.querySelector('input'); if (i && !i.hidden) { const r = i.getBoundingClientRect(), t = r.left + 22 + (r.width - 44) * (i.value - i.min) / (i.max - i.min), x = b.left + parseFloat(getComputedStyle(s).getPropertyValue('--x')) / 100 * b.width; if (Math.abs(t - x) > 2) o.push('the handle is ' + Math.round(t - x) + ' points from the line'); } }
     return o; };
-  window.__look = { zz, same, ready, layout }; })()`;
+  // the console side is painted a little after the clip stops: look again for 4 s (2026-12-29, two false alarms on a busy build machine). A side really out of place stays out of place
+  const settled = async (A, B) => { let r; for (let i = 0; i < 10; i++) { r = same(A, B); if (!r.err && r.best === 'in place' && r.here <= 20) break; await zz(400); } return r; };
+  window.__look = { zz, same, settled, ready, layout }; })()`;
 const HOME = `(async () => { const L = __look, out = {}; for (const b of document.querySelectorAll('.reel [data-id]')) { b.click(); await L.zz(900); const s = document.querySelector('.hero .screen'), v = s.querySelector('video'); if (!await L.ready(v)) { out[b.dataset.id] = { err: 'the clip does not play' }; continue; }
-  out[b.dataset.id] = { flat: s.classList.contains('flat'), ...L.same(v, s.querySelector('canvas')) }; } return { games: out, ids: [...document.querySelectorAll('.reel [data-id]')].map(b => b.dataset.id), layout: L.layout() }; })()`;
+  out[b.dataset.id] = { flat: s.classList.contains('flat'), ...await L.settled(v, s.querySelector('canvas')) }; } return { games: out, ids: [...document.querySelectorAll('.reel [data-id]')].map(b => b.dataset.id), layout: L.layout() }; })()`;
 const GAME = `(async () => { const L = __look, o = { layout: L.layout(), langs: +(document.querySelector('.over .tongue') || { dataset: { n: 0 } }).dataset.n }; const s = document.querySelector('.hero .screen'), v = s.querySelector('video');
-  if (v) o.top = await L.ready(v) ? { flat: s.classList.contains('flat'), ...L.same(v, s.querySelector('canvas')) } : { err: 'the clip does not play' };
+  if (v) o.top = await L.ready(v) ? { flat: s.classList.contains('flat'), ...await L.settled(v, s.querySelector('canvas')) } : { err: 'the clip does not play' };
   const c = document.querySelector('.screen.cmp'); if (c) { c.scrollIntoView({ block: 'center' }); await L.zz(2500); const k = c.querySelectorAll('canvas'); o.cmp = L.same(k[0], k[1]); o.layout.push(...L.layout()); } return o; })()`;
 
 const HD = `(async () => { const L = __look, o = { layout: L.layout(), games: {} }, box = document.querySelector('.hdhero .cmp'), k = box.querySelectorAll('canvas'), t = [...document.querySelectorAll('.hdhero .tabs button')], on = () => t.findIndex(b => b.getAttribute('aria-pressed') === 'true');
