@@ -640,7 +640,6 @@
 "Done by a test script on a Mac mini (M6)" = "由测试脚本在 Mac mini（M6）上完成"
 "New game, the streets of the first district, on foot and in cars" = "新游戏，第一个城区的街道，步行和驾车"
 "Saved in the church, the program closed, loaded again, by script" = "在教堂存档，关闭程序后重新读取，由脚本完成"
-"20 minutes on foot and in cars" = "步行和驾车共 20 分钟"
 "By script: never under 49.7 of 50 frames a second, no sound underrun" = "由脚本运行：每秒 50 帧中从未低于 49.7 帧，声音无中断"
 "The other districts, the missions, the American and French discs" = "其他城区、任务，以及美版和法版光盘"
 "Over 99.5 % of the textured shapes use the new textures in the main menu, the choice of skater and level, the loading and the College level, counted by script at 4x on the French, English and American discs, and in the seven other levels on the French disc; not looked at by a person" = "主菜单、滑手和关卡选择、加载画面以及 College 关卡中，超过 99.5 % 的带纹理图形使用新纹理（由脚本在 4x 下对法版、英版和美版光盘统计），法版光盘的其他七个关卡也是如此；尚未有人查看"
@@ -862,3 +861,4 @@
 "The yellow taxi at a crossing" = "路口的黄色出租车"
 "The taxi comes to a bend, behind two other cars" = "出租车跟在另外两辆车后面驶近弯道"
 "about 3.5 minutes on a Mac mini (M6), once, download not counted" = "在 Mac mini (M6) 上约 3.5 分钟，仅一次，不含下载时间"
+"20 minutes, about 15 of them walking in the streets; cars were driven in shorter runs" = "20 分钟，其中约 15 分钟在街上步行；驾车在较短的测试中进行"

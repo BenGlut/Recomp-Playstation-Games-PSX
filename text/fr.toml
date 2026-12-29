@@ -640,7 +640,6 @@
 "Done by a test script on a Mac mini (M6)" = "Faite par un script de test sur un Mac mini (M6)"
 "New game, the streets of the first district, on foot and in cars" = "Nouvelle partie, les rues du premier quartier, à pied et en voiture"
 "Saved in the church, the program closed, loaded again, by script" = "Sauvegardé dans l'église, programme fermé, puis rechargé, par script"
-"20 minutes on foot and in cars" = "20 minutes à pied et en voiture"
 "By script: never under 49.7 of 50 frames a second, no sound underrun" = "Par script : jamais moins de 49,7 images par seconde sur 50, aucune coupure de son"
 "The other districts, the missions, the American and French discs" = "Les autres quartiers, les missions, les disques américain et français"
 "Over 99.5 % of the textured shapes use the new textures in the main menu, the choice of skater and level, the loading and the College level, counted by script at 4x on the French, English and American discs, and in the seven other levels on the French disc; not looked at by a person" = "Plus de 99,5 % des formes texturées utilisent les nouvelles textures dans le menu principal, le choix du skateur et du niveau, le chargement et le niveau College, comptées par script en 4x sur les disques français, anglais et américain, et dans les sept autres niveaux sur le disque français ; pas regardé par une personne"
@@ -862,3 +861,4 @@
 "The yellow taxi at a crossing" = "Le taxi jaune à un carrefour"
 "The taxi comes to a bend, behind two other cars" = "Le taxi arrive dans un virage, derrière deux autres voitures"
 "about 3.5 minutes on a Mac mini (M6), once, download not counted" = "environ 3 minutes et demie sur un Mac mini (M6), une seule fois, téléchargement non compté"
+"20 minutes, about 15 of them walking in the streets; cars were driven in shorter runs" = "20 minutes, dont environ 15 à pied dans les rues ; les voitures ont été conduites dans des essais plus courts"

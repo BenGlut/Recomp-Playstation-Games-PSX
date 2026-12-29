@@ -640,7 +640,6 @@
 "Done by a test script on a Mac mini (M6)" = "Mac mini（M6）でテストスクリプトが実行"
 "New game, the streets of the first district, on foot and in cars" = "ニューゲーム、最初の地区の通り、徒歩と車"
 "Saved in the church, the program closed, loaded again, by script" = "教会でセーブし、プログラムを閉じて再びロード（スクリプト）"
-"20 minutes on foot and in cars" = "徒歩と車で20分間"
 "By script: never under 49.7 of 50 frames a second, no sound underrun" = "スクリプト：毎秒50フレーム中49.7を下回らず、音切れなし"
 "The other districts, the missions, the American and French discs" = "ほかの地区、ミッション、アメリカ版とフランス版のディスク"
 "Over 99.5 % of the textured shapes use the new textures in the main menu, the choice of skater and level, the loading and the College level, counted by script at 4x on the French, English and American discs, and in the seven other levels on the French disc; not looked at by a person" = "メインメニュー、スケーターとレベルの選択、ロード画面、College レベルで、テクスチャ付き図形の 99.5 % 以上が新しいテクスチャを使用（フランス版・イギリス版・アメリカ版ディスクで 4x、スクリプトで計測）。フランス版ディスクでは他の 7 レベルも同様。人の目では未確認"
@@ -862,3 +861,4 @@
 "The yellow taxi at a crossing" = "交差点の黄色いタクシー"
 "The taxi comes to a bend, behind two other cars" = "ほかの 2 台の車に続いてカーブに差しかかるタクシー"
 "about 3.5 minutes on a Mac mini (M6), once, download not counted" = "Mac mini (M6) で約 3 分半、初回のみ、ダウンロード時間を除く"
+"20 minutes, about 15 of them walking in the streets; cars were driven in shorter runs" = "20 分、うち約 15 分は街を徒歩。車の運転はより短いテストで確認"

@@ -640,7 +640,6 @@
 "Done by a test script on a Mac mini (M6)" = "Выполнена тестовым скриптом на Mac mini (M6)"
 "New game, the streets of the first district, on foot and in cars" = "Новая игра, улицы первого района, пешком и на машине"
 "Saved in the church, the program closed, loaded again, by script" = "Сохранено в церкви, программа закрыта, загружено снова, скриптом"
-"20 minutes on foot and in cars" = "20 минут пешком и на машине"
 "By script: never under 49.7 of 50 frames a second, no sound underrun" = "Скриптом: не ниже 49,7 из 50 кадров в секунду, без провалов звука"
 "The other districts, the missions, the American and French discs" = "Другие районы, миссии, американский и французский диски"
 "Over 99.5 % of the textured shapes use the new textures in the main menu, the choice of skater and level, the loading and the College level, counted by script at 4x on the French, English and American discs, and in the seven other levels on the French disc; not looked at by a person" = "Более 99,5 % фигур с текстурами используют новые текстуры в главном меню, при выборе скейтера и уровня, при загрузке и на уровне College: подсчитано скриптом при 4x на французском, английском и американском дисках, а на французском диске и в семи других уровнях; человек это не просматривал"
@@ -862,3 +861,4 @@
 "The yellow taxi at a crossing" = "Жёлтое такси на перекрёстке"
 "The taxi comes to a bend, behind two other cars" = "Такси подъезжает к повороту вслед за двумя другими машинами"
 "about 3.5 minutes on a Mac mini (M6), once, download not counted" = "около 3,5 минут на Mac mini (M6), один раз, без учёта загрузки"
+"20 minutes, about 15 of them walking in the streets; cars were driven in shorter runs" = "20 минут, из них около 15 пешком по улицам; на машинах ездили в более коротких прогонах"
