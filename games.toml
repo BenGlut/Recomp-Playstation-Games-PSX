@@ -231,7 +231,6 @@ repo = "BenGlut/TombRaider5Recomp"
 branch = "main"
 accent = "#a3432f"
 accent_dark = "#f0a48f"
-off_home = true
 
 [[game]]
 id = "crash-bandicoot"

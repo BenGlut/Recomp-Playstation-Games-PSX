@@ -305,11 +305,13 @@ pics = [
 ]
 
 [tomb-raider-5]
-credit = "Captured from Tomb Raider Chronicles Recompiled 0.1.0 at 4x, played by a script"
+compare = true
+credit = "Film, street pictures and HD comparison captured from Tomb Raider Chronicles Recompiled 0.2.1, HD textures on, played by a script; menus from 0.1.0; internal resolution 4x"
 pic = { name = "main", w = 960, h = 720, alt = "Lara runs through a street of Rome in the evening" }
 video = { w = 1280, h = 720, s = 7 }
 pics = [
   { name = "arch", w = 960, h = 720, alt = "Lara jumps under an ivy-covered arch" },
+  { name = "corner", w = 960, h = 720, alt = "Lara in a lit corner of the street, beside a painted wall" },
   { name = "load", w = 960, h = 720, alt = "The saved game in the list, ready to be loaded" },
   { name = "inventory", w = 960, h = 720, alt = "The inventory, where the game is saved" },
   { name = "title", w = 960, h = 720, alt = "The title screen with its menu" },
