@@ -855,3 +855,8 @@
 "Lara beside the ivy and the stones of the wall, seen from close" = "劳拉在墙边，近看常春藤和石块"
 "Lara jumps between the wooden crates and the wall" = "劳拉在木箱和墙之间跳跃"
 "Lara runs along a hedge of ivy on a gravel path" = "劳拉沿着常春藤树篱在碎石路上奔跑"
+"Optional 16:9: fights fill a wide screen, nothing stretched (Tekken Force stays 4:3)" = "可选 16:9：格斗画面填满宽屏，不拉伸（Tekken Force 仍为 4:3）"
+"Widescreen 16:9 (optional)" = "宽屏 16:9（可选）"
+"Works on macOS, played by a script: 20 minutes of arcade fights with HD textures on, no sound gap (Mac mini M4, 4x). Tekken Force stays 4:3; two players and endings not tried in 16:9" = "在 macOS 上可用，由脚本游玩：开启高清纹理的街机格斗 20 分钟，声音无中断（Mac mini M4，4x）。Tekken Force 仍为 4:3；双人和结局未在 16:9 下试过"
+"So far only scripts have played the game, not a person." = "目前只有脚本玩过这个游戏，还没有真人玩过。"
+"On Windows, one fight of an earlier version was played by a script (memory card, HD textures, 16:9 and sound not tested there). The Linux kit is built but not played." = "在 Windows 上，脚本玩过早先版本的一场格斗（未测试记忆卡、高清纹理、16:9 和声音）。Linux 套件已构建，但尚未游玩。"

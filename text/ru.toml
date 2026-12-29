@@ -855,3 +855,8 @@
 "Lara beside the ivy and the stones of the wall, seen from close" = "Лара у плюща и камней стены, вид вблизи"
 "Lara jumps between the wooden crates and the wall" = "Лара прыгает между деревянными ящиками и стеной"
 "Lara runs along a hedge of ivy on a gravel path" = "Лара бежит вдоль изгороди из плюща по гравийной дорожке"
+"Optional 16:9: fights fill a wide screen, nothing stretched (Tekken Force stays 4:3)" = "16:9 по желанию: бои заполняют широкий экран, ничего не растянуто (Tekken Force остаётся в 4:3)"
+"Widescreen 16:9 (optional)" = "Широкий экран 16:9 (по желанию)"
+"Works on macOS, played by a script: 20 minutes of arcade fights with HD textures on, no sound gap (Mac mini M4, 4x). Tekken Force stays 4:3; two players and endings not tried in 16:9" = "Работает на macOS, играл скрипт: 20 минут аркадных боёв с HD-текстурами, без пропусков звука (Mac mini M4, 4x). Tekken Force остаётся в 4:3; игра вдвоём и концовки в 16:9 не проверены"
+"So far only scripts have played the game, not a person." = "Пока в игру играли только скрипты, ни один человек."
+"On Windows, one fight of an earlier version was played by a script (memory card, HD textures, 16:9 and sound not tested there). The Linux kit is built but not played." = "В Windows скрипт сыграл один бой предыдущей версии (карта памяти, HD-текстуры, 16:9 и звук там не проверены). Набор для Linux собран, но в него не играли."
