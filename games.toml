@@ -118,6 +118,7 @@ accent_dark = "#7cc6f5"
 
 [[game]]
 id = "cool-boarders-4"
+windows = "played"
 linux = "starts"
 repo = "BenGlut/CoolBoarders4Recomp"
 branch = "main"
@@ -135,6 +136,7 @@ accent_dark = "#ff9a5c"
 
 [[game]]
 id = "wipeout-3-special-edition"
+windows = "played"
 linux = "starts"
 repo = "BenGlut/Wipeout3Recomp"
 branch = "main"
