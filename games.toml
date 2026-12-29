@@ -34,6 +34,7 @@ accent_dark = "#e6c229"
 
 [[game]]
 id = "crash-bash"
+windows = "played"
 repo = "BenGlut/CrashBashRecomp"
 branch = "main"
 accent = "#a3196a"
@@ -58,6 +59,7 @@ accent_dark = "#93a8ff"
 
 [[game]]
 id = "rayman"
+windows = "played"
 repo = "BenGlut/RaymanRecomp"
 branch = "main"
 accent = "#7a2fc0"
