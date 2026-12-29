@@ -99,7 +99,7 @@ def cover(game):
         return {}
     part = lambda hit, all_: hit * 1000 // all_ / 10
     s = [v for v in c['scenes'].values() if v[1]]
-    return {'percent': part(sum(v[0] for v in s), sum(v[1] for v in s)), 'lowest': min(part(*v) for v in s), 'scenes': len(s), 'version': c['version']}
+    return {'percent': part(sum(v[0] for v in s), sum(v[1] for v in s)), 'lowest': min(part(*v) for v in s), 'scenes': len(s), 'version': c['version'], 'rooms': game.get('rooms', False)}   # rooms = true in games.toml: only whole backdrops are in HD, each one shape among many
 
 
 def upstream():

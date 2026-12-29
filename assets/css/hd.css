@@ -117,7 +117,6 @@
 .hdgame li{display:flex;gap:.6rem;align-items:flex-start;margin:0;line-height:1.4}
 .hdgame li .i{color:var(--acc);margin-block-start:.05em}
 .hdgame p{margin:0;color:var(--mut)}
-.hdgame .more{margin-block-start:auto;padding-block-start:.3rem;color:var(--fg)}
 .badge{align-self:flex-start;font:700 .8rem/1.2 var(--mono);padding:.35rem .55rem;background:var(--acc);color:var(--on)}
 .badge.off{background:none;color:var(--mut);border:1px solid var(--line)}
 .hdcount{list-style:none;padding:0;margin-block:1.5rem 1rem;display:grid;gap:1.3rem}
