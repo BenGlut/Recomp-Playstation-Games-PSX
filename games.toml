@@ -171,7 +171,6 @@ repo = "BenGlut/TombRaider2Recomp"
 branch = "main"
 accent = "#8f2f24"
 accent_dark = "#f2a08f"
-off_home = true
 
 [[game]]
 id = "tomb-raider-4"

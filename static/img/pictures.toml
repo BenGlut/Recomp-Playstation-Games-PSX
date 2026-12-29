@@ -253,12 +253,14 @@ pics = [
 
 [tomb-raider-2]
 dots = 364
-credit = "Captured from Tomb Raider II Recompiled 0.1.0 at 4x, played by a script"
-pic = { name = "main", w = 960, h = 720, alt = "Lara Croft in the garden of her house, on the assault course" }
-video = { w = 1280, h = 720, s = 6 }
+compare = true
+credit = "Captured from Tomb Raider II Recompiled 0.2.0 at 4x with the HD textures and without the console's dithering, played by a script; the inventory and the title from 0.1.0"
+pic = { name = "main", w = 960, h = 540, alt = "Lara Croft runs towards an old stone wall covered with ivy, behind her house" }
+video = { w = 1280, h = 720, s = 10 }
 pics = [
-  { name = "wall", w = 960, h = 720, alt = "Lara in the first level, The Great Wall" },
-  { name = "venice", w = 960, h = 720, alt = "Lara in Venice, the second level" },
+  { name = "ivy", w = 960, h = 540, alt = "Lara beside the ivy and the stones of the wall, seen from close" },
+  { name = "jump", w = 960, h = 540, alt = "Lara jumps between the wooden crates and the wall" },
+  { name = "path", w = 960, h = 540, alt = "Lara runs along a hedge of ivy on a gravel path" },
   { name = "inventory", w = 960, h = 720, alt = "The inventory ring" },
   { name = "title", w = 960, h = 720, alt = "The title screen with its menu" },
 ]
