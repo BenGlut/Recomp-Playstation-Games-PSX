@@ -320,11 +320,13 @@ pics = [
 ]
 
 [crash-bandicoot]
-credit = "Captured from Crash Bandicoot Recompiled 0.1.0 at 4x, played by a script"
-pic = { name = "main", w = 960, h = 720, alt = "Crash on the sand among crates" }
+credit = "Film, beach and temple pictures and HD comparison captured from Crash Bandicoot Recompiled 0.2.0, HD textures on, without the console's dithering (0.2.0 shows it finer), played by a script; boss, boar and map from 0.1.0; internal resolution 4x"
+compare = true
+pic = { name = "main", w = 960, h = 720, alt = "Crash on the beach, a crab and a crate with an arrow ahead" }
 video = { w = 1280, h = 720, s = 7 }
 pics = [
-  { name = "path", w = 960, h = 720, alt = "Crash runs along a log over a river" },
+  { name = "statues", w = 960, h = 720, alt = "Crash jumps between tall carved statues" },
+  { name = "temple", w = 960, h = 720, alt = "The temple steps, with crates and the Aku Aku mask" },
   { name = "boss", w = 960, h = 720, alt = "Crash faces the first boss, Papu Papu, in a round hut" },
   { name = "hog", w = 960, h = 720, alt = "Crash rides a boar past spiked barriers" },
   { name = "map", w = 960, h = 720, alt = "The island map with N. Sanity Beach" },
