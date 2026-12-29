@@ -186,6 +186,7 @@ off_home = true
 
 [[game]]
 id = "broken-sword"
+windows = "played"
 fr = "Les Chevaliers de Baphomet"
 linux = "starts"
 repo = "BenGlut/BrokenSwordRecomp"
