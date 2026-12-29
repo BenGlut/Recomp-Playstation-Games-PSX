@@ -98,7 +98,6 @@
 "Pause" = "暂停"
 "Intro movie, menus, map, demos" = "开场动画、菜单、地图、演示"
 "First level of the three cities: walking, driving" = "三座城市的第一关：步行、驾驶"
-"Later missions, cut-scenes, credits" = "后面的任务、过场动画、制作人员名单"
 "Menus and first mission text in English, French, German and Italian" = "菜单和第一个任务的文字：英语、法语、德语和意大利语"
 "Radio and sound effects" = "电台和音效"
 "A real controller with the Analog Stick mod" = "真实手柄搭配 Analog Stick 模组"
@@ -739,3 +738,4 @@
 "Two players, split screen" = "双人分屏"
 "Works, played by a script on macOS holding both controllers: one single race finished; not tried with real controllers" = "可运行，由脚本在 macOS 上同时操作两个手柄游玩：完成一场单场比赛；未用真实手柄试过"
 "Venom and rapier classes, locked tracks, link cable" = "venom 与 rapier 级别、未解锁赛道、联机线"
+"Winning a level, later missions, credits" = "通过一个关卡、后面的任务、制作人员名单"

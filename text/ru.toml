@@ -98,7 +98,6 @@
 "Pause" = "Пауза"
 "Intro movie, menus, map, demos" = "Вступительный ролик, меню, карта, демонстрации"
 "First level of the three cities: walking, driving" = "Первый уровень трёх городов: пешком и за рулём"
-"Later missions, cut-scenes, credits" = "Дальнейшие миссии, сюжетные сцены, титры"
 "Menus and first mission text in English, French, German and Italian" = "Меню и текст первой миссии на английском, французском, немецком и итальянском"
 "Radio and sound effects" = "Радио и звуковые эффекты"
 "A real controller with the Analog Stick mod" = "Настоящий геймпад с модом Analog Stick"
@@ -739,3 +738,4 @@
 "Two players, split screen" = "Два игрока, разделённый экран"
 "Works, played by a script on macOS holding both controllers: one single race finished; not tried with real controllers" = "Работает, сыграно скриптом на macOS, управлявшим обоими геймпадами: одна одиночная гонка завершена; с настоящими геймпадами не проверено"
 "Venom and rapier classes, locked tracks, link cable" = "Классы venom и rapier, закрытые трассы, соединительный кабель"
+"Winning a level, later missions, credits" = "Прохождение уровня, дальнейшие миссии, титры"

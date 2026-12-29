@@ -89,7 +89,6 @@
 "Intro movie, menus, map, demos" = "Vídeo de introducción, menús, mapa, demostraciones"
 "First level of the three cities: walking, driving" = "Primer nivel de las tres ciudades: a pie y en coche"
 "Radio and sound effects" = "Radio y efectos de sonido"
-"Later missions, cut-scenes, credits" = "Misiones posteriores, escenas cinemáticas, créditos"
 "Tiny cars on dinner tables and billiard tables, in widescreen, for up to 8 players." = "Coches diminutos sobre mesas de comedor y de billar, en pantalla panorámica y para hasta 8 jugadores."
 "about 2 minutes" = "unos 2 minutos"
 "Tiny cars race between peas, carrots and a spoon on a dinner table" = "Coches diminutos compiten entre guisantes, zanahorias y una cuchara en una mesa de comedor"
@@ -739,3 +738,4 @@
 "Two players, split screen" = "Dos jugadores, pantalla dividida"
 "Works, played by a script on macOS holding both controllers: one single race finished; not tried with real controllers" = "Funciona, jugado por un script en macOS que llevaba los dos mandos: una carrera suelta terminada; no probado con mandos reales"
 "Venom and rapier classes, locked tracks, link cable" = "Clases venom y rapier, circuitos bloqueados, cable link"
+"Winning a level, later missions, credits" = "Ganar un nivel, misiones posteriores, créditos"
