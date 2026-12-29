@@ -741,7 +741,6 @@
 "Made from the disc; seen in the title menu and Angkor Wat on macOS" = "由光盘制作；已在 macOS 上的标题菜单和吴哥窟关卡中看到"
 "about 7 GB of memory while the pack is made (measured on a 12-core Mac mini M6)" = "制作材质包时约需 7 GB 内存（在 12 核 Mac mini M6 上测得）"
 "A long run without a stop" = "长时间不间断运行"
-"Works on macOS: made by the launcher, 91 % of the textured draws of a race on the first track in HD, the ship shadows included; the lettering stays as on the disc" = "在 macOS 上可用：由启动器生成，第一条赛道的比赛中 91% 的贴图绘制为高清，包括飞船的影子；文字保持光盘原样"
 "30 minutes of events by script at the console's speed (49.74 steps a second of 50) without a gap in the sound, on a Mac mini (M4), European disc; measured with 0.1.1, the engine is unchanged" = "在 Mac mini (M4) 上用欧洲版光盘由脚本连续进行 30 分钟比赛：速度与主机相同（每秒 49.74 步，满速 50），声音无中断；用 0.1.1 测得，引擎未变"
 "Played to the end by a script on macOS with the European disc, not by a person" = "由脚本在 macOS 上用欧版光盘玩到最后，不是真人"
 "The events, the tournament and games for several players were played by a script only, not by a person." = "各项目、锦标赛和多人对战仅由脚本玩过，不是真人。"
@@ -840,3 +839,4 @@
 "Leon among wrecked cars in a street of Raccoon City at night" = "夜晚，里昂在浣熊市街头的报废汽车之间"
 "Leon fights zombies in front of a burning wreck in a street of Raccoon City" = "里昂在浣熊市街头燃烧的残骸前与丧尸搏斗"
 "Claire in the burning street, at the start of her own disc" = "克莱尔在燃烧的街道上，她自己光盘的开头"
+"Works on macOS: made by the launcher, 94 % of the textured draws of a race on the first track in HD, the big lettering of the race and of the menus included; the small lettering stays as on the disc, easier to read" = "在 macOS 上可用：由启动器生成，第一条赛道的一场比赛中 94 % 的贴图绘制为高清，包括比赛和菜单中的大号文字；小号文字保持光盘原样，这样更易读"

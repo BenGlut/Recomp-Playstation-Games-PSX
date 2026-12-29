@@ -741,7 +741,6 @@
 "Made from the disc; seen in the title menu and Angkor Wat on macOS" = "Tworzone z płyty; widziane w menu tytułowym i w Angkor Wat na macOS"
 "about 7 GB of memory while the pack is made (measured on a 12-core Mac mini M6)" = "około 7 GB pamięci podczas tworzenia pakietu (zmierzone na 12-rdzeniowym Macu mini M6)"
 "A long run without a stop" = "Długa gra bez przerwy"
-"Works on macOS: made by the launcher, 91 % of the textured draws of a race on the first track in HD, the ship shadows included; the lettering stays as on the disc" = "Działa na macOS: tworzone przez program startowy, 91 % teksturowanych elementów wyścigu na pierwszym torze w HD, łącznie z cieniami statków; napisy pozostają jak na płycie"
 "30 minutes of events by script at the console's speed (49.74 steps a second of 50) without a gap in the sound, on a Mac mini (M4), European disc; measured with 0.1.1, the engine is unchanged" = "30 minut konkurencji przez skrypt z prędkością konsoli (49,74 kroku na sekundę z 50) bez przerw w dźwięku, na Macu mini (M4), płyta europejska; zmierzone w wersji 0.1.1, silnik się nie zmienił"
 "Played to the end by a script on macOS with the European disc, not by a person" = "Rozegrane do końca przez skrypt na macOS z płytą europejską, nie przez człowieka"
 "The events, the tournament and games for several players were played by a script only, not by a person." = "Konkurencje, turniej i gry dla kilku graczy rozegrał tylko skrypt, nie człowiek."
@@ -840,3 +839,4 @@
 "Leon among wrecked cars in a street of Raccoon City at night" = "Leon wśród wraków samochodów na ulicy Raccoon City nocą"
 "Leon fights zombies in front of a burning wreck in a street of Raccoon City" = "Leon walczy z zombie przed płonącym wrakiem na ulicy Raccoon City"
 "Claire in the burning street, at the start of her own disc" = "Claire na płonącej ulicy, na początku swojej własnej płyty"
+"Works on macOS: made by the launcher, 94 % of the textured draws of a race on the first track in HD, the big lettering of the race and of the menus included; the small lettering stays as on the disc, easier to read" = "Działa na macOS: tworzone przez launcher, 94 % teksturowanych rysowań wyścigu na pierwszej trasie w HD, łącznie z dużymi napisami w wyścigu i w menu; małe napisy pozostają jak na płycie, bo tak są czytelniejsze"

@@ -741,7 +741,6 @@
 "Made from the disc; seen in the title menu and Angkor Wat on macOS" = "Создаются из диска; проверены в главном меню и в Ангкор-Вате на macOS"
 "about 7 GB of memory while the pack is made (measured on a 12-core Mac mini M6)" = "около 7 ГБ памяти во время создания набора (измерено на 12-ядерном Mac mini M6)"
 "A long run without a stop" = "Долгая игра без остановки"
-"Works on macOS: made by the launcher, 91 % of the textured draws of a race on the first track in HD, the ship shadows included; the lettering stays as on the disc" = "Работает на macOS: создаются программой запуска, 91 % текстурированных фигур в гонке на первой трассе в HD, включая тени кораблей; надписи остаются как на диске"
 "30 minutes of events by script at the console's speed (49.74 steps a second of 50) without a gap in the sound, on a Mac mini (M4), European disc; measured with 0.1.1, the engine is unchanged" = "30 минут состязаний скриптом на скорости консоли (49,74 шага в секунду из 50) без пропусков звука, на Mac mini (M4), европейский диск; измерено с версией 0.1.1, движок не изменился"
 "Played to the end by a script on macOS with the European disc, not by a person" = "Пройдено до конца скриптом на macOS с европейским диском, не человеком"
 "The events, the tournament and games for several players were played by a script only, not by a person." = "Состязания, турнир и игры на нескольких игроков проходил только скрипт, не человек."
@@ -840,3 +839,4 @@
 "Leon among wrecked cars in a street of Raccoon City at night" = "Леон среди разбитых машин на ночной улице Раккун-Сити"
 "Leon fights zombies in front of a burning wreck in a street of Raccoon City" = "Леон сражается с зомби перед горящими обломками на улице Раккун-Сити"
 "Claire in the burning street, at the start of her own disc" = "Клэр на горящей улице, в начале своего диска"
+"Works on macOS: made by the launcher, 94 % of the textured draws of a race on the first track in HD, the big lettering of the race and of the menus included; the small lettering stays as on the disc, easier to read" = "Работает на macOS: создаются лаунчером, 94 % текстурированных отрисовок гонки на первой трассе в HD, включая крупные надписи в гонке и в меню; мелкие надписи остаются как на диске, так их легче читать"

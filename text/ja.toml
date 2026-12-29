@@ -741,7 +741,6 @@
 "Made from the disc; seen in the title menu and Angkor Wat on macOS" = "ディスクから作成。macOSのタイトルメニューとアンコールワットで確認"
 "about 7 GB of memory while the pack is made (measured on a 12-core Mac mini M6)" = "パック作成中に約7 GBのメモリ（12コアのMac mini M6で計測）"
 "A long run without a stop" = "長時間の連続動作"
-"Works on macOS: made by the launcher, 91 % of the textured draws of a race on the first track in HD, the ship shadows included; the lettering stays as on the disc" = "macOSで動作：ランチャーが作成し、最初のコースのレースではテクスチャ描画の91%がHD（機体の影を含む）。文字はディスクのまま"
 "30 minutes of events by script at the console's speed (49.74 steps a second of 50) without a gap in the sound, on a Mac mini (M4), European disc; measured with 0.1.1, the engine is unchanged" = "Mac mini（M4）、欧州版ディスクでスクリプトにより 30 分間競技：実機と同じ速度（毎秒 50 ステップ中 49.74）、音の途切れなし。0.1.1 で測定、エンジンは同じ"
 "Played to the end by a script on macOS with the European disc, not by a person" = "macOS で欧州版ディスクを使いスクリプトが最後までプレイ。人によるプレイではありません"
 "The events, the tournament and games for several players were played by a script only, not by a person." = "各種目、トーナメント、複数人プレイはスクリプトだけがプレイしたもので、人によるプレイではありません。"
@@ -840,3 +839,4 @@
 "Leon among wrecked cars in a street of Raccoon City at night" = "夜のラクーンシティの通り、壊れた車の間にいるレオン"
 "Leon fights zombies in front of a burning wreck in a street of Raccoon City" = "ラクーンシティの通りで燃える残骸の前でゾンビと戦うレオン"
 "Claire in the burning street, at the start of her own disc" = "燃える通りにいるクレア。彼女のディスクの冒頭"
+"Works on macOS: made by the launcher, 94 % of the textured draws of a race on the first track in HD, the big lettering of the race and of the menus included; the small lettering stays as on the disc, easier to read" = "macOSで動作：ランチャーが作成し、最初のコースのレースではテクスチャ描画の94 %がHD。レースとメニューの大きな文字も含む。小さな文字は読みやすさのためディスクのまま"
