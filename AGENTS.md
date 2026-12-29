@@ -17,7 +17,7 @@ repositories are in English only; this site is their front door, in several lang
 | Questions on the home page | `faq_1` to `faq_6` in `i18n/`; the page, the structured data and `llms.txt` all read them |
 | The look | `assets/css/site.css`, `assets/js/site.js`; the colour of each game is in `games.toml` |
 | The list of games | `games.toml` (its first lines say what a new game needs) |
-| `README.md` | the text in `tools/readme.py`, then `python3 tools/fetch.py && python3 tools/readme.py`; never by hand. Each game has its animation, `docs/readme/games/<id>.webp` (368x207, 2 to 3 seconds) |
+| `README.md` | the text in `tools/readme.py`, then `python3 tools/fetch.py && python3 tools/readme.py`; never by hand. Each game has its animation, `docs/readme/games/<id>.webp` (416x234, 2 to 3 seconds) |
 | A new language | a block in `hugo.toml`, then `i18n/`, `text/` and `content/` |
 
 Pages for each game and each system are made by `tools/fetch.py`; do not write them by hand.

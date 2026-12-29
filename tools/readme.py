@@ -8,7 +8,7 @@ SITE = 'https://benglut.github.io/Recomp-Playstation-Games-PSX/'
 HERE = 'https://github.com/BenGlut/Recomp-Playstation-Games-PSX'
 LANGS = {'en': 'English', 'fr': 'Français', 'de': 'Deutsch', 'es': 'Español', 'it': 'Italiano', 'pt': 'Português', 'ru': 'Русский', 'zh': '中文', 'ja': '日本語', 'pl': 'Polski'}
 COLUMNS = 3
-MAX_KB = 700   # one animation of the grid: 27 of them are loaded with the page: aim at 450
+MAX_KB = 950   # one animation of the grid: 27 of them are loaded with the page
 
 TOP = '''<h1 align="center">Recomp Playstation Games PSX</h1>
 
