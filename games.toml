@@ -156,6 +156,7 @@ off_home = true
 
 [[game]]
 id = "tomb-raider"
+windows = "played"
 linux = "starts"
 repo = "BenGlut/TombRaiderRecomp"
 branch = "main"
