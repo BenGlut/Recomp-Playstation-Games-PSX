@@ -341,11 +341,11 @@ pics = [
 ]
 
 [metal-gear-solid]
-credit = "Captured from Metal Gear Solid Recompiled 0.1.0 at 4x, played by a script"
+credit = "Captured from Metal Gear Solid Recompiled 0.2.0 at 4x, played by a script"
 pic = { name = "main", w = 960, h = 720, alt = "Snake on the dock" }
 video = { w = 1280, h = 720, s = 7 }
 pics = [
-  { name = "heliport", w = 960, h = 720, alt = "Snake at the heliport, after loading the save" },
+  { name = "heliport", w = 960, h = 720, alt = "Looking over the heliport through the scope" },
   { name = "sneak", w = 960, h = 720, alt = "A guard at the heliport, his field of vision on the radar" },
   { name = "codec", w = 960, h = 720, alt = "A Codec call with Mei Ling" },
   { name = "title", w = 960, h = 720, alt = "Choosing the level of difficulty" },
