@@ -530,7 +530,6 @@
 "Punch left, punch right" = "Cios w lewo, cios w prawo"
 "Menus and the five events to their results" = "Menu i pięć konkurencji aż do wyników"
 "Played by a script on macOS, not by a person: all five events with the European disc, big air with the American one" = "Grane przez skrypt na macOS, nie przez osobę: wszystkie pięć konkurencji z płytą europejską, big air z amerykańską"
-"Every textured shape of the run down the mountain uses a new texture, 86 to 100 % in the menus, counted by script at 4x, the same on the European and American discs" = "Każdy oteksturowany kształt zjazdu używa nowej tekstury, w menu od 86 do 100 %, policzone przez skrypt w 4x, tak samo na płycie europejskiej i amerykańskiej"
 "The tournament, two and four players" = "Turniej, dwóch i czterech graczy"
 "Europe (PAL), America (NTSC)" = "Europa (PAL), Ameryka (NTSC)"
 "That is the French disc. For the European English disc (SLES-03954) open Tony_Hawk_s_Pro_Skater_4_English in step 4, for the American one (SLUS-01485) Tony_Hawk_s_Pro_Skater_4_American. One disc is enough." = "To płyta francuska. Dla europejskiej płyty angielskiej (SLES-03954) otwórz w kroku 4 Tony_Hawk_s_Pro_Skater_4_English, dla amerykańskiej (SLUS-01485) Tony_Hawk_s_Pro_Skater_4_American. Wystarczy jedna płyta."
@@ -833,3 +832,4 @@
 "Of the Ages beyond the island, a script has finished Stoneship and Channelwood and only arrived in Mechanical and Selenitic (English); the end of the game has not been reached." = "Z Epok poza wyspą skrypt ukończył Stoneship i Channelwood, a do Mechanical i Selenitic tylko dotarł (po angielsku); końca gry nie osiągnięto."
 "HD Views: films and the longer animations keep their original definition, and conifers can look painted and book spines a little wavy." = "HD Views: filmy i dłuższe animacje zachowują pierwotną rozdzielczość; drzewa iglaste mogą wyglądać jak malowane, a grzbiety książek lekko pofalowane."
 "That is the European disc. For the American one (SLUS-00559) open Micro_Machines_V3_USA in step 4: it plays at 60 Hz, with every mod but High Frame Rate. One disc is enough." = "To płyta europejska. Dla amerykańskiej (SLUS-00559) otwórz w kroku 4 Micro_Machines_V3_USA: działa w 60 Hz, ze wszystkimi modami oprócz High Frame Rate. Wystarczy jedna płyta."
+"Every textured shape of the menus, the run down the mountain and the pause uses a new texture, counted by script at 4x on the European and American discs" = "Wszystkie teksturowane kształty menu, zjazdu i pauzy używają nowej tekstury, policzone skryptem przy 4x na płytach europejskiej i amerykańskiej"

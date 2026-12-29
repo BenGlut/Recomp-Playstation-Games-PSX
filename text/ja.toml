@@ -530,7 +530,6 @@
 "Punch left, punch right" = "左パンチ、右パンチ"
 "Menus and the five events to their results" = "メニューと5種目を結果画面まで"
 "Played by a script on macOS, not by a person: all five events with the European disc, big air with the American one" = "macOS でスクリプトがプレイ（人ではありません）：欧州版ディスクで5種目すべて、米国版ディスクでビッグエア"
-"Every textured shape of the run down the mountain uses a new texture, 86 to 100 % in the menus, counted by script at 4x, the same on the European and American discs" = "滑降中のテクスチャ付き図形はすべて新しいテクスチャを使用、メニューでは 86〜100 %。4x でスクリプトにより計測、欧州版と米国版で同じ結果"
 "The tournament, two and four players" = "トーナメント、2人および4人プレイ"
 "Europe (PAL), America (NTSC)" = "欧州（PAL）、米国（NTSC）"
 "That is the French disc. For the European English disc (SLES-03954) open Tony_Hawk_s_Pro_Skater_4_English in step 4, for the American one (SLUS-01485) Tony_Hawk_s_Pro_Skater_4_American. One disc is enough." = "これはフランス語版ディスクです。欧州英語版（SLES-03954）は手順 4 で Tony_Hawk_s_Pro_Skater_4_English を、米国版（SLUS-01485）は Tony_Hawk_s_Pro_Skater_4_American を開いてください。ディスクは 1 枚で十分です。"
@@ -833,3 +832,4 @@
 "Of the Ages beyond the island, a script has finished Stoneship and Channelwood and only arrived in Mechanical and Selenitic (English); the end of the game has not been reached." = "島の外の時代のうち、スクリプトは Stoneship と Channelwood を終え、Mechanical と Selenitic には到着しただけ（英語）。ゲームの結末には達していない。"
 "HD Views: films and the longer animations keep their original definition, and conifers can look painted and book spines a little wavy." = "HD Views：映像と長めのアニメーションは元の解像度のまま。針葉樹は絵のように、本の背はわずかに波打って見えることがある。"
 "That is the European disc. For the American one (SLUS-00559) open Micro_Machines_V3_USA in step 4: it plays at 60 Hz, with every mod but High Frame Rate. One disc is enough." = "これは欧州版ディスクです。米国版（SLUS-00559）は手順 4 で Micro_Machines_V3_USA を開いてください。60 Hz で動作し、High Frame Rate 以外のすべての Mod が使えます。ディスクは 1 枚で十分です。"
+"Every textured shape of the menus, the run down the mountain and the pause uses a new texture, counted by script at 4x on the European and American discs" = "メニュー、滑走、ポーズのテクスチャ付きの形はすべて新しいテクスチャを使用（欧州版と米国版のディスクで 4x にてスクリプトで集計）"

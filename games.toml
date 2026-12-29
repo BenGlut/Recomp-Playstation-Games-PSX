@@ -94,6 +94,7 @@ accent_dark = "#eda98a"
 id = "resident-evil-2"
 rooms = true
 windows = "played"
+linux = "starts"
 repo = "BenGlut/ResidentEvil2Recomp"
 branch = "main"
 accent = "#8c2f45"

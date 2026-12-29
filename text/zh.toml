@@ -530,7 +530,6 @@
 "Punch left, punch right" = "向左出拳，向右出拳"
 "Menus and the five events to their results" = "菜单以及五个项目直到成绩画面"
 "Played by a script on macOS, not by a person: all five events with the European disc, big air with the American one" = "由脚本在 macOS 上游玩，非真人：欧洲版光盘的全部五个项目，美国版光盘的 Big Air"
-"Every textured shape of the run down the mountain uses a new texture, 86 to 100 % in the menus, counted by script at 4x, the same on the European and American discs" = "下山过程中每个带纹理的图形都使用新纹理，菜单中为 86% 到 100%，由脚本在 4x 下统计，欧洲版和美国版光盘结果相同"
 "The tournament, two and four players" = "锦标赛、双人和四人游戏"
 "Europe (PAL), America (NTSC)" = "欧洲（PAL）、美国（NTSC）"
 "That is the French disc. For the European English disc (SLES-03954) open Tony_Hawk_s_Pro_Skater_4_English in step 4, for the American one (SLUS-01485) Tony_Hawk_s_Pro_Skater_4_American. One disc is enough." = "这是法语版光盘。欧洲英语版光盘 (SLES-03954) 请在第 4 步打开 Tony_Hawk_s_Pro_Skater_4_English，美国版 (SLUS-01485) 请打开 Tony_Hawk_s_Pro_Skater_4_American。只需一张光盘。"
@@ -833,3 +832,4 @@
 "Of the Ages beyond the island, a script has finished Stoneship and Channelwood and only arrived in Mechanical and Selenitic (English); the end of the game has not been reached." = "在岛外的各时代中，脚本已完成 Stoneship 和 Channelwood，Mechanical 和 Selenitic 仅到达（英语）；尚未到达游戏结局。"
 "HD Views: films and the longer animations keep their original definition, and conifers can look painted and book spines a little wavy." = "HD Views：影片和较长的动画保持原有清晰度；针叶树可能像画出来的，书脊可能略呈波浪状。"
 "That is the European disc. For the American one (SLUS-00559) open Micro_Machines_V3_USA in step 4: it plays at 60 Hz, with every mod but High Frame Rate. One disc is enough." = "这是欧版光盘。美版光盘（SLUS-00559）请在第 4 步打开 Micro_Machines_V3_USA：以 60 Hz 运行，除 High Frame Rate 外的所有模组均可用。一张光盘即可。"
+"Every textured shape of the menus, the run down the mountain and the pause uses a new texture, counted by script at 4x on the European and American discs" = "菜单、下山滑行和暂停画面中的所有贴图形状都使用新纹理，由脚本在 4x 下于欧版和美版光盘上统计"
