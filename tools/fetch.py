@@ -4,7 +4,7 @@
 Reads games.toml, each game's site/game.toml (from its repository, else facts/<id>.toml here), the public
 GitHub release API and text/<lang>.toml. Writes data/ (for the templates), static/data/games.json (for
 everybody) and one page file per game and system in content/<lang>/games/. Standard library only."""
-import concurrent.futures, datetime, json, os, pathlib, re, sys, time, tomllib, urllib.error, urllib.request
+import concurrent.futures, datetime, http.client, json, os, pathlib, re, sys, time, tomllib, urllib.error, urllib.request
 
 ROOT = pathlib.Path(__file__).resolve().parent.parent
 SITE = tomllib.loads((ROOT / 'hugo.toml').read_text())['baseURL'].rstrip('/')
@@ -41,7 +41,7 @@ def ask(url, raw=False):
             with urllib.request.urlopen(urllib.request.Request(url, headers=head), timeout=30) as r:
                 body = r.read()
             break
-        except (urllib.error.URLError, TimeoutError) as e:
+        except (OSError, http.client.HTTPException) as e:          # OSError holds URLError, a time-out and a connection cut in the middle (2026-12-29)
             if not wait or 400 <= getattr(e, 'code', 500) < 500: raise
             time.sleep(wait)
     return body.decode() if raw else json.loads(body)
@@ -125,7 +125,7 @@ def main():
         g = facts(c)
         try:
             g['live'] = live(c)
-        except (urllib.error.URLError, TimeoutError) as e:
+        except (OSError, http.client.HTTPException) as e:          # OSError holds URLError, a time-out and a connection cut in the middle (2026-12-29)
             print('::warning::%s: release API failed (%s), using the facts of the live site' % (c['id'], e))
             previous = previous or get(SITE + '/data/games.json')
             g['live'] = previous['games'][c['id']]['live']
