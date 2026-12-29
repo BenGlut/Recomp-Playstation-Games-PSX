@@ -11,7 +11,7 @@
 
 {{ with index $g.live.assets $os }}{{ .url }} ({{ T "unit_mb" (dict "n" .size) }})
 
-{{ end }}{{ T "i_s1_text" (dict "folder" (partial "gname.html" $g)) }}
+{{ end }}{{ T "i_s1_text" (dict "folder" (partial "gname.html" $g)) }}{{ if eq $os "windows" }} {{ T "i_s1_win" (dict "folder" (replace (partial "gname.html" $g) ":" "")) }}{{ end }}
 
 ## 2. {{ T "i_s2" }}
 

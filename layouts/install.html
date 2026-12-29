@@ -14,6 +14,7 @@
 <li id="download"><h2 class="ic">{{ partial "icon.html" "download" }}{{ T "i_s1" }}</h2>
   {{ with $asset }}<p><a class="btn main" href="{{ .url }}">{{ partial "icon.html" $os }}{{ T "i_s1_button" (dict "os" $osn) }}</a></p><p class="tag"><bdi>{{ .name }}</bdi> · <bdi>{{ T "unit_mb" (dict "n" .size) }}</bdi></p>{{ else }}<p>{{ T "i_s1_none" (dict "repo" (printf "https://github.com/%s" $g.repo)) | markdownify }}</p>{{ end }}
   <p>{{ T "i_s1_text" (dict "folder" (partial "gname.html" $g)) | markdownify }}</p>
+  {{ if eq $os "windows" }}<p class="warn">{{ T "i_s1_win" (dict "folder" (replace (partial "gname.html" $g) ":" "")) | markdownify }}</p>{{ end }}
   <p class="see"><strong>{{ T "i_see" }}</strong> {{ T "i_s1_see" (dict "exe" $exe) | markdownify }}</p></li>
 <li id="disc"><h2 class="ic">{{ partial "icon.html" "disc" }}{{ T "i_s2" }}</h2>
   {{ with $g.image.warning }}<p class="warn">{{ partial "gt.html" . }}</p>{{ end }}
