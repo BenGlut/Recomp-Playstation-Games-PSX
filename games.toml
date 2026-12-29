@@ -100,6 +100,7 @@ off_home = true              # its backdrops are still the 320x240 pictures of t
 
 [[game]]
 id = "silent-hill"
+windows = "played"
 linux = "starts"
 repo = "BenGlut/SilentHillRecomp"
 branch = "main"
@@ -123,6 +124,7 @@ accent_dark = "#ffab6b"
 
 [[game]]
 id = "crash-bandicoot-2"
+windows = "played"
 linux = "starts"
 repo = "BenGlut/CrashBandicoot2Recomp"
 branch = "main"
