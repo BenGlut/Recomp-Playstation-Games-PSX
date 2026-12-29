@@ -536,7 +536,6 @@
 "That is the French disc. For the European English disc (SLES-03954) open Tony_Hawk_s_Pro_Skater_4_English in step 4, for the American one (SLUS-01485) Tony_Hawk_s_Pro_Skater_4_American. One disc is enough." = "これはフランス語版ディスクです。欧州英語版（SLES-03954）は手順 4 で Tony_Hawk_s_Pro_Skater_4_English を、米国版（SLUS-01485）は Tony_Hawk_s_Pro_Skater_4_American を開いてください。ディスクは 1 枚で十分です。"
 "Run by test scripts on macOS with the French disc, not played by a person; with the English and American discs, the menus and the College level" = "macOS でフランス語版ディスクをテスト用スクリプトが実行（人はプレイしていません）。英語版と米国版はメニューと College レベル"
 "In 16:9 the lines of on-screen tips do not start at the same place." = "16:9 では、画面上のヒントの各行の開始位置がそろいません。"
-"That is the European disc. For the American one (SLUS-00559) open Micro_Machines_V3_USA in step 4: it plays at 60 Hz, without the mods yet. One disc is enough." = "これは欧州版ディスクです。米国版（SLUS-00559）は手順 4 で Micro_Machines_V3_USA を開いてください。60 Hz で動作しますが、MOD はまだ使えません。ディスクは 1 枚で十分です。"
 "Passed by a script on a Mac mini (M6), from the 0.3.0 macOS kit with HD textures on, in three places: full speed, no sound gap" = "Mac mini（M6）で 0.3.0 の macOS キットと HD テクスチャを使い、3 か所でスクリプトが合格：フルスピード、音切れなし"
 "Stone Hill finished by a script that tried again from save states; in Peace Keepers a dragon freed, saved and loaded by script; no other level tried" = "Stone Hill はステートセーブからやり直すスクリプトがクリア。Peace Keepers ではスクリプトがドラゴンを 1 匹救出し、セーブとロードを実行。他のレベルは未確認"
 "With HD textures on, a save state made with version 0.2.0 shows the original textures until the game loads new ones." = "HD テクスチャ有効時、0.2.0 で作成したステートセーブは、ゲームが新しいテクスチャを読み込むまで元のテクスチャを表示します。"
@@ -833,3 +832,4 @@
 "Mechanical and Selenitic" = "Mechanical と Selenitic"
 "Of the Ages beyond the island, a script has finished Stoneship and Channelwood and only arrived in Mechanical and Selenitic (English); the end of the game has not been reached." = "島の外の時代のうち、スクリプトは Stoneship と Channelwood を終え、Mechanical と Selenitic には到着しただけ（英語）。ゲームの結末には達していない。"
 "HD Views: films and the longer animations keep their original definition, and conifers can look painted and book spines a little wavy." = "HD Views：映像と長めのアニメーションは元の解像度のまま。針葉樹は絵のように、本の背はわずかに波打って見えることがある。"
+"That is the European disc. For the American one (SLUS-00559) open Micro_Machines_V3_USA in step 4: it plays at 60 Hz, with every mod but High Frame Rate. One disc is enough." = "これは欧州版ディスクです。米国版（SLUS-00559）は手順 4 で Micro_Machines_V3_USA を開いてください。60 Hz で動作し、High Frame Rate 以外のすべての Mod が使えます。ディスクは 1 枚で十分です。"
