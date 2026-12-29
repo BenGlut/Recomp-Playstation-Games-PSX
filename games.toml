@@ -87,6 +87,7 @@ accent_dark = "#eda98a"
 
 [[game]]
 id = "resident-evil-2"
+windows = "played"
 repo = "BenGlut/ResidentEvil2Recomp"
 branch = "main"
 accent = "#8c2f45"
