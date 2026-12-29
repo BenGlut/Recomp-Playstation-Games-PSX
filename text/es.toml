@@ -722,7 +722,6 @@
 "Action; confirm in the menus" = "Acción; confirmar en los menús"
 "Inventory, where the game is saved" = "Inventario, donde se guarda la partida"
 "Title and first level (the streets of Rome), with sound" = "Título y primer nivel (las calles de Roma), con sonido"
-"Works at full speed for 30 minutes in the first street, played by a script on macOS. The level end was forced by a memory write, not played; the second level loads and is walked" = "Funciona a toda velocidad durante 30 minutos en la primera calle, jugado por un script en macOS. El final del nivel se forzó escribiendo en la memoria, no jugando; el segundo nivel se carga y se recorre"
 "The levels after the second" = "Los niveles posteriores al segundo"
 "Lara runs through a street of Rome in the evening" = "Lara corre por una calle de Roma al anochecer"
 "Lara jumps under an ivy-covered arch" = "Lara salta bajo un arco cubierto de hiedra"
@@ -833,3 +832,4 @@
 "That is the European disc. For the American one (SLUS-00559) open Micro_Machines_V3_USA in step 4: it plays at 60 Hz, with every mod but High Frame Rate. One disc is enough." = "Ese es el disco europeo. Para el americano (SLUS-00559) abre Micro_Machines_V3_USA en el paso 4: funciona a 60 Hz, con todos los mods menos High Frame Rate. Basta un disco."
 "Every textured shape of the menus, the run down the mountain and the pause uses a new texture, counted by script at 4x on the European and American discs" = "Todas las formas con textura de los menús, del descenso y de la pausa usan una textura nueva, contado por script a 4x en los discos europeo y americano"
 "28 minutes of play in the first level: full speed, no sound gap" = "28 minutos en el primer nivel: velocidad completa, sin cortes de sonido"
+"Works at full speed for 30 minutes in the first street: a script on macOS played about 12 of them, then Lara stood still. The level end was forced by a memory write, not played; the second level loads and is walked" = "Funciona a toda velocidad durante 30 minutos en la primera calle, de los que un script en macOS jugó unos 12; después Lara se quedó quieta. El final del nivel se forzó escribiendo en la memoria, no jugando; el segundo nivel se carga y se recorre"

@@ -722,7 +722,6 @@
 "Action; confirm in the menus" = "アクション。メニューでの決定"
 "Inventory, where the game is saved" = "インベントリ。ここでセーブします"
 "Title and first level (the streets of Rome), with sound" = "タイトルと最初のレベル（ローマの街）、音声あり"
-"Works at full speed for 30 minutes in the first street, played by a script on macOS. The level end was forced by a memory write, not played; the second level loads and is walked" = "macOSでスクリプトが操作し、最初の通りで30分間フルスピードで動作。レベルの終わりはプレイではなくメモリ書き込みで起こしたもの。2つ目のレベルは読み込まれ、歩けます"
 "The levels after the second" = "2つ目より後のレベル"
 "Lara runs through a street of Rome in the evening" = "夕暮れのローマの通りを走るララ"
 "Lara jumps under an ivy-covered arch" = "ツタに覆われたアーチの下で跳ぶララ"
@@ -833,3 +832,4 @@
 "That is the European disc. For the American one (SLUS-00559) open Micro_Machines_V3_USA in step 4: it plays at 60 Hz, with every mod but High Frame Rate. One disc is enough." = "これは欧州版ディスクです。米国版（SLUS-00559）は手順 4 で Micro_Machines_V3_USA を開いてください。60 Hz で動作し、High Frame Rate 以外のすべての Mod が使えます。ディスクは 1 枚で十分です。"
 "Every textured shape of the menus, the run down the mountain and the pause uses a new texture, counted by script at 4x on the European and American discs" = "メニュー、滑走、ポーズのテクスチャ付きの形はすべて新しいテクスチャを使用（欧州版と米国版のディスクで 4x にてスクリプトで集計）"
 "28 minutes of play in the first level: full speed, no sound gap" = "最初のレベルで28分：フルスピード、音切れなし"
+"Works at full speed for 30 minutes in the first street: a script on macOS played about 12 of them, then Lara stood still. The level end was forced by a memory write, not played; the second level loads and is walked" = "最初の通りで30分間フルスピードで動作。そのうち約12分はmacOS上のスクリプトが操作し、その後ララは同じ場所に止まっていました。レベルの終わりはプレイではなくメモリ書き込みで起こしたもの。2つ目のレベルは読み込まれ、歩けます"

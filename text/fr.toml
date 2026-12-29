@@ -722,7 +722,6 @@
 "Action; confirm in the menus" = "Action ; valider dans les menus"
 "Inventory, where the game is saved" = "Inventaire, où l'on sauvegarde la partie"
 "Title and first level (the streets of Rome), with sound" = "Titre et premier niveau (les rues de Rome), avec le son"
-"Works at full speed for 30 minutes in the first street, played by a script on macOS. The level end was forced by a memory write, not played; the second level loads and is walked" = "Fonctionne à pleine vitesse pendant 30 minutes dans la première rue, joué par un script sur macOS. La fin du niveau a été forcée par une écriture en mémoire, pas jouée ; le deuxième niveau se charge et on y marche"
 "The levels after the second" = "Les niveaux après le deuxième"
 "Lara runs through a street of Rome in the evening" = "Lara court dans une rue de Rome, le soir"
 "Lara jumps under an ivy-covered arch" = "Lara saute sous une arche couverte de lierre"
@@ -833,3 +832,4 @@
 "That is the European disc. For the American one (SLUS-00559) open Micro_Machines_V3_USA in step 4: it plays at 60 Hz, with every mod but High Frame Rate. One disc is enough." = "C'est le disque européen. Pour le disque américain (SLUS-00559), ouvrez Micro_Machines_V3_USA à l'étape 4 : il tourne à 60 Hz, avec tous les mods sauf High Frame Rate. Un seul disque suffit."
 "Every textured shape of the menus, the run down the mountain and the pause uses a new texture, counted by script at 4x on the European and American discs" = "Toutes les formes texturées des menus, de la descente et de la pause utilisent une nouvelle texture, compté par script en 4x sur les disques européen et américain"
 "28 minutes of play in the first level: full speed, no sound gap" = "28 minutes de jeu dans le premier niveau : pleine vitesse, aucune coupure de son"
+"Works at full speed for 30 minutes in the first street: a script on macOS played about 12 of them, then Lara stood still. The level end was forced by a memory write, not played; the second level loads and is walked" = "Fonctionne à pleine vitesse pendant 30 minutes dans la première rue, dont environ 12 jouées par un script sur macOS, puis Lara est restée sur place. La fin du niveau a été forcée par une écriture en mémoire, pas jouée ; le deuxième niveau se charge et on y marche"

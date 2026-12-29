@@ -722,7 +722,6 @@
 "Action; confirm in the menus" = "Akcja; zatwierdzanie w menu"
 "Inventory, where the game is saved" = "Ekwipunek, w którym zapisuje się grę"
 "Title and first level (the streets of Rome), with sound" = "Tytuł i pierwszy poziom (ulice Rzymu), z dźwiękiem"
-"Works at full speed for 30 minutes in the first street, played by a script on macOS. The level end was forced by a memory write, not played; the second level loads and is walked" = "Działa z pełną prędkością przez 30 minut na pierwszej ulicy, grał skrypt na macOS. Koniec poziomu wymuszono zapisem w pamięci, nie rozegrano go; drugi poziom się wczytuje i można po nim chodzić"
 "The levels after the second" = "Poziomy po drugim"
 "Lara runs through a street of Rome in the evening" = "Lara biegnie wieczorem ulicą Rzymu"
 "Lara jumps under an ivy-covered arch" = "Lara skacze pod łukiem porośniętym bluszczem"
@@ -833,3 +832,4 @@
 "That is the European disc. For the American one (SLUS-00559) open Micro_Machines_V3_USA in step 4: it plays at 60 Hz, with every mod but High Frame Rate. One disc is enough." = "To płyta europejska. Dla amerykańskiej (SLUS-00559) otwórz w kroku 4 Micro_Machines_V3_USA: działa w 60 Hz, ze wszystkimi modami oprócz High Frame Rate. Wystarczy jedna płyta."
 "Every textured shape of the menus, the run down the mountain and the pause uses a new texture, counted by script at 4x on the European and American discs" = "Wszystkie teksturowane kształty menu, zjazdu i pauzy używają nowej tekstury, policzone skryptem przy 4x na płytach europejskiej i amerykańskiej"
 "28 minutes of play in the first level: full speed, no sound gap" = "28 minut na pierwszym poziomie: pełna szybkość, dźwięk bez przerw"
+"Works at full speed for 30 minutes in the first street: a script on macOS played about 12 of them, then Lara stood still. The level end was forced by a memory write, not played; the second level loads and is walked" = "Działa z pełną prędkością przez 30 minut na pierwszej ulicy, z czego około 12 grał skrypt na macOS, potem Lara stała w miejscu. Koniec poziomu wymuszono zapisem w pamięci, nie rozegrano go; drugi poziom się wczytuje i można po nim chodzić"

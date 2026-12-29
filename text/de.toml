@@ -722,7 +722,6 @@
 "Action; confirm in the menus" = "Aktion; in den Menüs bestätigen"
 "Inventory, where the game is saved" = "Inventar, in dem das Spiel gespeichert wird"
 "Title and first level (the streets of Rome), with sound" = "Titel und erstes Level (die Straßen Roms), mit Ton"
-"Works at full speed for 30 minutes in the first street, played by a script on macOS. The level end was forced by a memory write, not played; the second level loads and is walked" = "Läuft 30 Minuten in der ersten Straße mit voller Geschwindigkeit, von einem Skript auf macOS gespielt. Das Levelende wurde durch einen Speichereingriff erzwungen, nicht erspielt; das zweite Level lädt und ist begehbar"
 "The levels after the second" = "Die Level nach dem zweiten"
 "Lara runs through a street of Rome in the evening" = "Lara läuft abends durch eine Straße in Rom"
 "Lara jumps under an ivy-covered arch" = "Lara springt unter einem efeubewachsenen Bogen"
@@ -833,3 +832,4 @@
 "That is the European disc. For the American one (SLUS-00559) open Micro_Machines_V3_USA in step 4: it plays at 60 Hz, with every mod but High Frame Rate. One disc is enough." = "Das ist die europäische Disc. Für die amerikanische (SLUS-00559) öffnen Sie in Schritt 4 Micro_Machines_V3_USA: Sie läuft mit 60 Hz, mit allen Mods außer High Frame Rate. Eine Disc genügt."
 "Every textured shape of the menus, the run down the mountain and the pause uses a new texture, counted by script at 4x on the European and American discs" = "Jede texturierte Form der Menüs, der Abfahrt und der Pause nutzt eine neue Textur, per Skript bei 4x auf der europäischen und der amerikanischen Disc gezählt"
 "28 minutes of play in the first level: full speed, no sound gap" = "28 Minuten im ersten Level: volle Geschwindigkeit, keine Tonaussetzer"
+"Works at full speed for 30 minutes in the first street: a script on macOS played about 12 of them, then Lara stood still. The level end was forced by a memory write, not played; the second level loads and is walked" = "Läuft 30 Minuten in der ersten Straße mit voller Geschwindigkeit, davon etwa 12 von einem Skript auf macOS gespielt, danach stand Lara still. Das Levelende wurde durch einen Speichereingriff erzwungen, nicht erspielt; das zweite Level lädt und ist begehbar"

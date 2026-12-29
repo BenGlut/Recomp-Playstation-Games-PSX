@@ -722,7 +722,6 @@
 "Action; confirm in the menus" = "Действие; подтверждение в меню"
 "Inventory, where the game is saved" = "Инвентарь, где сохраняется игра"
 "Title and first level (the streets of Rome), with sound" = "Заставка и первый уровень (улицы Рима) со звуком"
-"Works at full speed for 30 minutes in the first street, played by a script on macOS. The level end was forced by a memory write, not played; the second level loads and is walked" = "Работает на полной скорости 30 минут на первой улице, играл скрипт на macOS. Конец уровня вызван записью в память, а не пройден; второй уровень загружается, по нему можно ходить"
 "The levels after the second" = "Уровни после второго"
 "Lara runs through a street of Rome in the evening" = "Лара бежит вечером по улице Рима"
 "Lara jumps under an ivy-covered arch" = "Лара прыгает под аркой, увитой плющом"
@@ -833,3 +832,4 @@
 "That is the European disc. For the American one (SLUS-00559) open Micro_Machines_V3_USA in step 4: it plays at 60 Hz, with every mod but High Frame Rate. One disc is enough." = "Это европейский диск. Для американского (SLUS-00559) на шаге 4 откройте Micro_Machines_V3_USA: он работает на 60 Гц, со всеми модами, кроме High Frame Rate. Достаточно одного диска."
 "Every textured shape of the menus, the run down the mountain and the pause uses a new texture, counted by script at 4x on the European and American discs" = "Все текстурированные фигуры меню, спуска и паузы используют новую текстуру; подсчитано скриптом при 4x на европейском и американском дисках"
 "28 minutes of play in the first level: full speed, no sound gap" = "28 минут на первом уровне: полная скорость, звук без пропусков"
+"Works at full speed for 30 minutes in the first street: a script on macOS played about 12 of them, then Lara stood still. The level end was forced by a memory write, not played; the second level loads and is walked" = "Работает на полной скорости 30 минут на первой улице, из них около 12 играл скрипт на macOS, затем Лара стояла на месте. Конец уровня вызван записью в память, а не пройден; второй уровень загружается, по нему можно ходить"

@@ -722,7 +722,6 @@
 "Action; confirm in the menus" = "动作；在菜单中确认"
 "Inventory, where the game is saved" = "物品栏，可在此存档"
 "Title and first level (the streets of Rome), with sound" = "标题画面与第一关（罗马街道），有声音"
-"Works at full speed for 30 minutes in the first street, played by a script on macOS. The level end was forced by a memory write, not played; the second level loads and is walked" = "在第一条街道全速运行 30 分钟，由脚本在 macOS 上操作。关卡结尾是通过写入内存强制触发的，并非实际通关；第二关可以载入并行走"
 "The levels after the second" = "第二关之后的关卡"
 "Lara runs through a street of Rome in the evening" = "傍晚，劳拉跑过罗马的一条街道"
 "Lara jumps under an ivy-covered arch" = "劳拉在爬满常春藤的拱门下跳跃"
@@ -833,3 +832,4 @@
 "That is the European disc. For the American one (SLUS-00559) open Micro_Machines_V3_USA in step 4: it plays at 60 Hz, with every mod but High Frame Rate. One disc is enough." = "这是欧版光盘。美版光盘（SLUS-00559）请在第 4 步打开 Micro_Machines_V3_USA：以 60 Hz 运行，除 High Frame Rate 外的所有模组均可用。一张光盘即可。"
 "Every textured shape of the menus, the run down the mountain and the pause uses a new texture, counted by script at 4x on the European and American discs" = "菜单、下山滑行和暂停画面中的所有贴图形状都使用新纹理，由脚本在 4x 下于欧版和美版光盘上统计"
 "28 minutes of play in the first level: full speed, no sound gap" = "在第一关运行 28 分钟：全速，声音无中断"
+"Works at full speed for 30 minutes in the first street: a script on macOS played about 12 of them, then Lara stood still. The level end was forced by a memory write, not played; the second level loads and is walked" = "在第一条街道全速运行 30 分钟，其中约 12 分钟由脚本在 macOS 上操作，之后劳拉停在原地。关卡结尾是通过写入内存强制触发的，并非实际通关；第二关可以载入并行走"
