@@ -185,6 +185,7 @@ accent_dark = "#c9adff"
 
 [[game]]
 id = "metal-gear-solid"
+windows = "played"
 repo = "BenGlut/MetalGearSolidRecomp"
 branch = "main"
 accent = "#1f6b5c"
