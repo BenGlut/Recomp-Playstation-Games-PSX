@@ -146,6 +146,7 @@
 "Netplay between two copies on one Mac" = "Jeu en ligne entre deux exemplaires sur un même Mac"
 "For more than two players, turn on Multitap in Settings > General > Input." = "Au-delà de deux joueurs, activez Multitap dans Settings > General > Input."
 "High Frame Rate can leave marks around fast edges and add a little delay to the controls." = "High Frame Rate peut laisser des traces autour des contours rapides et retarder un peu les commandes."
+"High Frame Rate can leave marks around fast edges and add a little delay to the controls. It skips extra pictures under load to protect the sound and the original frames." = "High Frame Rate peut laisser des traces autour des contours rapides et retarder un peu les commandes. Quand la charge augmente, High Frame Rate peut sauter des images intermédiaires pour préserver le son et les images d’origine."
 "about a minute" = "environ une minute"
 "Shows more of the city, in 16:9 or to fit the window, with the score and weapon at the edges; menus, map and movies stay 4:3" = "Montre plus de ville, en 16:9 ou selon la fenêtre, avec le score et l'arme sur les bords ; les menus, la carte et les films restent en 4:3"
 "R2" = "R2"
