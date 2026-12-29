@@ -581,7 +581,6 @@
 "Hyperthrust" = "超级推进"
 "Rear view" = "后视"
 "Memory card: settings saved, then loaded after a restart" = "记忆卡：设置已保存，重启后成功读取"
-"Works on macOS: made by the launcher, 86.5 % of the textured draws of a race in HD; menu lettering stays as on the disc" = "在 macOS 上可用：由启动器生成，比赛中 86.5% 的带纹理绘制为高清；菜单文字与光盘相同"
 "Other tracks and modes, two players" = "其他赛道和模式、双人游戏"
 "Stoneship, the first Age beyond the island" = "Stoneship，岛屿之外的第一个时代"
 "A script walked 27 views, saved there and loaded that save after a restart (English, macOS kit, Apple M6, HD Views on). No puzzle of the Age is solved" = "脚本走过 27 个画面，在此存档并在重启后读档（英语、macOS 套件、Apple M6、HD Views 开启）。该时代的谜题均未解开"
@@ -784,3 +783,4 @@
 "A long run without a stop" = "长时间不间断运行"
 "Random buttons from new games on a Mac mini M4 (stand-in sound device). Twenty minutes with 0.3.0 and HD Textures on: full speed, no sound gap; an earlier thirty-minute run of the same kit had one short gap, cause not found. Thirty minutes with 0.2.0: full speed, no sound gap. On a MacBook Pro M1 short of memory during other work: 11 short gaps" = "在 Mac mini M4 上从新游戏开始随机按键（模拟声音设备）。0.3.0 并打开 HD Textures 运行二十分钟：全速，声音无中断；同一套件早先的一次三十分钟测试有一次短暂中断，原因未找到。0.2.0 运行三十分钟：全速，声音无中断。在内存不足且同时进行其他工作的 MacBook Pro M1 上：11 次短暂中断"
 "The HD rooms are off until turned on; characters are unchanged, and small lettering on a few signs reads less well. No wide screen." = "高清场景默认关闭，需手动打开；角色没有变化，少数标牌上的小字不如原来清晰。不支持宽屏。"
+"Works on macOS: made by the launcher, 91 % of the textured draws of a race on the first track in HD, the ship shadows included; the lettering stays as on the disc" = "在 macOS 上可用：由启动器生成，第一条赛道的比赛中 91% 的贴图绘制为高清，包括飞船的影子；文字保持光盘原样"

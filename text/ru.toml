@@ -581,7 +581,6 @@
 "Hyperthrust" = "Гипертяга"
 "Rear view" = "Вид назад"
 "Memory card: settings saved, then loaded after a restart" = "Карта памяти: настройки сохранены и загружены после перезапуска"
-"Works on macOS: made by the launcher, 86.5 % of the textured draws of a race in HD; menu lettering stays as on the disc" = "Работает на macOS: создаются лаунчером, 86,5 % текстурированных фигур гонки в HD; надписи меню остаются как на диске"
 "Other tracks and modes, two players" = "Другие трассы и режимы, два игрока"
 "Stoneship, the first Age beyond the island" = "Стоуншип, первая Эпоха за пределами острова"
 "A script walked 27 views, saved there and loaded that save after a restart (English, macOS kit, Apple M6, HD Views on). No puzzle of the Age is solved" = "Скрипт прошёл 27 видов, сохранился там и загрузил сохранение после перезапуска (английский, комплект macOS, Apple M6, HD Views включён). Ни одна загадка Эпохи не решена"
@@ -784,3 +783,4 @@
 "A long run without a stop" = "Долгая игра без остановки"
 "Random buttons from new games on a Mac mini M4 (stand-in sound device). Twenty minutes with 0.3.0 and HD Textures on: full speed, no sound gap; an earlier thirty-minute run of the same kit had one short gap, cause not found. Thirty minutes with 0.2.0: full speed, no sound gap. On a MacBook Pro M1 short of memory during other work: 11 short gaps" = "Случайные кнопки с начала новой игры на Mac mini M4 (имитация звукового устройства). Двадцать минут с 0.3.0 и включённым HD Textures: полная скорость, без пропусков звука; в более раннем тридцатиминутном прогоне того же набора был один короткий пропуск, причина не найдена. Тридцать минут с 0.2.0: полная скорость, без пропусков. На MacBook Pro M1 при нехватке памяти во время другой работы: 11 коротких пропусков"
 "The HD rooms are off until turned on; characters are unchanged, and small lettering on a few signs reads less well. No wide screen." = "HD-комнаты выключены, пока их не включат; персонажи не изменились, а мелкие надписи на некоторых вывесках читаются хуже. Без широкого экрана."
+"Works on macOS: made by the launcher, 91 % of the textured draws of a race on the first track in HD, the ship shadows included; the lettering stays as on the disc" = "Работает на macOS: создаются программой запуска, 91 % текстурированных фигур в гонке на первой трассе в HD, включая тени кораблей; надписи остаются как на диске"

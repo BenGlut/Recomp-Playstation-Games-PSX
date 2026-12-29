@@ -581,7 +581,6 @@
 "Hyperthrust" = "Hyperschub"
 "Rear view" = "Rückansicht"
 "Memory card: settings saved, then loaded after a restart" = "Memory Card: Einstellungen gespeichert und nach einem Neustart wieder geladen"
-"Works on macOS: made by the launcher, 86.5 % of the textured draws of a race in HD; menu lettering stays as on the disc" = "Funktioniert unter macOS: vom Launcher erstellt, 86,5 % der texturierten Zeichenvorgänge eines Rennens in HD; die Menüschrift bleibt wie auf der Disc"
 "Other tracks and modes, two players" = "Andere Strecken und Modi, zwei Spieler"
 "Stoneship, the first Age beyond the island" = "Stoneship, das erste Zeitalter jenseits der Insel"
 "A script walked 27 views, saved there and loaded that save after a restart (English, macOS kit, Apple M6, HD Views on). No puzzle of the Age is solved" = "Ein Skript ging durch 27 Ansichten, speicherte dort und lud den Stand nach einem Neustart (Englisch, macOS-Kit, Apple M6, HD Views an). Kein Rätsel des Zeitalters ist gelöst"
@@ -784,3 +783,4 @@
 "A long run without a stop" = "Ein langer Lauf ohne Unterbrechung"
 "Random buttons from new games on a Mac mini M4 (stand-in sound device). Twenty minutes with 0.3.0 and HD Textures on: full speed, no sound gap; an earlier thirty-minute run of the same kit had one short gap, cause not found. Thirty minutes with 0.2.0: full speed, no sound gap. On a MacBook Pro M1 short of memory during other work: 11 short gaps" = "Zufällige Tasten ab neuen Spielen auf einem Mac mini M4 (simulierte Tonausgabe). Zwanzig Minuten mit 0.3.0 und eingeschaltetem HD Textures: volle Geschwindigkeit, keine Tonlücke; ein früherer Lauf von dreißig Minuten mit demselben Kit hatte eine kurze Lücke, Ursache nicht gefunden. Dreißig Minuten mit 0.2.0: volle Geschwindigkeit, keine Tonlücke. Auf einem MacBook Pro M1 mit knappem Speicher während anderer Arbeiten: 11 kurze Lücken"
 "The HD rooms are off until turned on; characters are unchanged, and small lettering on a few signs reads less well. No wide screen." = "Die HD-Räume sind aus, bis man sie einschaltet; die Figuren sind unverändert, und kleine Schrift auf einigen Schildern ist schlechter lesbar. Kein Breitbild."
+"Works on macOS: made by the launcher, 91 % of the textured draws of a race on the first track in HD, the ship shadows included; the lettering stays as on the disc" = "Funktioniert unter macOS: vom Launcher erstellt, 91 % der texturierten Zeichnungen eines Rennens auf der ersten Strecke in HD, einschließlich der Schatten der Gleiter; die Schrift bleibt wie auf der Disc"

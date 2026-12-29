@@ -581,7 +581,6 @@
 "Hyperthrust" = "Hiperimpulso"
 "Rear view" = "Vista traseira"
 "Memory card: settings saved, then loaded after a restart" = "Cartão de memória: configurações salvas e carregadas após reiniciar"
-"Works on macOS: made by the launcher, 86.5 % of the textured draws of a race in HD; menu lettering stays as on the disc" = "Funciona no macOS: criadas pelo launcher, 86,5 % dos desenhos com textura de uma corrida em HD; as letras dos menus ficam como no disco"
 "Other tracks and modes, two players" = "Outras pistas e modos, dois jogadores"
 "Stoneship, the first Age beyond the island" = "Stoneship, a primeira Era para lá da ilha"
 "A script walked 27 views, saved there and loaded that save after a restart (English, macOS kit, Apple M6, HD Views on). No puzzle of the Age is solved" = "Um script percorreu 27 vistas, gravou aí e carregou essa gravação após reiniciar (inglês, kit macOS, Apple M6, HD Views ligado). Nenhum enigma da Era está resolvido"
@@ -784,3 +783,4 @@
 "A long run without a stop" = "Uma sessão longa sem parar"
 "Random buttons from new games on a Mac mini M4 (stand-in sound device). Twenty minutes with 0.3.0 and HD Textures on: full speed, no sound gap; an earlier thirty-minute run of the same kit had one short gap, cause not found. Thirty minutes with 0.2.0: full speed, no sound gap. On a MacBook Pro M1 short of memory during other work: 11 short gaps" = "Botões aleatórios a partir de novos jogos em um Mac mini M4 (saída de som simulada). Vinte minutos com a 0.3.0 e HD Textures ligado: velocidade total, nenhuma falha de som; um teste anterior de trinta minutos do mesmo kit teve uma falha curta, causa não encontrada. Trinta minutos com a 0.2.0: velocidade total, nenhuma falha. Em um MacBook Pro M1 com pouca memória durante outros trabalhos: 11 falhas curtas"
 "The HD rooms are off until turned on; characters are unchanged, and small lettering on a few signs reads less well. No wide screen." = "Os cenários HD ficam desligados até serem ligados; os personagens não mudam, e as letras pequenas de algumas placas ficam menos legíveis. Sem tela larga."
+"Works on macOS: made by the launcher, 91 % of the textured draws of a race on the first track in HD, the ship shadows included; the lettering stays as on the disc" = "Funciona no macOS: criadas pelo iniciador, 91 % dos desenhos com textura de uma corrida na primeira pista em HD, incluindo as sombras das naves; as letras ficam como no disco"

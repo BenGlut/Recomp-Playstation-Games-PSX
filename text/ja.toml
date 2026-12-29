@@ -581,7 +581,6 @@
 "Hyperthrust" = "ハイパースラスト"
 "Rear view" = "後方視点"
 "Memory card: settings saved, then loaded after a restart" = "メモリーカード：設定を保存し、再起動後に読み込み"
-"Works on macOS: made by the launcher, 86.5 % of the textured draws of a race in HD; menu lettering stays as on the disc" = "macOS で動作：ランチャーが作成し、レース中のテクスチャ描画の 86.5 % が HD。メニューの文字はディスクのまま"
 "Other tracks and modes, two players" = "その他のコースとモード、2 人プレイ"
 "Stoneship, the first Age beyond the island" = "Stoneship：島の外の最初の時代"
 "A script walked 27 views, saved there and loaded that save after a restart (English, macOS kit, Apple M6, HD Views on). No puzzle of the Age is solved" = "スクリプトが 27 の場面を歩き、そこでセーブし、再起動後にロード（英語、macOS キット、Apple M6、HD Views オン）。この時代の謎は未解決"
@@ -784,3 +783,4 @@
 "A long run without a stop" = "長時間の連続動作"
 "Random buttons from new games on a Mac mini M4 (stand-in sound device). Twenty minutes with 0.3.0 and HD Textures on: full speed, no sound gap; an earlier thirty-minute run of the same kit had one short gap, cause not found. Thirty minutes with 0.2.0: full speed, no sound gap. On a MacBook Pro M1 short of memory during other work: 11 short gaps" = "Mac mini M4で新しいゲームからランダムにボタン操作（擬似サウンド出力）。0.3.0でHD Texturesをオンにして20分：フルスピード、音切れなし。同じキットの以前の30分の実行では短い音切れが1回あり、原因は不明。0.2.0で30分：フルスピード、音切れなし。ほかの作業中でメモリ不足のMacBook Pro M1では短い音切れが11回"
 "The HD rooms are off until turned on; characters are unchanged, and small lettering on a few signs reads less well. No wide screen." = "HDの部屋はオンにするまでオフです。キャラクターは変わらず、一部の看板の小さな文字は読みにくくなります。ワイド画面はありません。"
+"Works on macOS: made by the launcher, 91 % of the textured draws of a race on the first track in HD, the ship shadows included; the lettering stays as on the disc" = "macOSで動作：ランチャーが作成し、最初のコースのレースではテクスチャ描画の91%がHD（機体の影を含む）。文字はディスクのまま"
