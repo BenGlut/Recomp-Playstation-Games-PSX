@@ -280,9 +280,10 @@ pics = [
 ]
 
 [re-volt]
-credit = "Captured from Re-Volt Recompiled 0.1.0 at 4x, played by a script"
+compare = true
+credit = "Captured from Re-Volt Recompiled 0.2.0 at 4x with the HD textures and without the console's dithering, played by a script; results, car and menu pictures from 0.1.0"
 pic = { name = "main", w = 960, h = 720, alt = "A radio-controlled car races along a street, past a parked red car" }
-video = { w = 1280, h = 720, s = 12 }
+video = { w = 1280, h = 720, s = 8 }
 pics = [
   { name = "start", w = 960, h = 720, alt = "The start line of the first track, in front of a house" },
   { name = "results", w = 960, h = 720, alt = "Second place, with the results of the race" },

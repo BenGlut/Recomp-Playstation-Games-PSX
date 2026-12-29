@@ -221,7 +221,6 @@ repo = "BenGlut/ReVoltRecomp"
 branch = "main"
 accent = "#b3400e"
 accent_dark = "#ffb07a"
-off_home = true
 
 [[game]]
 id = "tomb-raider-5"
