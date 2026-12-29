@@ -4,7 +4,7 @@
 <div class="screen"><img src="{{ printf "img/%s/poster.jpg" $g.id | relURL }}" width="1280" height="720" alt="{{ partial "gt.html" $g.pic.alt | plainify }}" fetchpriority="high"></div>
 {{- else -}}
 <div class="screen{{ if $g.flat }} flat{{ end }}" data-stage>
-  <video muted playsinline preload="none" poster="{{ printf "img/%s/poster.jpg" $g.id | relURL }}" width="1280" height="720" aria-label="{{ $g.original }}"></video>
+  <video muted playsinline preload="none" poster="{{ printf "img/%s/poster.jpg" $g.id | relURL }}" width="1280" height="720" aria-label="{{ (partial "gname.html" $g) }}"></video>
   <canvas width="1280" height="720" data-dots="{{ or $g.dots 320 }}" aria-hidden="true"></canvas>
   <input type="range" min="0" max="100" value="58" step="any" aria-label="{{ T "stage_slide" }}" hidden>
   <span class="cap a" aria-hidden="true">{{ T "stage_left" }}</span><span class="cap b" aria-hidden="true">{{ with $g.soon }}{{ T "stage_soon" (dict "v" .) }}{{ else }}{{ T "stage_right" }}{{ end }}</span>

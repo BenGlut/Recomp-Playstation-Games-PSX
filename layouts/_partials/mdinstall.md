@@ -11,7 +11,7 @@
 
 {{ with index $g.live.assets $os }}{{ .url }} ({{ T "unit_mb" (dict "n" .size) }})
 
-{{ end }}{{ T "i_s1_text" (dict "folder" $g.original) }}
+{{ end }}{{ T "i_s1_text" (dict "folder" (partial "gname.html" $g)) }}
 
 ## 2. {{ T "i_s2" }}
 

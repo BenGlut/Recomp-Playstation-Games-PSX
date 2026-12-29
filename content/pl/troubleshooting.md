@@ -1,5 +1,5 @@
 ---
-source_sha: "ad8da66da214"
+source_sha: "3f54c3564e07"
 title: "Pomoc"
 description: "Rozwiązania typowych problemów z tymi portami gier z PS1: uszkodzona aplikacja w macOS, odrzucona płyta, przerwane budowanie, brak muzyki, brak tekstur HD albo zapisów."
 weight: 4
@@ -24,7 +24,7 @@ Gra odczytuje stamtąd obraz twojej płyty. Kliknij **Pozwól** (Allow).
 
 - Wybierz plik `.cue`, a nie `.bin`.
 - Trzymaj plik `.cue` i wszystkie pliki `.bin` w tym samym folderze, z oryginalnymi nazwami.
-- Sprawdź numer seryjny: działa tylko wersja europejska. Wersje sprzedawane w Ameryce i Japonii to inne programy.
+- Sprawdź numer seryjny: musi być taki jak na stronie gry. Inne wydanie to inny program.
 - Grand Theft Auto potrzebuje swoich jedenastu plików `.bin` i nie przyjmuje pliku `.chd`.
 
 ## Budowanie

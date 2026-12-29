@@ -10,6 +10,13 @@
 {{ range slice "macos" "windows" "linux" }}{{ $os := . }}- {{ partial "osname.html" . }}: {{ T (printf "sys_%s" (index $g.systems .)) }}{{ with site.GetPage (printf "/games/%s/install/%s" $g.id .) }}, [{{ T "cta_install" }}]({{ .Permalink }}){{ end }}
 {{ end }}- {{ T "g_repo" }}: https://github.com/{{ $g.repo }}
 
+## {{ T "g_play" }}
+
+1. {{ T "i_s2_text" (dict "serial" $g.serial "image" (partial "image.html" $g)) }}
+2. {{ T "p_pick" }}
+3. {{ T "i_s4_disc" }}
+4. {{ T "p_pad" }} {{ T "p_keys" }}
+
 ## {{ T "g_adds" }}
 {{ range $g.adds }}
 - {{ partial "gt.html" .text | plainify }}{{ end }}

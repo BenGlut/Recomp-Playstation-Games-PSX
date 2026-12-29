@@ -8,7 +8,7 @@
   <div role="group" aria-label="{{ T "hdp_l_zoom" }}" class="mag">{{ partial "icon.html" "zoom" }}{{ range slice 1 2 4 }}<button type="button" aria-pressed="{{ eq . 1 }}" data-zoom="{{ . }}"><bdi>{{ . }}×</bdi></button>{{ end }}</div>
 </div>
 <div class="screen cmp" data-compare="{{ printf "video/hd-%s.mp4" $g.id | relURL }}" data-lines="{{ partial "hdlines.html" $g }}" data-speed="{{ partial "hdspeed.html" $g }}">
-  <img src="{{ printf "img/site/hd-%s.jpg" $g.id | relURL }}" width="1280" height="720" alt="{{ T "x_hd_alt" (dict "name" $g.original) }}"{{ if eq page.Layout "hd" }} fetchpriority="high"{{ else }} loading="lazy"{{ end }}>
+  <img src="{{ printf "img/site/hd-%s.jpg" $g.id | relURL }}" width="1280" height="720" alt="{{ T "x_hd_alt" (dict "name" (partial "gname.html" $g)) }}"{{ if eq page.Layout "hd" }} fetchpriority="high"{{ else }} loading="lazy"{{ end }}>
   <canvas width="960" height="540" aria-hidden="true"></canvas><canvas width="960" height="540" aria-hidden="true"></canvas>
   <input type="range" min="0" max="100" value="50" step="any" aria-label="{{ T "stage_slide" }}" hidden>
   <span class="cap a" aria-hidden="true">{{ T "stage_left" }}</span><span class="cap b" aria-hidden="true">{{ partial "hdcap.html" $g }}</span>

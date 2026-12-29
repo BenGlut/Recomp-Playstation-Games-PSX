@@ -51,18 +51,18 @@ button{font:inherit;color:inherit;background:none;border:1px solid var(--line);c
 .offer{background:var(--card);border-block-end:1px solid var(--line)}
 .offer p{margin:0;padding:.6rem var(--in)}
 /* buttons: corners cut by one pixel step */
-.btn,.game .os a{--b:var(--fg);--f:var(--bg);--px:3px;display:inline-flex;align-items:center;justify-content:center;min-block-size:46px;padding:.4rem 1.15rem;margin:var(--px);border:0;background:var(--f);color:var(--fg);text-decoration:none;font-weight:650;box-shadow:0 calc(var(--px)*-1) 0 0 var(--b),0 var(--px) 0 0 var(--b),calc(var(--px)*-1) 0 0 0 var(--b),var(--px) 0 0 0 var(--b);transition:background .15s,color .15s}
-.btn:hover,.game .os a:hover{--f:var(--fg);color:var(--bg)}
-.btn.main,.btn.mine,.game .os .mine{--b:var(--acc);--f:var(--acc);color:var(--on)}
-.btn.main:hover,.btn.mine:hover,.game .os .mine:hover{--b:var(--fg);--f:var(--fg);color:var(--bg)}
+.btn,.gh{--b:var(--fg);--f:var(--bg);--px:3px;display:inline-flex;align-items:center;justify-content:center;min-block-size:46px;padding:.4rem 1.15rem;margin:var(--px);border:0;background:var(--f);color:var(--fg);text-decoration:none;font-weight:650;box-shadow:0 calc(var(--px)*-1) 0 0 var(--b),0 var(--px) 0 0 var(--b),calc(var(--px)*-1) 0 0 0 var(--b),var(--px) 0 0 0 var(--b);transition:background .15s,color .15s}
+.btn:hover,.gh:hover{--f:var(--fg);color:var(--bg)}
+.btn.main,.btn.mine{--b:var(--acc);--f:var(--acc);color:var(--on)}
+.btn.main:hover,.btn.mine:hover{--b:var(--fg);--f:var(--fg);color:var(--bg)}
 .btn.main{padding-inline:1.7rem;min-block-size:54px;font-size:1.08rem}
-.btn:active,.game .os a:active{transform:translateY(2px)}
-.btn:focus-visible,.game .os a:focus-visible{outline-offset:7px}
+.btn:active,.gh:active{transform:translateY(2px)}
+.btn:focus-visible,.gh:focus-visible{outline-offset:7px}
 .os{gap:.6rem}
 /* icons: one drawing for one idea, the word stays for screen readers and on hover */
 .i{flex:none;inline-size:1.35em;block-size:1.35em;vertical-align:-.3em}
 .btn{gap:.6rem}
-.btn.sq,.game .os a{inline-size:50px;min-block-size:50px;padding:0}
+.btn.sq,.gh{inline-size:50px;min-block-size:50px;padding:0}
 .btn.sq .i{inline-size:26px;block-size:26px}
 .logos{display:flex;flex-wrap:wrap;gap:.6rem;margin:.9rem 0 0}
 .ic{display:inline-flex;align-items:center;gap:.6rem}
@@ -119,12 +119,14 @@ button{font:inherit;color:inherit;background:none;border:1px solid var(--line);c
 .reel{flex-wrap:nowrap;gap:.9rem;overflow-x:auto;overscroll-behavior-x:contain;scroll-snap-type:x proximity;scroll-padding-inline:var(--in);scrollbar-width:none;padding:1rem var(--in) 1.1rem}
 .reel::-webkit-scrollbar{display:none}
 .reel li{flex:none;inline-size:9.25rem;scroll-snap-align:start}
-.reel button{display:flex;flex-direction:column;align-items:stretch;justify-content:flex-start;inline-size:100%;block-size:100%;border:0;padding:0;text-align:start;font-size:.92rem;line-height:1.3;color:var(--mut)}
+.reel button{display:block;inline-size:100%;border:0;padding:0}
+.reel a{display:block;position:relative;border-block-start:4px solid var(--line);padding-block-start:.5rem;font-size:.92rem;line-height:1.3;color:var(--mut);text-decoration:none}
+.reel a:hover b{text-decoration:underline}
+.reel b::after{content:" \203A"}
 .reel img{display:block;inline-size:100%;block-size:auto;aspect-ratio:16/9;object-fit:cover;opacity:.62;transition:opacity .15s}
-.reel button span{display:block;position:relative;border-block-start:4px solid var(--line);padding-block-start:.5rem}
-.reel button span::before{content:"";position:absolute;inset-inline:0;inset-block-start:-4px;block-size:4px;background:var(--acc);transform:scaleX(var(--p,0));transform-origin:0 0}
+.reel a::before{content:"";position:absolute;inset-inline:0;inset-block-start:-4px;block-size:4px;background:var(--acc);transform:scaleX(var(--p,0));transform-origin:0 0}
 .reel b{font-weight:650}
-.reel button:hover,.reel [aria-current]{color:var(--fg)}
+.reel a:hover,.reel [aria-current]+a{color:var(--fg)}
 .reel button:hover img,.reel [aria-current] img{opacity:1}
 .reel [aria-current] img{outline:3px solid var(--acc);outline-offset:-3px}
 .reel button:focus-visible{outline-offset:3px}
@@ -132,7 +134,7 @@ button{font:inherit;color:inherit;background:none;border:1px solid var(--line);c
 .far{position:absolute;inset-block-start:1rem;z-index:5;inline-size:44px;block-size:5.2rem;padding:0;border:0;background:#0b0a0f url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 11 11'%3E%3Cpath fill='%23f1eff5' d='M4 2v7h1V8h1V7h1V6h1V5H7V4H6V3H5V2z'/%3E%3C/svg%3E") center/26px no-repeat}
 .far.next{inset-inline-end:0}.far.prev{inset-inline-start:0;transform:scaleX(-1)}
 @media (hover:none){.far{display:none}}
-@media (hover:hover){.reel{scroll-snap-type:none;cursor:grab;user-select:none;-webkit-user-select:none}.reel.pull,.reel.pull button{cursor:grabbing}}
+@media (hover:hover){.reel{scroll-snap-type:none;cursor:grab;user-select:none;-webkit-user-select:none}.reel.pull *{cursor:grabbing}}
 .own{background:var(--card);border-block-end:1px solid var(--line);padding-block:1.1rem}
 /* home: what the port adds */
 main>section.wrap{padding-block:clamp(4rem,8vw,7.5rem)}
@@ -200,14 +202,14 @@ main>section.wrap{padding-block:clamp(4rem,8vw,7.5rem)}
 /* the link of the title covers the picture too; the logos of a card are drawn here: written in each card, they made every new game heavy */
 .game{position:relative}
 .game h3 a::after{content:"";position:absolute;inset:0 0 auto;aspect-ratio:16/9}
-.game .os a::before,.game .tongue::before,.game .dl>span::before,.reel .n::before{content:"";flex:none;inline-size:26px;block-size:26px;background:currentColor;-webkit-mask:var(--ic) no-repeat 50%/contain;mask:var(--ic) no-repeat 50%/contain}
+.gh::before,.game .os [title]::before,.game .tongue::before,.game .dl>span::before,.reel .n::before{content:"";flex:none;inline-size:26px;block-size:26px;background:currentColor;-webkit-mask:var(--ic) no-repeat 50%/contain;mask:var(--ic) no-repeat 50%/contain}
 .game .tongue::before{inline-size:1.35em;block-size:1.35em;margin-block-start:.12em;background:var(--acc);--ic:url(../ic/language.svg)}
 .game .dl>span::before{inline-size:1.35em;block-size:1.35em;--ic:url(../ic/download.svg)}
-.game .os [href*="/macos/"]{--ic:url(../ic/macos.svg)}
-.game .os [href*="/windows/"]{--ic:url(../ic/windows.svg)}
-.game .os [href*="/linux/"]{--ic:url(../ic/linux.svg)}
-.game .gh{--ic:url(../ic/github.svg)}
-@media (forced-colors:active){.game .os a::before,.game .tongue::before,.game .dl>span::before,.reel .n::before{forced-color-adjust:none;background:CanvasText}}
+.game .macos{--ic:url(../ic/macos.svg)}
+.game .windows{--ic:url(../ic/windows.svg)}
+.game .linux{--ic:url(../ic/linux.svg)}
+.gh{--ic:url(../ic/github.svg)}
+@media (forced-colors:active){.gh::before,.game .os [title]::before,.game .tongue::before,.game .dl>span::before,.reel .n::before{forced-color-adjust:none;background:CanvasText}}
 .game h3{font-size:1.75rem}
 .lbl{color:var(--mut);margin-block-end:.5rem}
 /* downloads: the two-part badge of the READMEs */
@@ -267,7 +269,7 @@ main>section.wrap{padding-block:clamp(4rem,8vw,7.5rem)}
 .steps>li::before{content:counter(n);position:absolute;inset-block-start:0;inset-inline-start:0;inline-size:44px;block-size:44px;display:grid;place-items:center;background:var(--acc);color:var(--on);font:800 1.3rem/1 var(--mono);z-index:1}
 .steps>li::after{content:"";position:absolute;inset-block:0;inset-inline-start:20px;inline-size:4px;background:var(--line)}
 .steps>li:last-child::after{display:none}
-.steps h2{font-size:1.65rem;padding-block-start:.45rem;margin-block-end:1rem}
+.steps h2,.steps h3{font-size:1.65rem;padding-block-start:.45rem;margin-block-end:1rem}
 .win img{border:1px solid var(--line)}
 figure{margin:0 0 1.5rem}
 figcaption{color:var(--mut);font-size:.95rem;margin-block-start:.6rem}
@@ -352,5 +354,8 @@ footer{border-block-start:1px solid var(--line);padding:2.2rem var(--in) 3rem;co
 .plate .s-starts .i:nth-of-type(2){color:#5fce93}
 .ran{display:flex;gap:.6rem;align-items:start}
 .ran .i{flex:none;color:#5fce93;margin-block-start:.25em}
-.game .os a{position:relative}
-.game .os .ok::after{content:"";position:absolute;inset:auto 3px 3px auto;inline-size:13px;block-size:8px;border:solid #5fce93;border-width:0 0 3px 3px;transform:rotate(-45deg);transform-origin:60% 40%}
+.game .os{align-items:center;gap:.9rem}.game .os [title]{position:relative}.game .os li::before{display:block}
+.game .os .ok::after{content:"";position:absolute;inset:auto -5px -3px auto;inline-size:13px;block-size:8px;border:solid #5fce93;border-width:0 0 3px 3px;transform:rotate(-45deg);transform-origin:60% 40%}
+.now small{font-size:.8rem;opacity:.9}
+.aka{margin:.3rem 0 0;font-size:1.1rem;color:var(--mut)}
+.games{scroll-margin-top:5rem}

@@ -1,5 +1,5 @@
 ---
-source_sha: "ad8da66da214"
+source_sha: "3f54c3564e07"
 title: "Ayuda"
 description: "Soluciones a los problemas habituales de estos ports de PS1: app dañada en macOS, disco rechazado, la construcción se detiene, no hay música, faltan texturas HD o partidas."
 weight: 4
@@ -24,7 +24,7 @@ El juego lee ahí la imagen de tu disco. Haz clic en **Permitir**.
 
 - Elige el archivo `.cue`, no el `.bin`.
 - Guarda el `.cue` y todos los `.bin` en la misma carpeta, con sus nombres originales.
-- Comprueba el número de serie: solo funciona la versión europea. Las versiones vendidas en América y en Japón son programas distintos.
+- Comprueba el número de serie: debe ser el que indica la página del juego. Otra edición es un programa distinto.
 - Grand Theft Auto necesita sus once archivos `.bin` y no admite un `.chd`.
 
 ## La construcción

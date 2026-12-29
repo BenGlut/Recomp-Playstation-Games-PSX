@@ -170,6 +170,7 @@ off_home = true
 
 [[game]]
 id = "broken-sword"
+fr = "Les Chevaliers de Baphomet"
 linux = "starts"
 repo = "BenGlut/BrokenSwordRecomp"
 branch = "main"
@@ -197,6 +198,7 @@ off_home = true
 
 [[game]]
 id = "tomb-raider-5"
+fr = "Tomb Raider : Sur les traces de Lara Croft"
 linux = "starts"
 repo = "BenGlut/TombRaider5Recomp"
 branch = "main"

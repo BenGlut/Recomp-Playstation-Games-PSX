@@ -23,7 +23,7 @@
 <meta property="og:url" content="{{ .Permalink }}">
 {{ $loc := dict "en" "en_US" "fr" "fr_FR" "de" "de_DE" "es" "es_ES" "it" "it_IT" "pt" "pt_BR" "ru" "ru_RU" "zh" "zh_CN" "ja" "ja_JP" "pl" "pl_PL" -}}
 <meta property="og:locale" content="{{ index $loc site.Language.Name }}">
-{{ $card := printf "img/%s/card-%s.jpg" (or .Params.game "site") site.Language.Name | absURL }}{{ with .Params.card }}{{ $card = . | absURL }}{{ end }}{{ $what := T "site_name" }}{{ with .Params.game }}{{ $what = (index hugo.Data.games .).original }}{{ end -}}
+{{ $card := printf "img/%s/card-%s.jpg" (or .Params.game "site") site.Language.Name | absURL }}{{ with .Params.card }}{{ $card = . | absURL }}{{ end }}{{ $what := T "site_name" }}{{ with .Params.game }}{{ $what = (partial "gname.html" (index hugo.Data.games .)) }}{{ end -}}
 <meta property="og:image" content="{{ $card }}">
 <meta property="og:image:type" content="image/jpeg">
 <meta property="og:image:width" content="1200">

@@ -1,2 +1,2 @@
 {{ range partial "gamelist.html" . }}
-- [{{ .original }}]({{ partial "issues.html" . }}){{ end }}
+- [{{ (partial "gname.html" .) }}]({{ partial "issues.html" . }}){{ end }}

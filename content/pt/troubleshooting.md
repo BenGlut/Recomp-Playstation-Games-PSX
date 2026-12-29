@@ -1,5 +1,5 @@
 ---
-source_sha: "ad8da66da214"
+source_sha: "3f54c3564e07"
 title: "Ajuda"
 description: "Soluções para os problemas mais comuns destes ports de PS1: app danificado no macOS, disco recusado, a compilação para, não há música, faltam texturas HD ou saves."
 weight: 4
@@ -24,7 +24,7 @@ O jogo lê ali a imagem do seu disco. Clique em **Permitir**.
 
 - Escolha o arquivo `.cue`, não o `.bin`.
 - Deixe o `.cue` e todos os `.bin` na mesma pasta, com os nomes originais.
-- Confira o número de série: só a versão europeia funciona. As versões vendidas na América e no Japão são programas diferentes.
+- Confira o número de série: deve ser o que aparece na página do jogo. Outra edição é um programa diferente.
 - Grand Theft Auto precisa dos seus onze arquivos `.bin` e não aceita um `.chd`.
 
 ## A compilação

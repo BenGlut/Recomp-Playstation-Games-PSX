@@ -118,7 +118,7 @@
     if (solo) { v.loop = true; return; }
     // the strip of games: wider than the screen, it follows the game on show unless somebody is using it
     var strip = reel[0].closest('.reel'), prev = strip.parentNode.querySelector('.prev'), next = strip.parentNode.querySelector('.next');
-    var held = 0;
+    var held = 0, play = d.querySelector('.now');
     function to(left) { strip.scrollTo({ left: left, behavior: moving ? 'smooth' : 'auto' }); }
     function inView(x) {
       if (!picked && (strip.matches(':hover') || Date.now() < held)) return;
@@ -151,18 +151,18 @@
     });
     strip.addEventListener('scroll', ends, { passive: true }); addEventListener('resize', ends); ends();
     function show(n) {
-      reel[cur].removeAttribute('aria-current'); reel[cur].style.setProperty('--p', 0);
+      reel[cur].removeAttribute('aria-current'); reel[cur].parentNode.style.setProperty('--p', 0);
       cur = n; var x = reel[n];
       x.setAttribute('aria-current', 'true');
       dots(x.dataset.dots); cap.textContent = x.dataset.cap || says;
-      src = root + 'video/' + x.dataset.id; v.poster = root + 'img/' + x.dataset.id + '/poster.jpg'; v.setAttribute('aria-label', x.querySelector('b').textContent);
+      src = root + 'video/' + x.dataset.id; v.poster = root + 'img/' + x.dataset.id + '/poster.jpg'; var name = x.parentNode.querySelector('b').textContent; v.setAttribute('aria-label', name); play.href = x.nextSibling.href + '#play'; play.querySelector('small').textContent = name;
       box.closest('.hero').className = 'hero g-' + x.dataset.id; box.classList.toggle('flat', 'flat' in x.dataset);
       if (!moving) { v.removeAttribute('src'); delete v.dataset.now; v.load(); }
       still(v.poster); go(); inView(x); tune();
     }
     reel.forEach(function (x, n) { x.addEventListener('click', function () { picked = true; show(n); }); });
     v.addEventListener('ended', function () { if (picked) { v.currentTime = 0; go(); } else show((cur + 1) % reel.length); });
-    (function bar() { if (v.duration && !v.paused) reel[cur].style.setProperty('--p', v.currentTime / v.duration); requestAnimationFrame(bar); })();
+    (function bar() { if (v.duration && !v.paused) reel[cur].parentNode.style.setProperty('--p', v.currentTime / v.duration); requestAnimationFrame(bar); })();
   });
 
   // console or original textures on the left, HD on the right: both halves come from one picture of one slow clip, so they are always at the same
@@ -368,7 +368,7 @@
   });
   // mark the visitor's system
   var ua = navigator.userAgent, os = /Windows/.test(ua) ? 'windows' : /Mac/.test(ua) ? 'macos' : /Linux/.test(ua) && !/Android/.test(ua) ? 'linux' : '';
-  if (os) d.querySelectorAll('[data-os="' + os + '"],.game .os [href*="/' + os + '/"]').forEach(function (a) { a.classList.add('mine'); });
+  if (os) d.querySelectorAll('[data-os="' + os + '"]').forEach(function (a) { a.classList.add('mine'); });
   // copy a command
   if (navigator.clipboard) d.querySelectorAll('.cmd button').forEach(function (x) {
     var label = x.textContent;

@@ -1,0 +1,2 @@
+{{- /* the name of a game in the language of the page: a disc sold under a French title keeps that title on the French pages ("fr" in games.toml) */ -}}
+{{- $n := .original -}}{{- if and (eq site.Language.Name "fr") .fr -}}{{- $n = .fr -}}{{- end -}}{{- return $n -}}

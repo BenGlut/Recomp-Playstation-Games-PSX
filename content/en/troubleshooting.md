@@ -23,7 +23,7 @@ The game reads your disc image there. Click **Allow**.
 
 - Choose the `.cue` file, not the `.bin`.
 - Keep the `.cue` and every `.bin` in the same folder, with their original names.
-- Check the serial number: only the European version works. The versions sold in America and Japan are different programs.
+- Check the serial number: it must be the one on the page of the game. Another edition is a different program.
 - Grand Theft Auto needs its eleven `.bin` files, and does not accept a `.chd`.
 
 ## The build

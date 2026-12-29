@@ -6,7 +6,7 @@
 
 ## {{ T "games_title" }}
 {{ range partial "gamelist.html" . }}{{ $g := . }}{{ with site.GetPage (printf "/games/%s" .id) }}
-- [{{ $g.original }}]({{ (.OutputFormats.Get "markdown").Permalink }}): {{ partial "gt.html" $g.summary | plainify | htmlUnescape | safeHTML }} {{ $g.serial }}, {{ or $g.live.version (T "plate_soon") }}.{{ end }}{{ end }}
+- [{{ (partial "gname.html" $g) }}]({{ (.OutputFormats.Get "markdown").Permalink }}): {{ partial "gt.html" $g.summary | plainify | htmlUnescape | safeHTML }} {{ $g.serial }}, {{ or $g.live.version (T "plate_soon") }}.{{ end }}{{ end }}
 
 ## {{ T "nav_start" }}
 {{ range site.RegularPages }}{{ if not .Params.game }}
@@ -17,7 +17,7 @@
 - [{{ $m.title }}]({{ (.OutputFormats.Get "markdown").Permalink }}){{ end }}{{ end }}
 
 ## {{ T "faq_title" }}
-{{ $d := slice }}{{ range partial "gamelist.html" . }}{{ $d = $d | append (printf "%s (%s)" .original .serial) }}{{ end }}{{ range seq 6 }}
+{{ $d := slice }}{{ range partial "gamelist.html" . }}{{ $d = $d | append (printf "%s (%s)" (partial "gname.html" .) .serial) }}{{ end }}{{ range seq 6 }}
 - {{ T (printf "faq_%d_q" .) }} {{ T (printf "faq_%d" .) (dict "discs" (delimit $d ", ")) }}{{ end }}
 
 ## Optional

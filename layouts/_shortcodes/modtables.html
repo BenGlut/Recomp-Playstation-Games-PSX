@@ -1,1 +1,1 @@
-{{ range partial "gamelist.html" . }}{{ if .mods }}<h3 id="{{ .id }}">{{ .original }}</h3>{{ partial "mods.html" . }}{{ end }}{{ end }}
+{{ range partial "gamelist.html" . }}{{ if .mods }}<h3 id="{{ .id }}">{{ (partial "gname.html" .) }}</h3>{{ partial "mods.html" . }}{{ end }}{{ end }}

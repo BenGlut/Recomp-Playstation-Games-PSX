@@ -1,5 +1,5 @@
 ---
-source_sha: "ad8da66da214"
+source_sha: "3f54c3564e07"
 title: "Aide"
 description: "Les solutions aux problèmes de ces portages PS1 : app « endommagée » sur macOS, disque refusé, construction arrêtée, pas de musique, textures HD ou sauvegardes absentes."
 weight: 4
@@ -24,7 +24,7 @@ Le jeu y lit l'image de votre disque. Cliquez sur **Autoriser**.
 
 - Choisissez le fichier `.cue`, pas le `.bin`.
 - Gardez le `.cue` et tous les `.bin` dans le même dossier, avec leurs noms d'origine.
-- Vérifiez le numéro de série : seule la version européenne fonctionne. Les versions vendues en Amérique et au Japon sont des programmes différents.
+- Vérifiez la référence : ce doit être celle qu'indique la page du jeu. Une autre édition est un programme différent.
 - Grand Theft Auto a besoin de ses onze fichiers `.bin`, et n'accepte pas de `.chd`.
 
 ## La construction

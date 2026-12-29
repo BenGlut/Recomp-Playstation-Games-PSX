@@ -129,14 +129,14 @@ def main():
             print('::warning::%s: release API failed (%s), using the facts of the live site' % (c['id'], e))
             previous = previous or get(SITE + '/data/games.json')
             g['live'] = previous['games'][c['id']]['live']
-        g.update(repo=c['repo'], cover=cover(c), off_home=c.get('off_home', False), **pics[c['id']])   # off_home is said in games.toml only: the same key in pictures.toml stops the build
+        g.update(repo=c['repo'], fr=c.get('fr', ''), cover=cover(c), off_home=c.get('off_home', False), **pics[c['id']])   # off_home is said in games.toml only: the same key in pictures.toml stops the build
         for s in SYSTEMS:                                          # games.toml says what Master Recomp saw itself on a machine; the higher of the two states is shown
             g['systems'][s] = max(g['systems'][s], c.get(s, 'untested'), key=RANK.index)
         for k in OPTIONAL:
             g.setdefault(k, [])
         games[c['id']] = g
     now = datetime.datetime.now(datetime.timezone.utc).strftime('%Y-%m-%dT%H:%M:%SZ')
-    rel = sorted(({'game': g['original'], **r} for g in games.values() for r in g['live']['releases']), key=lambda r: r['date'], reverse=True)
+    rel = sorted(({'game': g['original'], 'id': g['id'], **r} for g in games.values() for r in g['live']['releases']), key=lambda r: r['date'], reverse=True)
     try:
         up = upstream()
     except (urllib.error.URLError, TimeoutError, KeyError) as e:
@@ -157,19 +157,20 @@ def main():
         for i, c in enumerate(conf):
             base = ROOT / 'content' / l / 'games' / c['id']
             (base / 'install').mkdir(parents=True, exist_ok=True)
-            g = games[c['id']]
+            g = games[c['id']]; name = l == 'fr' and g['fr'] or g['original']
             (base / 'index.md').unlink(missing_ok=True)
-            (base / '_index.md').write_text('---\ntitle: "%s"\ngame: %s\nlayout: game\nweight: %d\n%s---\n' % (g['original'], c['id'], i + 1, 'aliases: ["%s"]\n' % c['was'] if 'was' in c else ''))
-            (base / 'install' / '_index.md').write_text('---\ntitle: "%s"\nbuild:\n  render: never\n  list: never\n---\n' % g['original'])
+            (base / '_index.md').write_text('---\ntitle: "%s"\ngame: %s\nlayout: game\nweight: %d\n%s---\n' % (name, c['id'], i + 1, 'aliases: ["%s"]\n' % c['was'] if 'was' in c else ''))
+            (base / 'install' / '_index.md').write_text('---\ntitle: "%s"\nbuild:\n  render: never\n  list: never\n---\n' % name)
             for n, s in enumerate(SYSTEMS):
-                (base / 'install' / (s + '.md')).write_text('---\ntitle: "%s, %s"\ngame: %s\nos: %s\nlayout: install\nweight: %d\n%s---\n' % (g['original'], s, c['id'], s, i * 10 + n + 20, 'aliases: ["../../%s/install/%s"]\n' % (c['was'], s) if 'was' in c else ''))
+                (base / 'install' / (s + '.md')).write_text('---\ntitle: "%s, %s"\ngame: %s\nos: %s\nlayout: install\nweight: %d\n%s---\n' % (name, s, c['id'], s, i * 10 + n + 20, 'aliases: ["../../%s/install/%s"]\n' % (c['was'], s) if 'was' in c else ''))
         (ROOT / 'content' / l / 'games' / '_index.md').write_text('---\ntitle: "%s"\nbuild:\n  render: never\n  list: never\n---\n' % t['nav_games'])
     write(ROOT / 'data/offers.json', offers)
     write(ROOT / 'data/text.json', text)
     # dark is the default of the site; the light accents only count when the visitor chose light
-    css = ''.join('.g-%s{--acc:%s;--on:#0b0a0f}' % (c['id'], c['accent_dark']) for c in conf)
-    css += ''.join(':root[data-theme=light] .g-%s{--acc:%s;--on:#fff}' % (c['id'], c['accent']) for c in conf)
-    css += ''.join(':root[data-theme=light] .hero.g-%s,:root[data-theme=light] .reel .g-%s{--acc:%s;--on:#0b0a0f}' % (c['id'], c['id'], c['accent_dark']) for c in conf)
+    g = lambda s: ','.join('%s[class%s"%sg-"]' % (s, a, b) for a, b in (('^=', ''), ('*=', ' ')))
+    light = ':root[data-theme=light] '
+    css = ''.join('.g-%s{--d:%s;--l:%s}' % (c['id'], c['accent_dark'], c['accent']) for c in conf)
+    css += '%s{--acc:var(--d);--on:#0b0a0f}%s{--acc:var(--l);--on:#fff}%s,%s{--acc:var(--d);--on:#0b0a0f}' % (g(''), g(light), g(light + '.hero'), g(light + '.reel '))
     (ROOT / 'assets/css').mkdir(parents=True, exist_ok=True)
     (ROOT / 'assets/css/accents.css').write_text(css + '\n')
 

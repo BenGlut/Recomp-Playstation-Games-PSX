@@ -2,8 +2,8 @@
 {{ $g := index hugo.Data.games .Params.game }}{{ $os := .Params.os }}{{ $osn := partial "osname.html" $os }}
 {{ $exe := index $g.exe $os }}{{ $issues := partial "issues.html" $g }}{{ $asset := index $g.live.assets $os }}
 <article class="prose install g-{{ $g.id }}">
-<p class="up"><a href="{{ (site.GetPage (printf "/games/%s" $g.id)).RelPermalink }}">{{ $g.original }}</a></p>
-<h1>{{ T "i_title" (dict "original" $g.original "os" $osn) }}</h1>
+<p class="up"><a href="{{ (site.GetPage (printf "/games/%s" $g.id)).RelPermalink }}">{{ (partial "gname.html" $g) }}</a></p>
+<h1>{{ T "i_title" (dict "original" (partial "gname.html" $g) "os" $osn) }}</h1>
 <p class="lead">{{ T "i_time" }}</p>
 {{ if eq (index $g.systems $os) "built" }}<p class="warn">{{ T "i_warn" (dict "os" $osn "issues" $issues) | markdownify }}</p>{{ end }}
 {{ if eq (index $g.systems $os) "starts" }}<p class="warn">{{ T "i_note_starts" (dict "issues" $issues) | markdownify }}</p>{{ end }}
@@ -13,7 +13,7 @@
 <ol class="steps">
 <li id="download"><h2 class="ic">{{ partial "icon.html" "download" }}{{ T "i_s1" }}</h2>
   {{ with $asset }}<p><a class="btn main" href="{{ .url }}">{{ partial "icon.html" $os }}{{ T "i_s1_button" (dict "os" $osn) }}</a></p><p class="tag"><bdi>{{ .name }}</bdi> · <bdi>{{ T "unit_mb" (dict "n" .size) }}</bdi></p>{{ else }}<p>{{ T "i_s1_none" (dict "repo" (printf "https://github.com/%s" $g.repo)) | markdownify }}</p>{{ end }}
-  <p>{{ T "i_s1_text" (dict "folder" $g.original) | markdownify }}</p>
+  <p>{{ T "i_s1_text" (dict "folder" (partial "gname.html" $g)) | markdownify }}</p>
   <p class="see"><strong>{{ T "i_see" }}</strong> {{ T "i_s1_see" (dict "exe" $exe) | markdownify }}</p></li>
 <li id="disc"><h2 class="ic">{{ partial "icon.html" "disc" }}{{ T "i_s2" }}</h2>
   {{ with $g.image.warning }}<p class="warn">{{ partial "gt.html" . }}</p>{{ end }}

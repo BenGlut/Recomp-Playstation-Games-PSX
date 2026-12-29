@@ -1,5 +1,5 @@
 ---
-source_sha: "ad8da66da214"
+source_sha: "3f54c3564e07"
 title: "Aiuto"
 description: "Soluzioni ai problemi più comuni di questi port PS1: app danneggiata su macOS, disco rifiutato, compilazione che si ferma, niente musica, texture HD o salvataggi mancanti."
 weight: 4
@@ -24,7 +24,7 @@ Il programma non è firmato da Microsoft. Fai clic su **Ulteriori informazioni**
 
 - Scegli il file `.cue`, non il `.bin`.
 - Tieni il `.cue` e tutti i `.bin` nella stessa cartella, con i nomi originali.
-- Controlla il numero di serie: funziona solo la versione europea. Le versioni vendute in America e in Giappone sono programmi diversi.
+- Controlla il numero di serie: deve essere quello indicato nella pagina del gioco. Un'altra edizione è un programma diverso.
 - Grand Theft Auto ha bisogno di tutti i suoi undici file `.bin` e non accetta un `.chd`.
 
 ## La costruzione

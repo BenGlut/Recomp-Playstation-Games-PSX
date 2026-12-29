@@ -1,7 +1,7 @@
 <header class="top">
   <a class="brand" href="{{ site.Home.RelPermalink }}"><svg viewBox="0 0 32 32" width="28" height="28" aria-hidden="true"><circle cx="16" cy="16" r="14.5" fill="none" stroke="currentColor" stroke-width="2"/><circle cx="16" cy="16" r="4.5" fill="none" stroke="currentColor" stroke-width="2"/><path d="M16 5.5a10.5 10.5 0 0 1 10.5 10.5" fill="none" stroke="currentColor" stroke-width="2"/></svg><span>{{ T "site_name" }}</span></a>
   <nav aria-label="{{ T "nav_menu" }}">
-    <ul>
+    <ul><li><a href="{{ site.Home.RelPermalink }}#games">{{ T "nav_games" }}</a></li>
     {{- range slice (slice "nav_start" "/get-started") (slice "nav_hd" "/hd-textures") (slice "nav_mods" "/mods") (slice "nav_help" "/troubleshooting") }}
       {{- $k := index . 0 }}{{ with site.GetPage (index . 1) }}<li><a href="{{ .RelPermalink }}"{{ if eq . $ }} aria-current="page"{{ end }}>{{ T $k }}</a></li>{{ end }}
     {{- end }}

@@ -1,6 +1,6 @@
 {{- /* which game has what, from the facts of each game; the switch in the launcher is the same everywhere: the page says it once, a game says it only when it has another way */ -}}
 <div class="hdgames">{{ range partial "gamelist.html" . }}{{ $g := . }}{{ $page := site.GetPage (printf "/games/%s" .id) }}
-{{ if ne .hd.method "none" }}<article class="hdgame g-{{ .id }}"><span class="badge">{{ if .hd.ai_pass }}DualPass HD{{ else }}{{ T "hd_one_pass" }}{{ end }}</span><h3><a href="{{ $page.RelPermalink }}">{{ .original }}</a></h3>
+{{ if ne .hd.method "none" }}<article class="hdgame g-{{ .id }}"><span class="badge">{{ if .hd.ai_pass }}DualPass HD{{ else }}{{ T "hd_one_pass" }}{{ end }}</span><h3><a href="{{ $page.RelPermalink }}">{{ (partial "gname.html" .) }}</a></h3>
 <ul>{{ if ne .hd.method "switch" }}<li>{{ partial "icon.html" "command" }}<span>{{ T (printf "hd_%s" .hd.method) }}</span></li>{{ end }}<li>{{ partial "icon.html" "built" }}<span><span class="vh">{{ T "col_time" }}: </span>{{ partial "gt.html" .hd.time }}</span></li>{{ with .hd.size }}<li>{{ partial "icon.html" "size" }}<span><span class="vh">{{ T "col_size" }}: </span>{{ partial "gt.html" . }}</span></li>{{ end }}</ul>
-<p class="more"><a href="{{ $page.RelPermalink }}#hd">{{ T "hdp_g_link" (dict "name" .original) }}</a></p></article>{{ end }}{{ end }}
+<p class="more"><a href="{{ $page.RelPermalink }}#hd">{{ T "hdp_g_link" (dict "name" (partial "gname.html" .)) }}</a></p></article>{{ end }}{{ end }}
 </div>

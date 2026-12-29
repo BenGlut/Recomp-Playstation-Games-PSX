@@ -1,5 +1,5 @@
 ---
-source_sha: "ad8da66da214"
+source_sha: "3f54c3564e07"
 title: "Hilfe"
 description: "Lösungen für häufige Probleme mit diesen PS1-Portierungen: beschädigte App unter macOS, abgelehnte Disc, abgebrochener Bau, keine Musik, fehlende HD-Texturen oder Spielstände."
 weight: 4
@@ -24,7 +24,7 @@ Das Spiel liest dort Ihr Disc-Abbild. Klicken Sie auf **Erlauben**.
 
 - Wählen Sie die `.cue`-Datei, nicht die `.bin`-Datei.
 - Lassen Sie die `.cue`-Datei und alle `.bin`-Dateien im selben Ordner und behalten Sie ihre ursprünglichen Namen bei.
-- Prüfen Sie die Seriennummer: Nur die europäische Version funktioniert. Die in Amerika und Japan verkauften Versionen sind andere Programme.
+- Prüfen Sie die Seriennummer: Es muss die auf der Seite des Spiels sein. Eine andere Ausgabe ist ein anderes Programm.
 - Grand Theft Auto braucht alle elf `.bin`-Dateien und akzeptiert keine `.chd`-Datei.
 
 ## Das Bauen

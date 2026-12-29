@@ -1,0 +1,7 @@
+{{- /* how to play, in four steps; the page of each system says every detail */ -}}
+<h2 id="play">{{ T "g_play" }}</h2><ol class="steps">
+<li><h3>{{ T "i_s2" }}</h3>{{ partial "need.html" . }}<p>{{ T "i_s2_text" (dict "serial" .serial "image" (partial "image.html" .)) | markdownify }}</p></li>
+<li><h3>{{ T "i_s1" }}</h3><p>{{ T "p_pick" }}</p>{{ partial "osbuttons.html" . }}</li>
+<li><h3>{{ T "i_s4" }}</h3><ul><li>{{ T "i_s4_disc" | markdownify }}</li><li>{{ if .build.time }}{{ T "i_s4_go" (dict "time" (partial "gt.html" .build.time | plainify)) | markdownify }}{{ else }}{{ T "i_s4_go_nt" | markdownify }}{{ end }}</li><li>{{ T "i_s4_after" (dict "button" (delimit .after_build "**, **")) | markdownify }}</li></ul></li>
+<li><h3>{{ T "p_go" }}</h3><p>{{ T "p_pad" }}</p><p>{{ T "p_keys" | markdownify }}</p>{{ if .controls }}<p><a href="#controls">{{ T "g_controls" }}</a></p>{{ end }}<p>{{ T "i_saves" (dict "saves" .saves) | markdownify }}</p></li>
+</ol>
