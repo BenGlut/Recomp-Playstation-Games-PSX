@@ -1,0 +1,97 @@
+# Facts for the public site. "played" = the game was played on that system; "built" = a kit was built and checked there; "not tested" = neither.
+schema = 1
+id = "metal-gear-solid"
+name = "Metal Gear Solid Recompiled"
+original = "Metal Gear Solid"
+year = 1998
+serial = "SLUS-00594"
+region = "USA (NTSC)"
+languages = ["en"]
+summary = "The stealth game, built on your computer from your own disc. This first version plays disc 1."
+saves = "saves` / `build-release/saves"
+after_build = ["Confirm BIOS and Disc", "PLAY"]
+
+[image]
+cue = 1
+bin = 1
+chd = false
+note = "Disc 1 of the American version, first pressing (not Rev 1)."
+
+[exe]
+macos = "Metal_Gear_Solid"
+windows = "Metal_Gear_Solid.exe"
+linux = "Metal_Gear_Solid"
+
+[tools]
+macos = ["xcode-select --install", "brew install cmake ninja python"]
+windows = []
+linux = ["cmake", "ninja", "python3 (3.11 or newer)", "gcc/g++ or clang", "development files of zlib, OpenGL, X11, Wayland and the sound system (the Ubuntu 24.04 command is in the README)"]
+
+[build]
+time = "about 5 minutes"
+memory = ""
+measured_on = "Mac mini M6"
+
+[systems]
+macos = "played"
+windows = "built"
+linux = "built"
+
+[hd]
+method = "none"
+switch = ""
+command = ""
+ai_pass = false
+time = ""
+size = ""
+needs = []
+
+[[adds]]
+id = "computer"
+text = "Metal Gear Solid as native code: a program of its own, not an emulator"
+
+[[adds]]
+id = "disc"
+text = "A free BIOS comes with the kit: no PlayStation BIOS is needed"
+
+[[controls]]
+pad = "D-pad"
+action = "Walk, run"
+
+[[controls]]
+pad = "Cross"
+action = "Crouch, crawl"
+
+[[controls]]
+pad = "Circle"
+action = "Punch; choose in the menus"
+
+[[controls]]
+pad = "Square"
+action = "Use the weapon, grab a guard"
+
+[[controls]]
+pad = "Triangle"
+action = "Look in first person"
+
+[[controls]]
+pad = "Select"
+action = "Open the Codec"
+
+[[controls]]
+pad = "Start"
+action = "Pause"
+
+[[status]]
+area = "Memory card: a game saved with Mei Ling, loaded after a restart"
+state = "Works, played by a script on macOS"
+
+[[status]]
+area = "Disc change, disc 2"
+state = "Not supported yet"
+
+[[known_issues]]
+text = "So far the game has only been played by a script on macOS, not by a person."
+
+[[known_issues]]
+text = "This version stops at the end of disc 1."

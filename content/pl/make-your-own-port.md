@@ -1,5 +1,5 @@
 ---
-source_sha: "6162a1d0ba61"
+source_sha: "239ef9126c73"
 title: "Zrób własny port"
 description: "Dla osób, które już programują: jak powstają te projekty i jak zacząć własny dla innej gry."
 weight: 6
@@ -69,6 +69,7 @@ Wszystkie projekty są publiczne. Każdy ma plik `NOTES.md`, który wyjaśnia, j
 - [Tomb Raider III](https://github.com/BenGlut/TombRaider3Recomp)
 - [Tomb Raider](https://github.com/BenGlut/TombRaiderRecomp)
 - [Broken Sword](https://github.com/BenGlut/BrokenSwordRecomp)
+- [Metal Gear Solid](https://github.com/BenGlut/MetalGearSolidRecomp)
 - [Wipeout 3 Special Edition](https://github.com/BenGlut/Wipeout3Recomp)
 - [Crash Bandicoot 2](https://github.com/BenGlut/CrashBandicoot2Recomp)
 - [Cool Boarders 4](https://github.com/BenGlut/CoolBoarders4Recomp)

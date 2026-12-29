@@ -184,6 +184,14 @@ accent = "#6a3fb5"
 accent_dark = "#c9adff"
 
 [[game]]
+id = "metal-gear-solid"
+repo = "BenGlut/MetalGearSolidRecomp"
+branch = "main"
+accent = "#1f6b5c"
+accent_dark = "#7fe0c4"
+off_home = true
+
+[[game]]
 id = "broken-sword"
 windows = "played"
 fr = "Les Chevaliers de Baphomet"
