@@ -203,9 +203,9 @@ main>section.wrap{padding-block:clamp(4rem,8vw,7.5rem)}
 .game .os a::before,.game .tongue::before,.game .dl>span::before,.reel .n::before{content:"";flex:none;inline-size:26px;block-size:26px;background:currentColor;-webkit-mask:var(--ic) no-repeat 50%/contain;mask:var(--ic) no-repeat 50%/contain}
 .game .tongue::before{inline-size:1.35em;block-size:1.35em;margin-block-start:.12em;background:var(--acc);--ic:url(../ic/language.svg)}
 .game .dl>span::before{inline-size:1.35em;block-size:1.35em;--ic:url(../ic/download.svg)}
-.game [data-os=macos]{--ic:url(../ic/macos.svg)}
-.game [data-os=windows]{--ic:url(../ic/windows.svg)}
-.game [data-os=linux]{--ic:url(../ic/linux.svg)}
+.game .os [href*="/macos/"]{--ic:url(../ic/macos.svg)}
+.game .os [href*="/windows/"]{--ic:url(../ic/windows.svg)}
+.game .os [href*="/linux/"]{--ic:url(../ic/linux.svg)}
 .game .gh{--ic:url(../ic/github.svg)}
 @media (forced-colors:active){.game .os a::before,.game .tongue::before,.game .dl>span::before,.reel .n::before{forced-color-adjust:none;background:CanvasText}}
 .game h3{font-size:1.75rem}

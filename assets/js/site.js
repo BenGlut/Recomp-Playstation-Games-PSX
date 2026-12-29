@@ -368,7 +368,7 @@
   });
   // mark the visitor's system
   var ua = navigator.userAgent, os = /Windows/.test(ua) ? 'windows' : /Mac/.test(ua) ? 'macos' : /Linux/.test(ua) && !/Android/.test(ua) ? 'linux' : '';
-  if (os) d.querySelectorAll('[data-os="' + os + '"]').forEach(function (a) { a.classList.add('mine'); });
+  if (os) d.querySelectorAll('[data-os="' + os + '"],.game .os [href*="/' + os + '/"]').forEach(function (a) { a.classList.add('mine'); });
   // copy a command
   if (navigator.clipboard) d.querySelectorAll('.cmd button').forEach(function (x) {
     var label = x.textContent;
