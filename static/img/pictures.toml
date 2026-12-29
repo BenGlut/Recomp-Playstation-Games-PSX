@@ -227,12 +227,14 @@ pics = [
 ]
 
 [tomb-raider-3]
-credit = "Captured from Tomb Raider III Recompiled 0.1.0 at 4x, played by a script"
-pic = { name = "main", w = 960, h = 720, alt = "Lara Croft runs through the jungle of the first level, in the rain" }
+credit = "Captured from Tomb Raider III Recompiled 0.2.0 at 4x with the HD textures and without the console's dithering, played by a script; the inventory and the title from 0.1.0"
+pic = { name = "main", w = 960, h = 540, alt = "Lara Croft runs along a wall of leaves in the jungle" }
 video = { w = 1280, h = 720, s = 7 }
+compare = true
 pics = [
-  { name = "cave", w = 960, h = 720, alt = "Lara under a fallen tree trunk, deeper in the jungle" },
-  { name = "camp", w = 960, h = 720, alt = "The tents of a camp in the jungle, at night" },
+  { name = "cave", w = 960, h = 540, alt = "Lara runs towards a red rock, between tree roots and green slopes" },
+  { name = "camp", w = 960, h = 540, alt = "A camp in the jungle seen from above: green tents and a metal case" },
+  { name = "radio", w = 960, h = 540, alt = "The metal case and an antenna in front of a tent, in the cut scene after the first level" },
   { name = "inventory", w = 960, h = 720, alt = "The inventory ring, with the stopwatch and the save crystal" },
   { name = "title", w = 960, h = 720, alt = "The title screen with its menu" },
 ]
