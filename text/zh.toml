@@ -632,7 +632,6 @@
 "Step to the side, with Left or Right" = "横向移步，配合左或右"
 "First level (The Great Wall)" = "第一关（The Great Wall）"
 "Walked by a script; its end tested by moving Lara to the exit (a memory write, not played through), then the statistics and the save screen" = "由脚本行走；结尾通过把劳拉移到出口来测试（写入内存，并非完整通关），随后是统计和存档画面"
-"30 minutes in the first level: full speed, no sound gap" = "在第一关运行 30 分钟：全速，声音无中断"
 "Venice, the second level, loads and starts; none of the others is tested" = "第二关威尼斯可以载入并开始；其余关卡均未测试"
 "Not in this version" = "此版本中没有"
 "Lara Croft in the garden of her house, on the assault course" = "劳拉在自家花园的障碍训练场上"
@@ -833,3 +832,4 @@
 "HD Views: films and the longer animations keep their original definition, and conifers can look painted and book spines a little wavy." = "HD Views：影片和较长的动画保持原有清晰度；针叶树可能像画出来的，书脊可能略呈波浪状。"
 "That is the European disc. For the American one (SLUS-00559) open Micro_Machines_V3_USA in step 4: it plays at 60 Hz, with every mod but High Frame Rate. One disc is enough." = "这是欧版光盘。美版光盘（SLUS-00559）请在第 4 步打开 Micro_Machines_V3_USA：以 60 Hz 运行，除 High Frame Rate 外的所有模组均可用。一张光盘即可。"
 "Every textured shape of the menus, the run down the mountain and the pause uses a new texture, counted by script at 4x on the European and American discs" = "菜单、下山滑行和暂停画面中的所有贴图形状都使用新纹理，由脚本在 4x 下于欧版和美版光盘上统计"
+"28 minutes of play in the first level: full speed, no sound gap" = "在第一关运行 28 分钟：全速，声音无中断"

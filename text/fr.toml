@@ -632,7 +632,6 @@
 "Step to the side, with Left or Right" = "Pas de côté, avec Gauche ou Droite"
 "First level (The Great Wall)" = "Premier niveau (La Grande Muraille)"
 "Walked by a script; its end tested by moving Lara to the exit (a memory write, not played through), then the statistics and the save screen" = "Parcouru par un script ; sa fin testée en plaçant Lara à la sortie (par une écriture en mémoire, sans jouer tout le niveau), puis les statistiques et l'écran de sauvegarde"
-"30 minutes in the first level: full speed, no sound gap" = "30 minutes dans le premier niveau : pleine vitesse, aucune coupure de son"
 "Venice, the second level, loads and starts; none of the others is tested" = "Venise, le deuxième niveau, se charge et démarre ; aucun des autres n'est testé"
 "Not in this version" = "Pas dans cette version"
 "Lara Croft in the garden of her house, on the assault course" = "Lara Croft dans le jardin de sa maison, sur le parcours d'entraînement"
@@ -833,3 +832,4 @@
 "HD Views: films and the longer animations keep their original definition, and conifers can look painted and book spines a little wavy." = "HD Views : les films et les animations plus longues gardent leur définition d'origine ; les conifères peuvent sembler peints et les dos des livres légèrement ondulés."
 "That is the European disc. For the American one (SLUS-00559) open Micro_Machines_V3_USA in step 4: it plays at 60 Hz, with every mod but High Frame Rate. One disc is enough." = "C'est le disque européen. Pour le disque américain (SLUS-00559), ouvrez Micro_Machines_V3_USA à l'étape 4 : il tourne à 60 Hz, avec tous les mods sauf High Frame Rate. Un seul disque suffit."
 "Every textured shape of the menus, the run down the mountain and the pause uses a new texture, counted by script at 4x on the European and American discs" = "Toutes les formes texturées des menus, de la descente et de la pause utilisent une nouvelle texture, compté par script en 4x sur les disques européen et américain"
+"28 minutes of play in the first level: full speed, no sound gap" = "28 minutes de jeu dans le premier niveau : pleine vitesse, aucune coupure de son"

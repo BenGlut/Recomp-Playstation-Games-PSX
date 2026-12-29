@@ -632,7 +632,6 @@
 "Step to the side, with Left or Right" = "Krok w bok, razem z Lewo lub Prawo"
 "First level (The Great Wall)" = "Pierwszy poziom (The Great Wall)"
 "Walked by a script; its end tested by moving Lara to the exit (a memory write, not played through), then the statistics and the save screen" = "Przechodzony przez skrypt; koniec sprawdzony przez przeniesienie Lary do wyjścia (zapis w pamięci, bez pełnego przejścia), potem statystyki i ekran zapisu"
-"30 minutes in the first level: full speed, no sound gap" = "30 minut na pierwszym poziomie: pełna szybkość, dźwięk bez przerw"
 "Venice, the second level, loads and starts; none of the others is tested" = "Wenecja, drugi poziom, wczytuje się i rusza; żaden z pozostałych nie był sprawdzony"
 "Not in this version" = "Nie w tej wersji"
 "Lara Croft in the garden of her house, on the assault course" = "Lara Croft w ogrodzie swojego domu, na torze przeszkód"
@@ -833,3 +832,4 @@
 "HD Views: films and the longer animations keep their original definition, and conifers can look painted and book spines a little wavy." = "HD Views: filmy i dłuższe animacje zachowują pierwotną rozdzielczość; drzewa iglaste mogą wyglądać jak malowane, a grzbiety książek lekko pofalowane."
 "That is the European disc. For the American one (SLUS-00559) open Micro_Machines_V3_USA in step 4: it plays at 60 Hz, with every mod but High Frame Rate. One disc is enough." = "To płyta europejska. Dla amerykańskiej (SLUS-00559) otwórz w kroku 4 Micro_Machines_V3_USA: działa w 60 Hz, ze wszystkimi modami oprócz High Frame Rate. Wystarczy jedna płyta."
 "Every textured shape of the menus, the run down the mountain and the pause uses a new texture, counted by script at 4x on the European and American discs" = "Wszystkie teksturowane kształty menu, zjazdu i pauzy używają nowej tekstury, policzone skryptem przy 4x na płytach europejskiej i amerykańskiej"
+"28 minutes of play in the first level: full speed, no sound gap" = "28 minut na pierwszym poziomie: pełna szybkość, dźwięk bez przerw"

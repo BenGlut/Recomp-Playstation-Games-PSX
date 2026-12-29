@@ -632,7 +632,6 @@
 "Step to the side, with Left or Right" = "Paso lateral, con Izquierda o Derecha"
 "First level (The Great Wall)" = "Primer nivel (The Great Wall)"
 "Walked by a script; its end tested by moving Lara to the exit (a memory write, not played through), then the statistics and the save screen" = "Recorrido por un script; el final se probó llevando a Lara a la salida (escribiendo en la memoria, sin jugarlo entero), y luego las estadísticas y la pantalla de guardado"
-"30 minutes in the first level: full speed, no sound gap" = "30 minutos en el primer nivel: velocidad completa, sin cortes de sonido"
 "Venice, the second level, loads and starts; none of the others is tested" = "Venecia, el segundo nivel, carga y empieza; ninguno de los demás está probado"
 "Not in this version" = "No en esta versión"
 "Lara Croft in the garden of her house, on the assault course" = "Lara Croft en el jardín de su casa, en la pista de entrenamiento"
@@ -833,3 +832,4 @@
 "HD Views: films and the longer animations keep their original definition, and conifers can look painted and book spines a little wavy." = "HD Views: las películas y las animaciones más largas conservan su definición original; las coníferas pueden parecer pintadas y los lomos de los libros un poco ondulados."
 "That is the European disc. For the American one (SLUS-00559) open Micro_Machines_V3_USA in step 4: it plays at 60 Hz, with every mod but High Frame Rate. One disc is enough." = "Ese es el disco europeo. Para el americano (SLUS-00559) abre Micro_Machines_V3_USA en el paso 4: funciona a 60 Hz, con todos los mods menos High Frame Rate. Basta un disco."
 "Every textured shape of the menus, the run down the mountain and the pause uses a new texture, counted by script at 4x on the European and American discs" = "Todas las formas con textura de los menús, del descenso y de la pausa usan una textura nueva, contado por script a 4x en los discos europeo y americano"
+"28 minutes of play in the first level: full speed, no sound gap" = "28 minutos en el primer nivel: velocidad completa, sin cortes de sonido"
