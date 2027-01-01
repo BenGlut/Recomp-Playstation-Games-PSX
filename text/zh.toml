@@ -880,3 +880,4 @@
 "Played by a script on macOS on an earlier build (dithering on); with 0.3.0 itself the script reached the creature and did not get past it" = "由脚本在 macOS 上用较早的构建游玩（抖动开启）；在 0.3.0 中脚本到达了怪物处，但未能继续前进"
 "Smooths PAL races with extra pictures between the original frames (OpenGL). Repaired by Gregware-p; character selection keeps its original frame rate" = "在原始画面之间添加额外画面，使 PAL 赛车更流畅（OpenGL）。由 Gregware-p 修复；角色选择保留原始帧率"
 "macOS, Windows (x64)" = "macOS, Windows (x64)"
+"HFR v2 by Gregware-p adapts interpolation for large HD texture packs, including 16x textures, prioritizing sound and native frames (OpenGL). Adds Language Selection, Player Share, Keepsies and Prize Car; interpolation still pauses on character selection to protect the sound" = "Gregware-p 的 HFR v2 会为大型高清纹理包（包括 16x 纹理）自适应调整插帧，优先保证声音和原生帧（OpenGL）。新增语言选择、Player Share、Keepsies 和 Prize Car 画面的插帧；角色选择画面仍暂停插帧以保护声音"

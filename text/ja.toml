@@ -880,3 +880,4 @@
 "Played by a script on macOS on an earlier build (dithering on); with 0.3.0 itself the script reached the creature and did not get past it" = "以前のビルド（ディザリングはオン）をmacOS上でスクリプトがプレイ。0.3.0ではスクリプトはクリーチャーまで到達し、その先には進めませんでした"
 "Smooths PAL races with extra pictures between the original frames (OpenGL). Repaired by Gregware-p; character selection keeps its original frame rate" = "元のフレームの間に追加の映像を描き、PALのレースを滑らかにします（OpenGL）。Gregware-pによる修正。キャラクター選択は元のフレームレートを維持します"
 "macOS, Windows (x64)" = "macOS, Windows (x64)"
+"HFR v2 by Gregware-p adapts interpolation for large HD texture packs, including 16x textures, prioritizing sound and native frames (OpenGL). Adds Language Selection, Player Share, Keepsies and Prize Car; interpolation still pauses on character selection to protect the sound" = "Gregware-p による HFR v2 は、16x テクスチャを含む大容量の HD テクスチャパックに合わせてフレーム補間を自動調整し、音声とネイティブフレームを優先します（OpenGL）。言語選択、Player Share、Keepsies、Prize Car に補間を追加しました。音声を保つため、キャラクター選択では引き続き補間を一時停止します"
