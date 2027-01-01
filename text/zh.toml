@@ -878,5 +878,5 @@
 "The original speed of the European disc over 20 minutes with HD textures on, with no gap in the sound (9.7 of the 20 minutes walking or turning; Mac mini M4, 0.3.0). The game itself draws 25 new pictures a second in the street" = "开启 HD 纹理后 20 分钟内保持欧版光盘的原始速度，声音无中断（20 分钟中有 9.7 分钟在行走或转身；Mac mini M4，0.3.0）。游戏本身在街道上每秒绘制 25 幅新画面"
 "Past the first save: the first creature, out of the cafe, a short stretch of street" = "第一次存档之后：第一只怪物、走出咖啡馆、一小段街道"
 "Played by a script on macOS on an earlier build (dithering on); with 0.3.0 itself the script reached the creature and did not get past it" = "由脚本在 macOS 上用较早的构建游玩（抖动开启）；在 0.3.0 中脚本到达了怪物处，但未能继续前进"
-"Smooths PAL races with extra pictures between the original frames (OpenGL). Repaired by levraigreg; character selection keeps its original frame rate" = "在原始画面之间添加额外画面，使 PAL 赛车更流畅（OpenGL）。由 levraigreg 修复；角色选择保留原始帧率"
+"Smooths PAL races with extra pictures between the original frames (OpenGL). Repaired by Gregware-p; character selection keeps its original frame rate" = "在原始画面之间添加额外画面，使 PAL 赛车更流畅（OpenGL）。由 Gregware-p 修复；角色选择保留原始帧率"
 "macOS, Windows (x64)" = "macOS, Windows (x64)"
