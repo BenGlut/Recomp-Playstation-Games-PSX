@@ -882,3 +882,6 @@
 "HFR v2 by Gregware-p adapts interpolation for large HD texture packs, including 16x textures, prioritizing sound and native frames (OpenGL). Adds Language Selection, Player Share, Keepsies and Prize Car; interpolation still pauses on character selection to protect the sound" = "Gregware-p による HFR v2 は、16x テクスチャを含む大容量の HD テクスチャパックに合わせてフレーム補間を自動調整し、音声とネイティブフレームを優先します（OpenGL）。言語選択、Player Share、Keepsies、Prize Car に補間を追加しました。音声を保つため、キャラクター選択では引き続き補間を一時停止します"
 "Builds HD textures from your disc, including pre-race portraits and 86 more European visuals. All 3,928 listed European visuals are covered; on-screen coverage is measured separately" = "自分のディスクから、レース前のポートレートと欧州版の追加86画像を含むHDテクスチャを生成します。欧州版の一覧にある全3,928画像を収録していますが、画面上のHD適用率は別に測定します"
 "Small letters keep the cuts in the original artwork." = "小さな文字は元の絵にある切れ目を残しています。"
+"Optional PGXP geometry and texture correction for the European disc" = "欧州版ディスク用の任意のPGXPジオメトリ・テクスチャ補正"
+"screen" = "画面"
+"PGXP for the European disc: scenery trembles 3 to 4 times less in motion on two of three measured tracks. Still pictures look almost the same. Off by default; switch it on in Settings > PGXP. Thanks to Gregware-p for the lead from Beetle PSX HW." = "欧州版ディスク用PGXP：測定した3コース中2コースで、動いている背景の揺れが約3分の1〜4分の1になります。静止画はほぼ同じです。初期設定はオフ。Settings (設定) > PGXPで有効にできます。Beetle PSX HWのヒントをくれたGregware-pに感謝します。"

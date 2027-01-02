@@ -882,3 +882,6 @@
 "HFR v2 by Gregware-p adapts interpolation for large HD texture packs, including 16x textures, prioritizing sound and native frames (OpenGL). Adds Language Selection, Player Share, Keepsies and Prize Car; interpolation still pauses on character selection to protect the sound" = "Gregware-p 的 HFR v2 会为大型高清纹理包（包括 16x 纹理）自适应调整插帧，优先保证声音和原生帧（OpenGL）。新增语言选择、Player Share、Keepsies 和 Prize Car 画面的插帧；角色选择画面仍暂停插帧以保护声音"
 "Builds HD textures from your disc, including pre-race portraits and 86 more European visuals. All 3,928 listed European visuals are covered; on-screen coverage is measured separately" = "从您自己的光盘生成高清纹理，包括赛前头像和额外 86 个欧洲版图像。已覆盖清单中的全部 3928 个欧洲版图像；屏幕上的高清显示覆盖率另行测量"
 "Small letters keep the cuts in the original artwork." = "小字保留原始图案中的缺口。"
+"Optional PGXP geometry and texture correction for the European disc" = "欧洲版光盘可选用 PGXP 几何与纹理校正"
+"screen" = "屏幕"
+"PGXP for the European disc: scenery trembles 3 to 4 times less in motion on two of three measured tracks. Still pictures look almost the same. Off by default; switch it on in Settings > PGXP. Thanks to Gregware-p for the lead from Beetle PSX HW." = "欧洲版光盘的 PGXP：在测量的三条赛道中，两条赛道的场景运动抖动减少至原来的三分之一到四分之一。静止画面几乎不变。默认关闭；可在Settings (设置) > PGXP 中开启。感谢 Gregware-p 提供来自 Beetle PSX HW 的线索。"
