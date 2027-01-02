@@ -880,3 +880,5 @@
 "Played by a script on macOS on an earlier build (dithering on); with 0.3.0 itself the script reached the creature and did not get past it" = "以前のビルド（ディザリングはオン）をmacOS上でスクリプトがプレイ。0.3.0ではスクリプトはクリーチャーまで到達し、その先には進めませんでした"
 "macOS, Windows (x64)" = "macOS, Windows (x64)"
 "HFR v2 by Gregware-p adapts interpolation for large HD texture packs, including 16x textures, prioritizing sound and native frames (OpenGL). Adds Language Selection, Player Share, Keepsies and Prize Car; interpolation still pauses on character selection to protect the sound" = "Gregware-p による HFR v2 は、16x テクスチャを含む大容量の HD テクスチャパックに合わせてフレーム補間を自動調整し、音声とネイティブフレームを優先します（OpenGL）。言語選択、Player Share、Keepsies、Prize Car に補間を追加しました。音声を保つため、キャラクター選択では引き続き補間を一時停止します"
+"Builds HD textures from your disc, including pre-race portraits and 86 more European visuals. All 3,928 listed European visuals are covered; on-screen coverage is measured separately" = "自分のディスクから、レース前のポートレートと欧州版の追加86画像を含むHDテクスチャを生成します。欧州版の一覧にある全3,928画像を収録していますが、画面上のHD適用率は別に測定します"
+"Small letters keep the cuts in the original artwork." = "小さな文字は元の絵にある切れ目を残しています。"
