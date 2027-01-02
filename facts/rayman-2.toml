@@ -1,0 +1,92 @@
+schema = 1
+id = "rayman-2"
+name = "Rayman 2 Recompiled"
+original = "Rayman 2"
+year = 2000
+serial = "SLES-02905"
+region = "Europe (PAL), USA (NTSC)"
+languages = ["en", "fr", "de", "es", "it"]
+summary = "The Great Escape on your computer, native code built from your own disc."
+saves = "saves` / `build-release/saves"
+after_build = ["Confirm BIOS and Disc", "PLAY"]
+
+[image]
+cue = 1
+bin = 2
+chd = false
+note = "Europe SLES-02905 (French, German): Rayman_2_FrDe. Europe SLES-02906 (English, Spanish, Italian): Rayman_2_EnEsIt. USA SLUS-01235 (English, French, Spanish): Rayman_2_USA."
+
+[exe]
+macos = "Rayman_2_FrDe"
+windows = "Rayman_2_FrDe.exe"
+linux = "Rayman_2_FrDe"
+
+[tools]
+macos = ["xcode-select --install", "brew install cmake ninja python"]
+windows = []
+linux = ["cmake", "ninja", "python3 (3.11 or newer)", "gcc/g++ or clang"]
+
+[build]
+time = "about 3 minutes"
+memory = ""
+measured_on = "a Mac mini M4"
+
+[systems]
+macos = "played"
+windows = "not tested"
+linux = "not tested"
+
+[hd]
+method = "none"
+switch = ""
+command = ""
+ai_pass = false
+time = ""
+size = ""
+needs = []
+
+[[adds]]
+id = "computer"
+text = "The Great Escape as native code: a program of its own, not an emulator"
+
+[[adds]]
+id = "disc"
+text = "A free BIOS comes with the kit: no PlayStation BIOS is needed"
+
+[[controls]]
+pad = "D-pad"
+action = "Move; choose in the menus"
+
+[[controls]]
+pad = "Cross"
+action = "Jump; confirm in the menus"
+
+[[controls]]
+pad = "Square"
+action = "Shoot"
+
+[[controls]]
+pad = "Start"
+action = "Pause"
+
+[[status]]
+area = "Title, menu, opening, the cell and the Woods of Light (French/German disc)"
+state = "Run by test scripts on macOS, not played by a person: 20 minutes at full speed with no sound gap"
+
+[[status]]
+area = "English/Spanish/Italian and American discs"
+state = "Start and reach their menus; no level played"
+
+[[status]]
+area = "Saving and loading on the memory card"
+state = "Run by test scripts on macOS: saved, game restarted, save loaded; the Hall of Doors was opened by a test tool"
+
+[[status]]
+area = "Controllers, tried by a person"
+state = "Not tested"
+
+[[known_issues]]
+text = "Only the first levels of the French/German disc were played, by scripts."
+
+[[known_issues]]
+text = "The setup needs Python 3.11 or newer installed; the 3.9 that comes with macOS is not enough."

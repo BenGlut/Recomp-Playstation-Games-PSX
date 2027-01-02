@@ -238,3 +238,11 @@ repo = "BenGlut/CrashBandicootRecomp"
 branch = "main"
 accent = "#6d5410"
 accent_dark = "#e8c14a"
+
+[[game]]
+id = "rayman-2"
+repo = "BenGlut/Rayman2Recomp"
+branch = "main"
+linux = "starts"
+accent = "#7a3ea0"
+accent_dark = "#dcb0f5"
