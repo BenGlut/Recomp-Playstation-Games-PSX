@@ -890,3 +890,7 @@
 "Sound was tested for two minutes with a stand-in sound device: no gap counted. A real sound device and longer play were not measured with this version." = "声音使用模拟音频设备测试了两分钟：未发现中断。此版本尚未在真实音频设备上测量，也未测量更长时间的游戏。"
 "about 4 minutes on a Mac mini M4" = "在 Mac mini M4 上约 4 分钟"
 "about 1.9 GB" = "约 1.9 GB"
+"about 9 minutes on an Apple M4" = "Apple M4 上约 9 分钟"
+"HD textures and nine title, legal and loading pictures, made on your computer from your own disc" = "在您的电脑上从自有光盘生成高清纹理及九张标题、法律声明和加载画面"
+"Five continuous minutes in each original/HD mode at 60 VBlanks/s on Apple M4; scripted tests with muted real audio. Not played through." = "在 Apple M4 上，原始和高清模式各连续测试五分钟，速度为 60 VBlanks/s；脚本测试使用静音的真实音频输出。未通关。"
+"Moving menu-ring objects, other menu pages, credits, end pictures and films keep their original pictures; nine title, legal and loading pictures are included in the HD pack." = "环形菜单中的动态物体、其他菜单页面、制作人员名单、结尾画面和影片保留原始图像；高清包包含九张标题、法律声明和加载画面。"

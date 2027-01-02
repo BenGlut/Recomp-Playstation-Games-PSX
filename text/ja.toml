@@ -890,3 +890,7 @@
 "Sound was tested for two minutes with a stand-in sound device: no gap counted. A real sound device and longer play were not measured with this version." = "音声は模擬オーディオ機器で2分間テストし、途切れは0回でした。このバージョンでは、実際のオーディオ機器や長時間のプレイは計測していません。"
 "about 4 minutes on a Mac mini M4" = "Mac mini M4 で約4分"
 "about 1.9 GB" = "約1.9 GB"
+"about 9 minutes on an Apple M4" = "Apple M4で約9分"
+"HD textures and nine title, legal and loading pictures, made on your computer from your own disc" = "お持ちのディスクからパソコン上で生成するHDテクスチャと、タイトル・権利表記・読み込み画面の画像9枚"
+"Five continuous minutes in each original/HD mode at 60 VBlanks/s on Apple M4; scripted tests with muted real audio. Not played through." = "Apple M4でオリジナルとHDの各モードを60 VBlanks/sで5分間連続テスト。実際の音声出力を消音したスクリプトテストです。全編クリアは未確認。"
+"Moving menu-ring objects, other menu pages, credits, end pictures and films keep their original pictures; nine title, legal and loading pictures are included in the HD pack." = "リングメニューの動くオブジェクト、その他のメニューページ、クレジット、エンディング画像、動画は元の画像のままです。HDパックにはタイトル・権利表記・読み込み画面の画像9枚が含まれます。"

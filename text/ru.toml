@@ -890,3 +890,7 @@
 "Sound was tested for two minutes with a stand-in sound device: no gap counted. A real sound device and longer play were not measured with this version." = "Звук проверяли две минуты на имитации звукового устройства: пропусков не обнаружено. Настоящее звуковое устройство и более долгая игра с этой версией не измерялись."
 "about 4 minutes on a Mac mini M4" = "около 4 минут на Mac mini M4"
 "about 1.9 GB" = "около 1,9 ГБ"
+"about 9 minutes on an Apple M4" = "около 9 минут на Apple M4"
+"HD textures and nine title, legal and loading pictures, made on your computer from your own disc" = "HD-текстуры и девять изображений заголовка, правовых уведомлений и загрузки, созданные на вашем компьютере из вашего диска"
+"Five continuous minutes in each original/HD mode at 60 VBlanks/s on Apple M4; scripted tests with muted real audio. Not played through." = "По пять минут непрерывной игры в обычном и HD-режимах при 60 VBlanks/s на Apple M4; тесты скриптами с отключённой громкостью реального аудиовыхода. Игра не пройдена до конца."
+"Moving menu-ring objects, other menu pages, credits, end pictures and films keep their original pictures; nine title, legal and loading pictures are included in the HD pack." = "Движущиеся объекты кольцевого меню, остальные страницы меню, титры, финальные изображения и видеоролики сохраняют оригинальную графику; HD-пакет включает девять изображений заголовка, правовых уведомлений и загрузки."
