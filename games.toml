@@ -246,3 +246,11 @@ branch = "main"
 linux = "starts"
 accent = "#7a3ea0"
 accent_dark = "#dcb0f5"
+
+[[game]]
+id = "castlevania-symphony-of-the-night"
+repo = "BenGlut/CastlevaniaSotnRecomp"
+branch = "main"
+linux = "starts"
+accent = "#8e1b2f"
+accent_dark = "#f2a7b3"

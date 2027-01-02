@@ -75,3 +75,4 @@ Los proyectos son p√∫blicos. Cada uno tiene un archivo `NOTES.md` que explica c√
 - [Crash Bandicoot 2](https://github.com/BenGlut/CrashBandicoot2Recomp)
 - [Cool Boarders 4](https://github.com/BenGlut/CoolBoarders4Recomp)
 - [Tony Hawk's Pro Skater 4](https://github.com/BenGlut/TonyHawk4Recomp)
+- [Castlevania: Symphony of the Night](https://github.com/BenGlut/CastlevaniaSotnRecomp)

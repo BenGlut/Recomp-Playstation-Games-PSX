@@ -364,3 +364,14 @@ pics = [
   { name = "codec", w = 960, h = 720, alt = "A Codec call with Mei Ling" },
   { name = "title", w = 960, h = 720, alt = "Choosing the level of difficulty" },
 ]
+
+[castlevania-symphony-of-the-night]
+credit = "Captured from Castlevania: Symphony of the Night Recompiled 0.1.0, American disc, internal resolution 4x, played by a script"
+pic = { name = "main", w = 960, h = 774, alt = "The great wolf faces Alucard among the flower monsters" }
+video = { w = 1280, h = 720, s = 8 }
+pics = [
+  { name = "wolf", w = 960, h = 774, alt = "Alucard runs beside the great wolf in the dark hall" },
+  { name = "curtains", w = 960, h = 774, alt = "Alucard fights in the hall with red curtains" },
+  { name = "hall", w = 960, h = 774, alt = "Alucard in the great hall, lit windows behind him" },
+  { name = "fight", w = 960, h = 774, alt = "Alucard fights in the great hall of the Castle Entrance" },
+]
