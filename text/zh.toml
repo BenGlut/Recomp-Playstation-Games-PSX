@@ -887,3 +887,4 @@
 "Reached and walked a little by script, with the game's own ITSALLUP code" = "脚本使用游戏自带的 ITSALLUP 代码进入并步行了一小段"
 "The missions, the American and French discs" = "任务、美版和法版光盘"
 "Counted in the running game on macOS, in the three districts: 97.9 to 100 % of textured draws" = "在 macOS 上实际运行的游戏中统计，三个城区：97.9% 至 100% 的贴图绘制"
+"Sound was tested for two minutes with a stand-in sound device: no gap counted. A real sound device and longer play were not measured with this version." = "声音使用模拟音频设备测试了两分钟：未发现中断。此版本尚未在真实音频设备上测量，也未测量更长时间的游戏。"

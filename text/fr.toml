@@ -887,3 +887,4 @@
 "Reached and walked a little by script, with the game's own ITSALLUP code" = "Atteints et un peu parcourus à pied par un script, avec le code ITSALLUP du jeu"
 "The missions, the American and French discs" = "Les missions, les disques américain et français"
 "Counted in the running game on macOS, in the three districts: 97.9 to 100 % of textured draws" = "Compté dans le jeu en marche sur macOS, dans les trois quartiers : 97,9 à 100 % des dessins texturés"
+"Sound was tested for two minutes with a stand-in sound device: no gap counted. A real sound device and longer play were not measured with this version." = "Le son a été testé pendant deux minutes avec un périphérique audio simulé : aucune coupure comptée. Un vrai périphérique audio et une partie plus longue n'ont pas été mesurés avec cette version."
