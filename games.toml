@@ -257,6 +257,7 @@ accent_dark = "#f2a7b3"
 
 [[game]]
 id = "broken-sword-2"
+fr = "Les Boucliers de Quetzalcoatl"
 repo = "BenGlut/BrokenSword2Recomp"
 branch = "main"
 linux = "starts"
