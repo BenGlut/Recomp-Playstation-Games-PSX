@@ -12,13 +12,13 @@
     {{ with index $films 0 }}<p class="go"><a class="btn main now" href="{{ (site.GetPage (printf "/games/%s" .id)).RelPermalink }}#play"><span>{{ T "g_play" }}<small>{{ partial "gname.html" . }}</small></span></a>{{ end }}<a class="btn" href="#games">{{ T "cta_games" }}</a>{{ partial "dl.html" $all }}</p>
   </div>
   <div class="strip"><button class="far prev" type="button" tabindex="-1" aria-hidden="true" hidden></button>
-  <ul class="reel" data-root="{{ "" | relURL }}" aria-label="{{ T "games_title" }}">{{ range $i, $g := $films }}<li class="g-{{ $g.id }}"><button data-id="{{ $g.id }}"{{ if $g.flat }} data-flat{{ end }}{{ if not (fileExists (printf "static/audio/%s.m4a" $g.id)) }} data-mute{{ end }}{{ with $g.dots }} data-dots="{{ . }}"{{ end }}{{ with $g.soon }} data-cap="{{ T "stage_soon" (dict "v" .) }}"{{ end }}{{ if eq $i 0 }} aria-current="true"{{ end }}><img src="{{ printf "%simg/%s/thumb.jpg" $up $g.id }}" alt="{{ (partial "gname.html" $g) }}"></button><a href="games/{{ $g.id }}/"><b>{{ (partial "gname.html" $g) }}</b> <small>{{ $g.year }}</small>{{ with $g.live.downloads }}<small class="n" title="{{ T "plate_downloads" }}"><em class="vh">{{ T "plate_downloads" }} </em>{{ lang.FormatNumber 0 . }}</small>{{ end }}</a></li>{{ end }}</ul>
+  <ul class="reel" data-root="{{ "" | relURL }}" aria-label="{{ T "games_title" }}">{{ range $i, $g := $films }}<li class="g-{{ $g.id }}"><button data-id="{{ $g.id }}"{{ if $g.flat }} data-flat{{ end }}{{ if not (fileExists (printf "static/audio/%s.m4a" $g.id)) }} data-mute{{ end }}{{ with $g.dots }} data-dots="{{ . }}"{{ end }}{{ with $g.soon }} data-cap="{{ T "stage_soon" (dict "v" .) }}"{{ end }}{{ if eq $i 0 }} aria-current="true"{{ end }}><img src="{{ printf "%simg/%s/thumb.jpg" $up $g.id }}" alt="{{ (partial "gname.html" $g) }}"></button><a href="games/{{ $g.id }}/"><b>{{ (partial "gname.html" $g) }}</b> <small>{{ $g.year }}</small></a>{{/* no download count here: it is on the game's card, 100 bytes a game in Russian */}}</li>{{ end }}</ul>
   <button class="far next" type="button" tabindex="-1" aria-hidden="true" hidden></button></div>
 </section>
 <aside class="own"><div class="wrap"><strong>{{ T "rule_title" }}.</strong> {{ T "rule_text" }}</div></aside>
 
 <section class="wrap" aria-labelledby="games"><h2 id="games" data-px>{{ T "games_title" }}</h2>
-<div class="games">
+<div class="games" style="{{ printf "--langs:'%s'" (T "g_langs") | safeCSS }}">{{/* the same words on every card are written once */}}
 {{ range $games }}{{ $g := . }}
 <article class="game g-{{ $g.id }}">
   <div class="shot" aria-hidden="true">{{ partial "clip.html" (merge $g (dict "mute" true)) }}</div>

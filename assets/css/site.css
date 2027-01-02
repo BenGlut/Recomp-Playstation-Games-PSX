@@ -203,6 +203,7 @@ main>section.wrap{padding-block:clamp(4rem,8vw,7.5rem)}
 .game{position:relative}
 .game h3 a::after{content:"";position:absolute;inset:0 0 auto;aspect-ratio:16/9}
 .gh::before,.game .os [title]::before,.game .tongue::before,.game .dl>span::before,.reel .n::before{content:"";flex:none;inline-size:26px;block-size:26px;background:currentColor;-webkit-mask:var(--ic) no-repeat 50%/contain;mask:var(--ic) no-repeat 50%/contain}
+.games .tongue span::before{content:var(--langs)" ";font-weight:700}
 .game .tongue::before{inline-size:1.35em;block-size:1.35em;margin-block-start:.12em;background:var(--acc);--ic:url(../ic/language.svg)}
 .game .dl>span::before{inline-size:1.35em;block-size:1.35em;--ic:url(../ic/download.svg)}
 .game .macos{--ic:url(../ic/macos.svg)}
