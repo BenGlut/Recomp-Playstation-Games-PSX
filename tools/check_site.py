@@ -113,7 +113,8 @@ for f in subprocess.run(['git', 'ls-files'], cwd=ROOT, capture_output=True, text
 scan('commit messages', subprocess.run(['git', 'log', '--format=%an %ae %B'], cwd=ROOT, capture_output=True, text=True).stdout)
 # a game kept off the front page (off_home in games.toml) must not be in its strip (three were, 2026-12-28: the key was read from another file)
 off = {g['id'] for g in tomllib.loads((ROOT / 'games.toml').read_text())['game'] if g.get('off_home')}
-for f in [PUB / 'index.html', *PUB.glob('*/index.html')]:
+# the front pages only: index.html and the one of each language (two letters); the HD page shows every game with a comparison
+for f in [PUB / 'index.html', *PUB.glob('[a-z][a-z]/index.html')]:
     if shown := off & set(re.findall(r'data-id="?([a-z0-9-]+)', f.read_text())): bad.append('%s: %s must stay off the front page' % (f.relative_to(PUB), ', '.join(sorted(shown))))
 # a film without its sound frustrates (the owner, 2026-12-28): every game with a clip has audio/<id>.m4a, unless games.toml says no_sound = true for now
 for g in tomllib.loads((ROOT / 'games.toml').read_text())['game']:
