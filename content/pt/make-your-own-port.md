@@ -1,5 +1,5 @@
 ---
-source_sha: "8316c276e9e3"
+source_sha: "1ed72e7bbd0c"
 title: "Faça o seu próprio port"
 description: "Para quem já programa: como estes projetos são feitos e como começar um para outro jogo."
 weight: 6
@@ -76,3 +76,4 @@ Os projetos são públicos. Cada um tem um arquivo `NOTES.md` que explica como o
 - [Cool Boarders 4](https://github.com/BenGlut/CoolBoarders4Recomp)
 - [Tony Hawk's Pro Skater 4](https://github.com/BenGlut/TonyHawk4Recomp)
 - [Castlevania: Symphony of the Night](https://github.com/BenGlut/CastlevaniaSotnRecomp)
+- [Broken Sword II](https://github.com/BenGlut/BrokenSword2Recomp)

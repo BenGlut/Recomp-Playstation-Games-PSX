@@ -1,5 +1,5 @@
 ---
-source_sha: "8316c276e9e3"
+source_sha: "1ed72e7bbd0c"
 title: "自分で移植版を作る"
 description: "プログラミング経験者向け：これらのプロジェクトの作り方と、別のゲームで始める方法。"
 weight: 6
@@ -76,3 +76,4 @@ weight: 6
 - [Cool Boarders 4](https://github.com/BenGlut/CoolBoarders4Recomp)
 - [Tony Hawk's Pro Skater 4](https://github.com/BenGlut/TonyHawk4Recomp)
 - [Castlevania: Symphony of the Night](https://github.com/BenGlut/CastlevaniaSotnRecomp)
+- [Broken Sword II](https://github.com/BenGlut/BrokenSword2Recomp)

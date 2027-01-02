@@ -75,3 +75,4 @@ The projects are public. Each has a `NOTES.md` file that explains how its game w
 - [Cool Boarders 4](https://github.com/BenGlut/CoolBoarders4Recomp)
 - [Tony Hawk's Pro Skater 4](https://github.com/BenGlut/TonyHawk4Recomp)
 - [Castlevania: Symphony of the Night](https://github.com/BenGlut/CastlevaniaSotnRecomp)
+- [Broken Sword II](https://github.com/BenGlut/BrokenSword2Recomp)

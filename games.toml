@@ -254,3 +254,11 @@ branch = "main"
 linux = "starts"
 accent = "#8e1b2f"
 accent_dark = "#f2a7b3"
+
+[[game]]
+id = "broken-sword-2"
+repo = "BenGlut/BrokenSword2Recomp"
+branch = "main"
+linux = "starts"
+accent = "#8c2f2a"
+accent_dark = "#f0a79f"

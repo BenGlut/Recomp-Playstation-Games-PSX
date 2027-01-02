@@ -375,3 +375,13 @@ pics = [
   { name = "hall", w = 960, h = 774, alt = "Alucard in the great hall, lit windows behind him" },
   { name = "fight", w = 960, h = 774, alt = "Alucard fights in the great hall of the Castle Entrance" },
 ]
+
+[broken-sword-2]
+credit = "Captured from Broken Sword II Recompiled 0.1.0, English disc, internal resolution 4x, played by a script"
+pic = { name = "main", w = 960, h = 562, alt = "George stands by the window while the fire blocks the door" }
+video = { w = 1280, h = 720, s = 8 }
+pics = [
+  { name = "hall", w = 960, h = 562, alt = "The hall of the house, with its red carpet and carved doors" },
+  { name = "desk", w = 960, h = 562, alt = "George looks at the desk next to the flames" },
+  { name = "syphon", w = 960, h = 562, alt = "The syphon in hand, ready to put the fire out" },
+]

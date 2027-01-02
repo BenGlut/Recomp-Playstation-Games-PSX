@@ -2,7 +2,7 @@
 
 <p align="center">
   <b>PlayStation games as native programs for Windows, Mac and Linux, built from <i>your own</i> disc.</b><br>
-  29 games. No emulator to set up, no BIOS to find, sharper textures made from your disc.
+  30 games. No emulator to set up, no BIOS to find, sharper textures made from your disc.
 </p>
 
 <p align="center">
@@ -23,7 +23,7 @@
 </p>
 
 <p align="center">
-  <img src="https://img.shields.io/badge/games-29-ffbe3c" alt="29 games">
+  <img src="https://img.shields.io/badge/games-30-ffbe3c" alt="30 games">
   <img src="https://img.shields.io/endpoint?url=https%3A%2F%2Fbenglut.github.io%2FRecomp-Playstation-Games-PSX%2Fdata%2Fdownloads.json" alt="Downloads of all the games together">
 </p>
 
@@ -147,18 +147,18 @@
 <a href="https://benglut.github.io/Recomp-Playstation-Games-PSX/games/tomb-raider-3/">Install and play</a> · <a href="https://github.com/BenGlut/TombRaider3Recomp">Project</a>
 </td>
 <td width="33%" align="center" valign="top">
-<a href="https://benglut.github.io/Recomp-Playstation-Games-PSX/games/tony-hawk-s-pro-skater-4/"><img src="docs/readme/games/tony-hawk-s-pro-skater-4.webp" width="100%" alt="Tony Hawk&#x27;s Pro Skater 4, recorded from the port"></a><br>
-<b><a href="https://benglut.github.io/Recomp-Playstation-Games-PSX/games/tony-hawk-s-pro-skater-4/">Tony Hawk&#x27;s Pro Skater 4</a></b> · 2002<br>
-<a href="https://benglut.github.io/Recomp-Playstation-Games-PSX/games/tony-hawk-s-pro-skater-4/"><img src="https://img.shields.io/github/v/release/BenGlut/TonyHawk4Recomp?label=version&color=ffbe3c" alt="Latest version"></a> <img src="https://img.shields.io/github/downloads/BenGlut/TonyHawk4Recomp/total?label=downloads&color=555" alt="Downloads"><br>
-<sub>EN · FR</sub><br>
-<a href="https://benglut.github.io/Recomp-Playstation-Games-PSX/games/tony-hawk-s-pro-skater-4/">Install and play</a> · <a href="https://github.com/BenGlut/TonyHawk4Recomp">Project</a>
-</td>
-<td width="33%" align="center" valign="top">
 <a href="https://benglut.github.io/Recomp-Playstation-Games-PSX/games/tomb-raider-5/"><img src="docs/readme/games/tomb-raider-5.webp" width="100%" alt="Tomb Raider Chronicles, recorded from the port"></a><br>
 <b><a href="https://benglut.github.io/Recomp-Playstation-Games-PSX/games/tomb-raider-5/">Tomb Raider Chronicles</a></b> · 2000<br>
 <a href="https://benglut.github.io/Recomp-Playstation-Games-PSX/games/tomb-raider-5/"><img src="https://img.shields.io/github/v/release/BenGlut/TombRaider5Recomp?label=version&color=ffbe3c" alt="Latest version"></a> <img src="https://img.shields.io/github/downloads/BenGlut/TombRaider5Recomp/total?label=downloads&color=555" alt="Downloads"><br>
 <sub>FR</sub><br>
 <a href="https://benglut.github.io/Recomp-Playstation-Games-PSX/games/tomb-raider-5/">Install and play</a> · <a href="https://github.com/BenGlut/TombRaider5Recomp">Project</a>
+</td>
+<td width="33%" align="center" valign="top">
+<a href="https://benglut.github.io/Recomp-Playstation-Games-PSX/games/tony-hawk-s-pro-skater-4/"><img src="docs/readme/games/tony-hawk-s-pro-skater-4.webp" width="100%" alt="Tony Hawk&#x27;s Pro Skater 4, recorded from the port"></a><br>
+<b><a href="https://benglut.github.io/Recomp-Playstation-Games-PSX/games/tony-hawk-s-pro-skater-4/">Tony Hawk&#x27;s Pro Skater 4</a></b> · 2002<br>
+<a href="https://benglut.github.io/Recomp-Playstation-Games-PSX/games/tony-hawk-s-pro-skater-4/"><img src="https://img.shields.io/github/v/release/BenGlut/TonyHawk4Recomp?label=version&color=ffbe3c" alt="Latest version"></a> <img src="https://img.shields.io/github/downloads/BenGlut/TonyHawk4Recomp/total?label=downloads&color=555" alt="Downloads"><br>
+<sub>EN · FR</sub><br>
+<a href="https://benglut.github.io/Recomp-Playstation-Games-PSX/games/tony-hawk-s-pro-skater-4/">Install and play</a> · <a href="https://github.com/BenGlut/TonyHawk4Recomp">Project</a>
 </td>
 </tr>
 <tr>
@@ -267,6 +267,13 @@
 <a href="https://benglut.github.io/Recomp-Playstation-Games-PSX/games/castlevania-symphony-of-the-night/"><img src="https://img.shields.io/github/v/release/BenGlut/CastlevaniaSotnRecomp?label=version&color=ffbe3c" alt="Latest version"></a> <img src="https://img.shields.io/github/downloads/BenGlut/CastlevaniaSotnRecomp/total?label=downloads&color=555" alt="Downloads"><br>
 <sub>EN</sub><br>
 <a href="https://benglut.github.io/Recomp-Playstation-Games-PSX/games/castlevania-symphony-of-the-night/">Install and play</a> · <a href="https://github.com/BenGlut/CastlevaniaSotnRecomp">Project</a>
+</td>
+<td width="33%" align="center" valign="top">
+<a href="https://benglut.github.io/Recomp-Playstation-Games-PSX/games/broken-sword-2/"><img src="docs/readme/games/broken-sword-2.webp" width="100%" alt="Broken Sword II, recorded from the port"></a><br>
+<b><a href="https://benglut.github.io/Recomp-Playstation-Games-PSX/games/broken-sword-2/">Broken Sword II</a></b> · 1997<br>
+<a href="https://benglut.github.io/Recomp-Playstation-Games-PSX/games/broken-sword-2/"><img src="https://img.shields.io/github/v/release/BenGlut/BrokenSword2Recomp?label=version&color=ffbe3c" alt="Latest version"></a> <img src="https://img.shields.io/github/downloads/BenGlut/BrokenSword2Recomp/total?label=downloads&color=555" alt="Downloads"><br>
+<sub>EN · FR</sub><br>
+<a href="https://benglut.github.io/Recomp-Playstation-Games-PSX/games/broken-sword-2/">Install and play</a> · <a href="https://github.com/BenGlut/BrokenSword2Recomp">Project</a>
 </td>
 </tr>
 </table>
