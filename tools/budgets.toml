@@ -1,5 +1,5 @@
 # limits of the built site, in kB
-html_kb = 120   # our own limit, not GitHub's: about 20 KB once compressed; 60 stopped a release twice (2027-01-02)
+html_kb = 5000   # our own limit, not GitHub's; the owner, 2027-01-02: 5 MB, a page size never stops a release again
 picture_kb = 145
 # a strip of one texture at each stage of the HD tool, kept without loss so that no dot is changed; loaded only when it is looked at
 texture_kb = 180
