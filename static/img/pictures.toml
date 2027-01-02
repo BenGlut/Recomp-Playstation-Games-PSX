@@ -164,7 +164,8 @@ pics = [
 ]
 
 [silent-hill]
-credit = "Clip captured from Silent Hill Recompiled 0.2.0 at 4x with the HD textures; pictures from 0.1.0; played by a script"
+compare = true
+credit = "Clip captured from Silent Hill Recompiled 0.2.0 at 4x with the HD textures; pictures from 0.1.0; HD comparison from 0.2.0, without the console's dithering on the HD side (the default since 0.3.0); played by a script"
 pic = { name = "main", w = 960, h = 720, alt = "Harry walks past a shop sign with a crab, in a foggy street under falling snow" }
 video = { w = 1280, h = 720, s = 7 }
 pics = [
@@ -304,7 +305,8 @@ pics = [
 ]
 
 [broken-sword]
-credit = "Captured from Broken Sword Recompiled 0.1.0 at 4x with the HD textures, played by a script"
+compare = true
+credit = "Captured from Broken Sword Recompiled 0.1.0 at 4x with the HD textures, played by a script; HD comparison from 0.2.0"
 pic = { name = "main", w = 960, h = 720, alt = "George kneels by a fallen parasol in a Paris street and thinks aloud" }
 video = { w = 1280, h = 720, s = 7 }
 pics = [
@@ -341,7 +343,8 @@ pics = [
 ]
 
 [metal-gear-solid]
-credit = "Captured from Metal Gear Solid Recompiled 0.2.0 at 4x, played by a script"
+compare = true
+credit = "Captured from Metal Gear Solid Recompiled 0.2.0 at 4x, played by a script; in the HD comparison the console's dithering is off on the HD side"
 pic = { name = "main", w = 960, h = 720, alt = "Snake on the dock" }
 video = { w = 1280, h = 720, s = 7 }
 pics = [
