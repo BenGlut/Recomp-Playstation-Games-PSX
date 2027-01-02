@@ -2,7 +2,7 @@
 
 <p align="center">
   <b>PlayStation games as native programs for Windows, Mac and Linux, built from <i>your own</i> disc.</b><br>
-  28 games. No emulator to set up, no BIOS to find, sharper textures made from your disc.
+  29 games. No emulator to set up, no BIOS to find, sharper textures made from your disc.
 </p>
 
 <p align="center">
@@ -23,7 +23,7 @@
 </p>
 
 <p align="center">
-  <img src="https://img.shields.io/badge/games-28-ffbe3c" alt="28 games">
+  <img src="https://img.shields.io/badge/games-29-ffbe3c" alt="29 games">
   <img src="https://img.shields.io/endpoint?url=https%3A%2F%2Fbenglut.github.io%2FRecomp-Playstation-Games-PSX%2Fdata%2Fdownloads.json" alt="Downloads of all the games together">
 </p>
 
@@ -78,18 +78,18 @@
 <a href="https://benglut.github.io/Recomp-Playstation-Games-PSX/games/metal-gear-solid/">Install and play</a> · <a href="https://github.com/BenGlut/MetalGearSolidRecomp">Project</a>
 </td>
 <td width="33%" align="center" valign="top">
-<a href="https://benglut.github.io/Recomp-Playstation-Games-PSX/games/micro-maniacs/"><img src="docs/readme/games/micro-maniacs.webp" width="100%" alt="Micro Maniacs, recorded from the port"></a><br>
-<b><a href="https://benglut.github.io/Recomp-Playstation-Games-PSX/games/micro-maniacs/">Micro Maniacs</a></b> · 2000<br>
-<a href="https://benglut.github.io/Recomp-Playstation-Games-PSX/games/micro-maniacs/"><img src="https://img.shields.io/github/v/release/BenGlut/MicroManRecomp?label=version&color=ffbe3c" alt="Latest version"></a> <img src="https://img.shields.io/github/downloads/BenGlut/MicroManRecomp/total?label=downloads&color=555" alt="Downloads"><br>
-<sub>EN · FR · DE · ES · IT</sub><br>
-<a href="https://benglut.github.io/Recomp-Playstation-Games-PSX/games/micro-maniacs/">Install and play</a> · <a href="https://github.com/BenGlut/MicroManRecomp">Project</a>
-</td>
-<td width="33%" align="center" valign="top">
 <a href="https://benglut.github.io/Recomp-Playstation-Games-PSX/games/grand-theft-auto-2/"><img src="docs/readme/games/grand-theft-auto-2.webp" width="100%" alt="Grand Theft Auto 2, recorded from the port"></a><br>
 <b><a href="https://benglut.github.io/Recomp-Playstation-Games-PSX/games/grand-theft-auto-2/">Grand Theft Auto 2</a></b> · 1999<br>
 <a href="https://benglut.github.io/Recomp-Playstation-Games-PSX/games/grand-theft-auto-2/"><img src="https://img.shields.io/github/v/release/BenGlut/GrandTheftAuto2Recomp?label=version&color=ffbe3c" alt="Latest version"></a> <img src="https://img.shields.io/github/downloads/BenGlut/GrandTheftAuto2Recomp/total?label=downloads&color=555" alt="Downloads"><br>
 <sub>EN · FR · DE · ES · IT</sub><br>
 <a href="https://benglut.github.io/Recomp-Playstation-Games-PSX/games/grand-theft-auto-2/">Install and play</a> · <a href="https://github.com/BenGlut/GrandTheftAuto2Recomp">Project</a>
+</td>
+<td width="33%" align="center" valign="top">
+<a href="https://benglut.github.io/Recomp-Playstation-Games-PSX/games/micro-maniacs/"><img src="docs/readme/games/micro-maniacs.webp" width="100%" alt="Micro Maniacs, recorded from the port"></a><br>
+<b><a href="https://benglut.github.io/Recomp-Playstation-Games-PSX/games/micro-maniacs/">Micro Maniacs</a></b> · 2000<br>
+<a href="https://benglut.github.io/Recomp-Playstation-Games-PSX/games/micro-maniacs/"><img src="https://img.shields.io/github/v/release/BenGlut/MicroManRecomp?label=version&color=ffbe3c" alt="Latest version"></a> <img src="https://img.shields.io/github/downloads/BenGlut/MicroManRecomp/total?label=downloads&color=555" alt="Downloads"><br>
+<sub>EN · FR · DE · ES · IT</sub><br>
+<a href="https://benglut.github.io/Recomp-Playstation-Games-PSX/games/micro-maniacs/">Install and play</a> · <a href="https://github.com/BenGlut/MicroManRecomp">Project</a>
 </td>
 </tr>
 <tr>
@@ -101,29 +101,6 @@
 <a href="https://benglut.github.io/Recomp-Playstation-Games-PSX/games/resident-evil-2/">Install and play</a> · <a href="https://github.com/BenGlut/ResidentEvil2Recomp">Project</a>
 </td>
 <td width="33%" align="center" valign="top">
-<a href="https://benglut.github.io/Recomp-Playstation-Games-PSX/games/crash-bandicoot-2/"><img src="docs/readme/games/crash-bandicoot-2.webp" width="100%" alt="Crash Bandicoot 2, recorded from the port"></a><br>
-<b><a href="https://benglut.github.io/Recomp-Playstation-Games-PSX/games/crash-bandicoot-2/">Crash Bandicoot 2</a></b> · 1997<br>
-<a href="https://benglut.github.io/Recomp-Playstation-Games-PSX/games/crash-bandicoot-2/"><img src="https://img.shields.io/github/v/release/BenGlut/CrashBandicoot2Recomp?label=version&color=ffbe3c" alt="Latest version"></a> <img src="https://img.shields.io/github/downloads/BenGlut/CrashBandicoot2Recomp/total?label=downloads&color=555" alt="Downloads"><br>
-<sub>EN · FR · DE · ES · IT</sub><br>
-<a href="https://benglut.github.io/Recomp-Playstation-Games-PSX/games/crash-bandicoot-2/">Install and play</a> · <a href="https://github.com/BenGlut/CrashBandicoot2Recomp">Project</a>
-</td>
-<td width="33%" align="center" valign="top">
-<a href="https://benglut.github.io/Recomp-Playstation-Games-PSX/games/rayman/"><img src="docs/readme/games/rayman.webp" width="100%" alt="Rayman, recorded from the port"></a><br>
-<b><a href="https://benglut.github.io/Recomp-Playstation-Games-PSX/games/rayman/">Rayman</a></b> · 1995<br>
-<a href="https://benglut.github.io/Recomp-Playstation-Games-PSX/games/rayman/"><img src="https://img.shields.io/github/v/release/BenGlut/RaymanRecomp?label=version&color=ffbe3c" alt="Latest version"></a> <img src="https://img.shields.io/github/downloads/BenGlut/RaymanRecomp/total?label=downloads&color=555" alt="Downloads"><br>
-<sub>EN · FR · DE</sub><br>
-<a href="https://benglut.github.io/Recomp-Playstation-Games-PSX/games/rayman/">Install and play</a> · <a href="https://github.com/BenGlut/RaymanRecomp">Project</a>
-</td>
-</tr>
-<tr>
-<td width="33%" align="center" valign="top">
-<a href="https://benglut.github.io/Recomp-Playstation-Games-PSX/games/silent-hill/"><img src="docs/readme/games/silent-hill.webp" width="100%" alt="Silent Hill, recorded from the port"></a><br>
-<b><a href="https://benglut.github.io/Recomp-Playstation-Games-PSX/games/silent-hill/">Silent Hill</a></b> · 1999<br>
-<a href="https://benglut.github.io/Recomp-Playstation-Games-PSX/games/silent-hill/"><img src="https://img.shields.io/github/v/release/BenGlut/SilentHillRecomp?label=version&color=ffbe3c" alt="Latest version"></a> <img src="https://img.shields.io/github/downloads/BenGlut/SilentHillRecomp/total?label=downloads&color=555" alt="Downloads"><br>
-<sub>EN · FR · DE · ES · IT</sub><br>
-<a href="https://benglut.github.io/Recomp-Playstation-Games-PSX/games/silent-hill/">Install and play</a> · <a href="https://github.com/BenGlut/SilentHillRecomp">Project</a>
-</td>
-<td width="33%" align="center" valign="top">
 <a href="https://benglut.github.io/Recomp-Playstation-Games-PSX/games/tomb-raider/"><img src="docs/readme/games/tomb-raider.webp" width="100%" alt="Tomb Raider, recorded from the port"></a><br>
 <b><a href="https://benglut.github.io/Recomp-Playstation-Games-PSX/games/tomb-raider/">Tomb Raider</a></b> · 1996<br>
 <a href="https://benglut.github.io/Recomp-Playstation-Games-PSX/games/tomb-raider/"><img src="https://img.shields.io/github/v/release/BenGlut/TombRaiderRecomp?label=version&color=ffbe3c" alt="Latest version"></a> <img src="https://img.shields.io/github/downloads/BenGlut/TombRaiderRecomp/total?label=downloads&color=555" alt="Downloads"><br>
@@ -131,14 +108,21 @@
 <a href="https://benglut.github.io/Recomp-Playstation-Games-PSX/games/tomb-raider/">Install and play</a> · <a href="https://github.com/BenGlut/TombRaiderRecomp">Project</a>
 </td>
 <td width="33%" align="center" valign="top">
-<a href="https://benglut.github.io/Recomp-Playstation-Games-PSX/games/tony-hawk-s-pro-skater-4/"><img src="docs/readme/games/tony-hawk-s-pro-skater-4.webp" width="100%" alt="Tony Hawk&#x27;s Pro Skater 4, recorded from the port"></a><br>
-<b><a href="https://benglut.github.io/Recomp-Playstation-Games-PSX/games/tony-hawk-s-pro-skater-4/">Tony Hawk&#x27;s Pro Skater 4</a></b> · 2002<br>
-<a href="https://benglut.github.io/Recomp-Playstation-Games-PSX/games/tony-hawk-s-pro-skater-4/"><img src="https://img.shields.io/github/v/release/BenGlut/TonyHawk4Recomp?label=version&color=ffbe3c" alt="Latest version"></a> <img src="https://img.shields.io/github/downloads/BenGlut/TonyHawk4Recomp/total?label=downloads&color=555" alt="Downloads"><br>
-<sub>EN · FR</sub><br>
-<a href="https://benglut.github.io/Recomp-Playstation-Games-PSX/games/tony-hawk-s-pro-skater-4/">Install and play</a> · <a href="https://github.com/BenGlut/TonyHawk4Recomp">Project</a>
+<a href="https://benglut.github.io/Recomp-Playstation-Games-PSX/games/crash-bandicoot-2/"><img src="docs/readme/games/crash-bandicoot-2.webp" width="100%" alt="Crash Bandicoot 2, recorded from the port"></a><br>
+<b><a href="https://benglut.github.io/Recomp-Playstation-Games-PSX/games/crash-bandicoot-2/">Crash Bandicoot 2</a></b> · 1997<br>
+<a href="https://benglut.github.io/Recomp-Playstation-Games-PSX/games/crash-bandicoot-2/"><img src="https://img.shields.io/github/v/release/BenGlut/CrashBandicoot2Recomp?label=version&color=ffbe3c" alt="Latest version"></a> <img src="https://img.shields.io/github/downloads/BenGlut/CrashBandicoot2Recomp/total?label=downloads&color=555" alt="Downloads"><br>
+<sub>EN · FR · DE · ES · IT</sub><br>
+<a href="https://benglut.github.io/Recomp-Playstation-Games-PSX/games/crash-bandicoot-2/">Install and play</a> · <a href="https://github.com/BenGlut/CrashBandicoot2Recomp">Project</a>
 </td>
 </tr>
 <tr>
+<td width="33%" align="center" valign="top">
+<a href="https://benglut.github.io/Recomp-Playstation-Games-PSX/games/rayman/"><img src="docs/readme/games/rayman.webp" width="100%" alt="Rayman, recorded from the port"></a><br>
+<b><a href="https://benglut.github.io/Recomp-Playstation-Games-PSX/games/rayman/">Rayman</a></b> · 1995<br>
+<a href="https://benglut.github.io/Recomp-Playstation-Games-PSX/games/rayman/"><img src="https://img.shields.io/github/v/release/BenGlut/RaymanRecomp?label=version&color=ffbe3c" alt="Latest version"></a> <img src="https://img.shields.io/github/downloads/BenGlut/RaymanRecomp/total?label=downloads&color=555" alt="Downloads"><br>
+<sub>EN · FR · DE</sub><br>
+<a href="https://benglut.github.io/Recomp-Playstation-Games-PSX/games/rayman/">Install and play</a> · <a href="https://github.com/BenGlut/RaymanRecomp">Project</a>
+</td>
 <td width="33%" align="center" valign="top">
 <a href="https://benglut.github.io/Recomp-Playstation-Games-PSX/games/tomb-raider-2/"><img src="docs/readme/games/tomb-raider-2.webp" width="100%" alt="Tomb Raider II, recorded from the port"></a><br>
 <b><a href="https://benglut.github.io/Recomp-Playstation-Games-PSX/games/tomb-raider-2/">Tomb Raider II</a></b> · 1997<br>
@@ -147,6 +131,15 @@
 <a href="https://benglut.github.io/Recomp-Playstation-Games-PSX/games/tomb-raider-2/">Install and play</a> · <a href="https://github.com/BenGlut/TombRaider2Recomp">Project</a>
 </td>
 <td width="33%" align="center" valign="top">
+<a href="https://benglut.github.io/Recomp-Playstation-Games-PSX/games/silent-hill/"><img src="docs/readme/games/silent-hill.webp" width="100%" alt="Silent Hill, recorded from the port"></a><br>
+<b><a href="https://benglut.github.io/Recomp-Playstation-Games-PSX/games/silent-hill/">Silent Hill</a></b> · 1999<br>
+<a href="https://benglut.github.io/Recomp-Playstation-Games-PSX/games/silent-hill/"><img src="https://img.shields.io/github/v/release/BenGlut/SilentHillRecomp?label=version&color=ffbe3c" alt="Latest version"></a> <img src="https://img.shields.io/github/downloads/BenGlut/SilentHillRecomp/total?label=downloads&color=555" alt="Downloads"><br>
+<sub>EN · FR · DE · ES · IT</sub><br>
+<a href="https://benglut.github.io/Recomp-Playstation-Games-PSX/games/silent-hill/">Install and play</a> · <a href="https://github.com/BenGlut/SilentHillRecomp">Project</a>
+</td>
+</tr>
+<tr>
+<td width="33%" align="center" valign="top">
 <a href="https://benglut.github.io/Recomp-Playstation-Games-PSX/games/tomb-raider-3/"><img src="docs/readme/games/tomb-raider-3.webp" width="100%" alt="Tomb Raider III, recorded from the port"></a><br>
 <b><a href="https://benglut.github.io/Recomp-Playstation-Games-PSX/games/tomb-raider-3/">Tomb Raider III</a></b> · 1998<br>
 <a href="https://benglut.github.io/Recomp-Playstation-Games-PSX/games/tomb-raider-3/"><img src="https://img.shields.io/github/v/release/BenGlut/TombRaider3Recomp?label=version&color=ffbe3c" alt="Latest version"></a> <img src="https://img.shields.io/github/downloads/BenGlut/TombRaider3Recomp/total?label=downloads&color=555" alt="Downloads"><br>
@@ -154,20 +147,27 @@
 <a href="https://benglut.github.io/Recomp-Playstation-Games-PSX/games/tomb-raider-3/">Install and play</a> · <a href="https://github.com/BenGlut/TombRaider3Recomp">Project</a>
 </td>
 <td width="33%" align="center" valign="top">
-<a href="https://benglut.github.io/Recomp-Playstation-Games-PSX/games/crash-bandicoot/"><img src="docs/readme/games/crash-bandicoot.webp" width="100%" alt="Crash Bandicoot, recorded from the port"></a><br>
-<b><a href="https://benglut.github.io/Recomp-Playstation-Games-PSX/games/crash-bandicoot/">Crash Bandicoot</a></b> · 1996<br>
-<a href="https://benglut.github.io/Recomp-Playstation-Games-PSX/games/crash-bandicoot/"><img src="https://img.shields.io/github/v/release/BenGlut/CrashBandicootRecomp?label=version&color=ffbe3c" alt="Latest version"></a> <img src="https://img.shields.io/github/downloads/BenGlut/CrashBandicootRecomp/total?label=downloads&color=555" alt="Downloads"><br>
-<sub>EN</sub><br>
-<a href="https://benglut.github.io/Recomp-Playstation-Games-PSX/games/crash-bandicoot/">Install and play</a> · <a href="https://github.com/BenGlut/CrashBandicootRecomp">Project</a>
+<a href="https://benglut.github.io/Recomp-Playstation-Games-PSX/games/tony-hawk-s-pro-skater-4/"><img src="docs/readme/games/tony-hawk-s-pro-skater-4.webp" width="100%" alt="Tony Hawk&#x27;s Pro Skater 4, recorded from the port"></a><br>
+<b><a href="https://benglut.github.io/Recomp-Playstation-Games-PSX/games/tony-hawk-s-pro-skater-4/">Tony Hawk&#x27;s Pro Skater 4</a></b> · 2002<br>
+<a href="https://benglut.github.io/Recomp-Playstation-Games-PSX/games/tony-hawk-s-pro-skater-4/"><img src="https://img.shields.io/github/v/release/BenGlut/TonyHawk4Recomp?label=version&color=ffbe3c" alt="Latest version"></a> <img src="https://img.shields.io/github/downloads/BenGlut/TonyHawk4Recomp/total?label=downloads&color=555" alt="Downloads"><br>
+<sub>EN · FR</sub><br>
+<a href="https://benglut.github.io/Recomp-Playstation-Games-PSX/games/tony-hawk-s-pro-skater-4/">Install and play</a> · <a href="https://github.com/BenGlut/TonyHawk4Recomp">Project</a>
 </td>
-</tr>
-<tr>
 <td width="33%" align="center" valign="top">
 <a href="https://benglut.github.io/Recomp-Playstation-Games-PSX/games/tomb-raider-5/"><img src="docs/readme/games/tomb-raider-5.webp" width="100%" alt="Tomb Raider Chronicles, recorded from the port"></a><br>
 <b><a href="https://benglut.github.io/Recomp-Playstation-Games-PSX/games/tomb-raider-5/">Tomb Raider Chronicles</a></b> · 2000<br>
 <a href="https://benglut.github.io/Recomp-Playstation-Games-PSX/games/tomb-raider-5/"><img src="https://img.shields.io/github/v/release/BenGlut/TombRaider5Recomp?label=version&color=ffbe3c" alt="Latest version"></a> <img src="https://img.shields.io/github/downloads/BenGlut/TombRaider5Recomp/total?label=downloads&color=555" alt="Downloads"><br>
 <sub>FR</sub><br>
 <a href="https://benglut.github.io/Recomp-Playstation-Games-PSX/games/tomb-raider-5/">Install and play</a> · <a href="https://github.com/BenGlut/TombRaider5Recomp">Project</a>
+</td>
+</tr>
+<tr>
+<td width="33%" align="center" valign="top">
+<a href="https://benglut.github.io/Recomp-Playstation-Games-PSX/games/crash-bandicoot/"><img src="docs/readme/games/crash-bandicoot.webp" width="100%" alt="Crash Bandicoot, recorded from the port"></a><br>
+<b><a href="https://benglut.github.io/Recomp-Playstation-Games-PSX/games/crash-bandicoot/">Crash Bandicoot</a></b> · 1996<br>
+<a href="https://benglut.github.io/Recomp-Playstation-Games-PSX/games/crash-bandicoot/"><img src="https://img.shields.io/github/v/release/BenGlut/CrashBandicootRecomp?label=version&color=ffbe3c" alt="Latest version"></a> <img src="https://img.shields.io/github/downloads/BenGlut/CrashBandicootRecomp/total?label=downloads&color=555" alt="Downloads"><br>
+<sub>EN</sub><br>
+<a href="https://benglut.github.io/Recomp-Playstation-Games-PSX/games/crash-bandicoot/">Install and play</a> · <a href="https://github.com/BenGlut/CrashBandicootRecomp">Project</a>
 </td>
 <td width="33%" align="center" valign="top">
 <a href="https://benglut.github.io/Recomp-Playstation-Games-PSX/games/gran-turismo-2/"><img src="docs/readme/games/gran-turismo-2.webp" width="100%" alt="Gran Turismo 2, recorded from the port"></a><br>
@@ -200,27 +200,20 @@
 <a href="https://benglut.github.io/Recomp-Playstation-Games-PSX/games/tomb-raider-4/">Install and play</a> · <a href="https://github.com/BenGlut/TombRaider4Recomp">Project</a>
 </td>
 <td width="33%" align="center" valign="top">
-<a href="https://benglut.github.io/Recomp-Playstation-Games-PSX/games/crash-bandicoot-3-warped/"><img src="docs/readme/games/crash-bandicoot-3-warped.webp" width="100%" alt="Crash Bandicoot 3 - Warped, recorded from the port"></a><br>
-<b><a href="https://benglut.github.io/Recomp-Playstation-Games-PSX/games/crash-bandicoot-3-warped/">Crash Bandicoot 3 - Warped</a></b> · 1998<br>
-<a href="https://benglut.github.io/Recomp-Playstation-Games-PSX/games/crash-bandicoot-3-warped/"><img src="https://img.shields.io/github/v/release/BenGlut/CrashBandicoot3Recomp?label=version&color=ffbe3c" alt="Latest version"></a> <img src="https://img.shields.io/github/downloads/BenGlut/CrashBandicoot3Recomp/total?label=downloads&color=555" alt="Downloads"><br>
-<sub>EN · FR · DE · ES · IT</sub><br>
-<a href="https://benglut.github.io/Recomp-Playstation-Games-PSX/games/crash-bandicoot-3-warped/">Install and play</a> · <a href="https://github.com/BenGlut/CrashBandicoot3Recomp">Project</a>
-</td>
-</tr>
-<tr>
-<td width="33%" align="center" valign="top">
-<a href="https://benglut.github.io/Recomp-Playstation-Games-PSX/games/myst/"><img src="docs/readme/games/myst.webp" width="100%" alt="Myst, recorded from the port"></a><br>
-<b><a href="https://benglut.github.io/Recomp-Playstation-Games-PSX/games/myst/">Myst</a></b> · 1996<br>
-<a href="https://benglut.github.io/Recomp-Playstation-Games-PSX/games/myst/"><img src="https://img.shields.io/github/v/release/BenGlut/MystRecomp?label=version&color=ffbe3c" alt="Latest version"></a> <img src="https://img.shields.io/github/downloads/BenGlut/MystRecomp/total?label=downloads&color=555" alt="Downloads"><br>
-<sub>EN · FR · DE · ES · IT</sub><br>
-<a href="https://benglut.github.io/Recomp-Playstation-Games-PSX/games/myst/">Install and play</a> · <a href="https://github.com/BenGlut/MystRecomp">Project</a>
-</td>
-<td width="33%" align="center" valign="top">
 <a href="https://benglut.github.io/Recomp-Playstation-Games-PSX/games/broken-sword/"><img src="docs/readme/games/broken-sword.webp" width="100%" alt="Broken Sword, recorded from the port"></a><br>
 <b><a href="https://benglut.github.io/Recomp-Playstation-Games-PSX/games/broken-sword/">Broken Sword</a></b> · 1996<br>
 <a href="https://benglut.github.io/Recomp-Playstation-Games-PSX/games/broken-sword/"><img src="https://img.shields.io/github/v/release/BenGlut/BrokenSwordRecomp?label=version&color=ffbe3c" alt="Latest version"></a> <img src="https://img.shields.io/github/downloads/BenGlut/BrokenSwordRecomp/total?label=downloads&color=555" alt="Downloads"><br>
 <sub>FR</sub><br>
 <a href="https://benglut.github.io/Recomp-Playstation-Games-PSX/games/broken-sword/">Install and play</a> · <a href="https://github.com/BenGlut/BrokenSwordRecomp">Project</a>
+</td>
+</tr>
+<tr>
+<td width="33%" align="center" valign="top">
+<a href="https://benglut.github.io/Recomp-Playstation-Games-PSX/games/crash-bandicoot-3-warped/"><img src="docs/readme/games/crash-bandicoot-3-warped.webp" width="100%" alt="Crash Bandicoot 3 - Warped, recorded from the port"></a><br>
+<b><a href="https://benglut.github.io/Recomp-Playstation-Games-PSX/games/crash-bandicoot-3-warped/">Crash Bandicoot 3 - Warped</a></b> · 1998<br>
+<a href="https://benglut.github.io/Recomp-Playstation-Games-PSX/games/crash-bandicoot-3-warped/"><img src="https://img.shields.io/github/v/release/BenGlut/CrashBandicoot3Recomp?label=version&color=ffbe3c" alt="Latest version"></a> <img src="https://img.shields.io/github/downloads/BenGlut/CrashBandicoot3Recomp/total?label=downloads&color=555" alt="Downloads"><br>
+<sub>EN · FR · DE · ES · IT</sub><br>
+<a href="https://benglut.github.io/Recomp-Playstation-Games-PSX/games/crash-bandicoot-3-warped/">Install and play</a> · <a href="https://github.com/BenGlut/CrashBandicoot3Recomp">Project</a>
 </td>
 <td width="33%" align="center" valign="top">
 <a href="https://benglut.github.io/Recomp-Playstation-Games-PSX/games/wipeout-3-special-edition/"><img src="docs/readme/games/wipeout-3-special-edition.webp" width="100%" alt="Wipeout 3 Special Edition, recorded from the port"></a><br>
@@ -228,6 +221,13 @@
 <a href="https://benglut.github.io/Recomp-Playstation-Games-PSX/games/wipeout-3-special-edition/"><img src="https://img.shields.io/github/v/release/BenGlut/Wipeout3Recomp?label=version&color=ffbe3c" alt="Latest version"></a> <img src="https://img.shields.io/github/downloads/BenGlut/Wipeout3Recomp/total?label=downloads&color=555" alt="Downloads"><br>
 <sub>EN · FR · DE · ES · IT</sub><br>
 <a href="https://benglut.github.io/Recomp-Playstation-Games-PSX/games/wipeout-3-special-edition/">Install and play</a> · <a href="https://github.com/BenGlut/Wipeout3Recomp">Project</a>
+</td>
+<td width="33%" align="center" valign="top">
+<a href="https://benglut.github.io/Recomp-Playstation-Games-PSX/games/myst/"><img src="docs/readme/games/myst.webp" width="100%" alt="Myst, recorded from the port"></a><br>
+<b><a href="https://benglut.github.io/Recomp-Playstation-Games-PSX/games/myst/">Myst</a></b> · 1996<br>
+<a href="https://benglut.github.io/Recomp-Playstation-Games-PSX/games/myst/"><img src="https://img.shields.io/github/v/release/BenGlut/MystRecomp?label=version&color=ffbe3c" alt="Latest version"></a> <img src="https://img.shields.io/github/downloads/BenGlut/MystRecomp/total?label=downloads&color=555" alt="Downloads"><br>
+<sub>EN · FR · DE · ES · IT</sub><br>
+<a href="https://benglut.github.io/Recomp-Playstation-Games-PSX/games/myst/">Install and play</a> · <a href="https://github.com/BenGlut/MystRecomp">Project</a>
 </td>
 </tr>
 <tr>
@@ -260,6 +260,13 @@
 <a href="https://benglut.github.io/Recomp-Playstation-Games-PSX/games/rayman-2/"><img src="https://img.shields.io/github/v/release/BenGlut/Rayman2Recomp?label=version&color=ffbe3c" alt="Latest version"></a> <img src="https://img.shields.io/github/downloads/BenGlut/Rayman2Recomp/total?label=downloads&color=555" alt="Downloads"><br>
 <sub>EN · FR · DE · ES · IT</sub><br>
 <a href="https://benglut.github.io/Recomp-Playstation-Games-PSX/games/rayman-2/">Install and play</a> · <a href="https://github.com/BenGlut/Rayman2Recomp">Project</a>
+</td>
+<td width="33%" align="center" valign="top">
+<a href="https://benglut.github.io/Recomp-Playstation-Games-PSX/games/castlevania-symphony-of-the-night/"><img src="docs/readme/games/castlevania-symphony-of-the-night.webp" width="100%" alt="Castlevania: Symphony of the Night, recorded from the port"></a><br>
+<b><a href="https://benglut.github.io/Recomp-Playstation-Games-PSX/games/castlevania-symphony-of-the-night/">Castlevania: Symphony of the Night</a></b> · 1997<br>
+<a href="https://benglut.github.io/Recomp-Playstation-Games-PSX/games/castlevania-symphony-of-the-night/"><img src="https://img.shields.io/github/v/release/BenGlut/CastlevaniaSotnRecomp?label=version&color=ffbe3c" alt="Latest version"></a> <img src="https://img.shields.io/github/downloads/BenGlut/CastlevaniaSotnRecomp/total?label=downloads&color=555" alt="Downloads"><br>
+<sub>EN</sub><br>
+<a href="https://benglut.github.io/Recomp-Playstation-Games-PSX/games/castlevania-symphony-of-the-night/">Install and play</a> · <a href="https://github.com/BenGlut/CastlevaniaSotnRecomp">Project</a>
 </td>
 </tr>
 </table>
