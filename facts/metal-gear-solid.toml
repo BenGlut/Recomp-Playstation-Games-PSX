@@ -7,7 +7,7 @@ year = 1998
 serial = "SLUS-00594"
 region = "USA (NTSC)"
 languages = ["en"]
-summary = "The stealth game, built on your computer from your own disc. This first version plays disc 1."
+summary = "The stealth game, built on your computer from your own disc. This version plays disc 1."
 saves = "saves` / `build-release/saves"
 after_build = ["Confirm BIOS and Disc", "PLAY"]
 
@@ -38,13 +38,13 @@ windows = "built"
 linux = "built"
 
 [hd]
-method = "none"
-switch = ""
-command = ""
-ai_pass = false
-time = ""
-size = ""
-needs = []
+method = "switch"
+switch = "HD Textures (from your disc)"
+command = "python3 tools/assets/mgs_hdpack.py \"path/to/your disc.cue\" --out build-release/mods/texture-packs/SLUS-00594-dualpass --ai"
+ai_pass = true
+time = "6 to 8 minutes on a Mac mini (M6)"
+size = "about 1.2 GB"
+needs = ["OpenGL", "internal resolution 4x or more", "a graphics card with Vulkan or Metal for the second pass"]
 
 [[adds]]
 id = "computer"
@@ -53,6 +53,18 @@ text = "Metal Gear Solid as native code: a program of its own, not an emulator"
 [[adds]]
 id = "disc"
 text = "A free BIOS comes with the kit: no PlayStation BIOS is needed"
+
+[[adds]]
+id = "hd"
+text = "HD textures, made on your computer from your own disc"
+
+[[mods]]
+id = "mgs.hd-textures"
+name = "HD Textures (from your disc)"
+text = "Makes HD textures from your own disc, once, then uses them"
+since = "0.2.0"
+tested = "macOS"
+state = "Works, played by a script on macOS"
 
 [[controls]]
 pad = "D-pad"
@@ -87,6 +99,10 @@ area = "Memory card: a game saved with Mei Ling, loaded after a restart"
 state = "Works, played by a script on macOS"
 
 [[status]]
+area = "HD textures"
+state = "Works, played by a script on macOS"
+
+[[status]]
 area = "Disc change, disc 2"
 state = "Not supported yet"
 
@@ -95,3 +111,6 @@ text = "So far the game has only been played by a script on macOS, not by a pers
 
 [[known_issues]]
 text = "This version stops at the end of disc 1."
+
+[[known_issues]]
+text = "With HD textures, the subtitles, the credits and the films stay as on the disc."

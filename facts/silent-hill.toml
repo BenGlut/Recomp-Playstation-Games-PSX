@@ -38,13 +38,13 @@ windows = "built"
 linux = "built"
 
 [hd]
-method = "none"
-switch = ""
-command = ""
-ai_pass = false
-time = ""
-size = ""
-needs = []
+method = "switch"
+switch = "HD Textures (from your disc)"
+command = "python3 tools/assets/silenthill_hdpack.py \"path/to/your disc.cue\" --out build-release/mods/texture-packs/SLES-01514-dualpass --ai"
+ai_pass = true
+time = "about 20 minutes on a Mac mini (M4)"
+size = "about 450 MB"
+needs = ["OpenGL", "a graphics card with Vulkan or Metal for the second pass"]
 
 [[adds]]
 id = "computer"
@@ -59,12 +59,24 @@ area = "From power-on to the first save: the foggy street, the alley and the caf
 state = "Played by a script on macOS (Apple Silicon)"
 
 [[status]]
+area = "HD textures"
+state = "Seen by a script from power-on to the first creature in the cafe: 99.9 in 100 textured draws in HD, 1.3 GB of memory at most in play (Mac mini M4)"
+
+[[status]]
+area = "Fog and colours"
+state = "From 0.3.0 the console's dithering is off by default, so the fog is not covered in squares at a higher resolution; Display > Dithering turns it back on. Compared on the foggy street at 4x (Mac mini M4)"
+
+[[status]]
 area = "Memory card"
 state = "Saved at the cafe, quit, started again, loaded with \"Continue\""
 
 [[status]]
 area = "Speed"
-state = "The original speed of the European disc over 30 minutes (Mac mini M4). The game itself draws 25 new pictures a second in the street"
+state = "The original speed of the European disc over 20 minutes with HD textures on, with no gap in the sound (9.7 of the 20 minutes walking or turning; Mac mini M4, 0.3.0). The game itself draws 25 new pictures a second in the street"
+
+[[status]]
+area = "Past the first save: the first creature, out of the cafe, a short stretch of street"
+state = "Played by a script on macOS on an earlier build (dithering on); with 0.3.0 itself the script reached the creature and did not get past it"
 
 [[status]]
 area = "The rest of the game"
@@ -84,7 +96,7 @@ text = "An early version: a real controller is not tested, and the music's level
 text = "A short gap in the sound can be heard while a place loads for the first time."
 
 [[known_issues]]
-text = "There are no HD textures yet."
+text = "Making the HD textures takes about 8 GB of memory: not tried on a computer with 8 GB."
 
 [[known_issues]]
 text = "Windows and Linux kits are built but not played."

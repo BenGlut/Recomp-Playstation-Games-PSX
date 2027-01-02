@@ -24,7 +24,7 @@ linux = "Broken_Sword"
 [tools]
 macos = ["xcode-select --install", "brew install cmake ninja python"]
 windows = []
-linux = ["cmake", "ninja", "python3 (3.11 or newer)", "gcc/g++ or clang"]
+linux = ["cmake", "ninja", "python3 (3.11 or newer)", "gcc/g++ or clang", "development files of zlib, OpenGL, X11, Wayland and the sound system (the Ubuntu 24.04 command is in the README)"]
 
 [build]
 time = "about 2 minutes"
@@ -41,8 +41,8 @@ method = "switch"
 switch = "DualPass HD (textures from your disc)"
 command = "python3 tools/assets/brokensword_hdpack.py \"path/to/your disc.cue\" --out build-release/mods/texture-packs/SCES-00347-dualpass --ai"
 ai_pass = true
-time = "under 4 minutes on a Mac mini (M4), once, download not counted"
-size = "about 420 MB (2 GB while it is made)"
+time = "about 50 minutes on a Mac mini (M4), once, download not counted"
+size = "about 700 MB (2 GB or more while it is made)"
 needs = ["OpenGL", "a graphics card with Vulkan or Metal for the second pass"]
 
 [[adds]]
